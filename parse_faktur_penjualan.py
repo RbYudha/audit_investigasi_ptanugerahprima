@@ -1,15 +1,23 @@
 """Parser sederhana untuk mengekspor laporan Excel Accurate
 'Rincian Faktur Penjualan' ke file CSV datar (tabular).
 
+Mendukung:
+- File asli ekspor Accurate (mengatasi bug dimension A1:A1 dengan reset_dimensions)
+- Pergeseran kolom (contoh: sample1 mulai kolom A, ekspor asli Accurate mulai kolom B)
+- Faktur multi-halaman dan sambungan baris teks Nama Barang yang terpotong ganti halaman
+- Rekonsiliasi otomatis Kuantitas & Total Harga terhadap baris subtotal Excel
+
 Contoh penggunaan:
     py parse_faktur_penjualan.py "data accurate/faktur_penjualan/sample1.xlsx"
-    py parse_faktur_penjualan.py "data accurate/faktur_penjualan/sample1.xlsx" -o output.csv
+    py parse_faktur_penjualan.py "data accurate/faktur_penjualan/rincian_faktur_penjualan_ptanugerahprima_2025_1.xlsx"
+    py parse_faktur_penjualan.py "data accurate/faktur_penjualan/rincian_faktur_penjualan_ptanugerahprima_2026.xlsx" -o hasil_2026.csv
 """
 
 from __future__ import annotations
 
 import argparse
 import csv
+import re
 from datetime import date, datetime
 from pathlib import Path
 from typing import Any
@@ -49,6 +57,10 @@ EXTRA_META_COLUMNS = [
 
 OUTPUT_COLUMNS = TABLE_COLUMNS + EXTRA_META_COLUMNS
 
+LEFT_META_LABELS = {"Nomor #", "Tanggal", "Pelanggan", "Mata Uang"}
+RIGHT_META_LABELS = {"Nama Biaya", "Sub Total", "Total Biaya", "Total"}
+INV_PATTERN = re.compile(r"^[A-Z]{2,5}/\d{2}/\d{4}/\d+")
+
 
 def clean_str(val: Any) -> str:
     if val is None:
@@ -59,25 +71,86 @@ def clean_str(val: Any) -> str:
 def format_value(val: Any) -> Any:
     if val is None:
         return ""
-    if isinstance(val, datetime):
-        return val.strftime("%Y-%m-%d")
-    if isinstance(val, date):
+    if isinstance(val, (datetime, date)):
         return val.strftime("%Y-%m-%d")
     if isinstance(val, str):
         return val.strip()
     return val
 
 
-def parse_faktur_xlsx(input_path: Path, output_path: Path) -> tuple[int, int]:
+def to_float(val: Any) -> float | None:
+    if isinstance(val, (int, float)):
+        return float(val)
+    return None
+
+
+def find_value_after_colon(row: tuple[Any, ...], start_idx: int, max_idx: int) -> Any:
+    """Ambil nilai pertama yang tidak kosong setelah tanda ':'."""
+    colon_found = False
+    end = min(len(row), max_idx)
+    for i in range(start_idx + 1, end):
+        cell = row[i]
+        text = clean_str(cell)
+        if not colon_found:
+            if text == ":":
+                colon_found = True
+            continue
+        if cell is not None and text != "":
+            return format_value(cell)
+    return ""
+
+
+def parse_meta_row(row: tuple[Any, ...], current_meta: dict[str, Any]) -> bool:
+    """Ekstrak pasangan label:nilai dari baris header blok faktur.
+    Mengembalikan True jika ditemukan label 'Nomor #'.
+    """
+    found_nomor = False
+    n = len(row)
+
+    for i in range(min(n, 10)):
+        lbl = clean_str(row[i])
+        if lbl in LEFT_META_LABELS:
+            if lbl == "Nomor #":
+                current_meta.clear()
+                found_nomor = True
+            val = find_value_after_colon(row, i, 24)
+            current_meta[lbl] = val
+            break
+
+    for i in range(15, min(n, 35)):
+        lbl = clean_str(row[i])
+        if lbl in RIGHT_META_LABELS:
+            key = "Total Faktur" if lbl == "Total" else lbl
+            val = find_value_after_colon(row, i, min(n, 55))
+            current_meta[key] = val
+            break
+
+    return found_nomor
+
+
+def parse_faktur_xlsx(input_path: Path, output_path: Path) -> dict[str, Any]:
     wb = load_workbook(input_path, read_only=True, data_only=True)
     ws = wb.active
+    # Wajib untuk ekspor asli Accurate karena tag <dimension> sering tertulis A1:A1
+    ws.reset_dimensions()
 
     current_meta: dict[str, Any] = {}
     col_map: dict[str, int] | None = None
     in_table = False
 
+    pending_record: dict[str, Any] | None = None
+    wrapped_lines = 0
+
     row_count = 0
+    header_blocks = 0
     invoice_numbers: set[str] = set()
+    subtotal_count = 0
+
+    parsed_qty = 0.0
+    parsed_total = 0.0
+    subtotal_qty = 0.0
+    subtotal_total = 0.0
+    missed_inv_rows: list[tuple[int, str]] = []
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
@@ -85,15 +158,40 @@ def parse_faktur_xlsx(input_path: Path, output_path: Path) -> tuple[int, int]:
         writer = csv.DictWriter(f, fieldnames=OUTPUT_COLUMNS)
         writer.writeheader()
 
-        for row in ws.iter_rows(values_only=True):
+        def flush_pending() -> None:
+            nonlocal pending_record, row_count, parsed_qty, parsed_total
+            if pending_record is None:
+                return
+            writer.writerow(pending_record)
+            row_count += 1
+            if pending_record["Nomor #"]:
+                invoice_numbers.add(str(pending_record["Nomor #"]))
+            q_val = to_float(pending_record["Kuantitas"])
+            t_val = to_float(pending_record["Total Harga"])
+            if q_val is not None:
+                parsed_qty += q_val
+            if t_val is not None:
+                parsed_total += t_val
+            pending_record = None
+
+        for r_idx, row in enumerate(ws.iter_rows(values_only=True), 1):
             if not row:
                 in_table = False
                 continue
 
-            col_a = clean_str(row[0]) if len(row) > 0 else ""
+            first_non_empty = ""
+            for cell in row[:5]:
+                s = clean_str(cell)
+                if s:
+                    first_non_empty = s
+                    break
 
-            # Deteksi baris header tabel item faktur
-            if col_a == "Kode #":
+            if first_non_empty == "ACCURATE Accounting System Report":
+                in_table = False
+                continue
+
+            # Deteksi baris header tabel item faktur (fleksibel terhadap posisi kolom)
+            if first_non_empty == "Kode #":
                 detected: dict[str, int] = {}
                 for idx, cell in enumerate(row):
                     label = clean_str(cell)
@@ -106,13 +204,51 @@ def parse_faktur_xlsx(input_path: Path, output_path: Path) -> tuple[int, int]:
 
             # Jika sedang di dalam tabel item faktur
             if in_table and col_map is not None:
-                kode = format_value(row[col_map["Kode #"]]) if col_map["Kode #"] < len(row) else ""
-                nomor = format_value(row[col_map["Nomor #"]]) if col_map["Nomor #"] < len(row) else ""
+                ki = col_map["Kode #"]
+                ni = col_map["Nomor #"]
+                nama_i = col_map.get("Nama Barang")
+                hi = col_map.get("Kuantitas")
+                li = col_map.get("Total Harga")
 
-                # Baris subtotal / pemisah memiliki Kode # dan Nomor # kosong
+                kode = format_value(row[ki]) if ki < len(row) else ""
+                nomor = format_value(row[ni]) if ni < len(row) else ""
+
                 if kode == "" and nomor == "":
-                    in_table = False
+                    hq = to_float(row[hi]) if hi is not None and hi < len(row) else None
+                    lt = to_float(row[li]) if li is not None and li < len(row) else None
+
+                    # Baris subtotal faktur (Kuantitas / Total Harga berupa angka)
+                    if hq is not None or lt is not None:
+                        subtotal_count += 1
+                        if hq is not None:
+                            subtotal_qty += hq
+                        if lt is not None:
+                            subtotal_total += lt
+                        flush_pending()
+                        in_table = False
+                        continue
+
+                    # Sambungan baris teks Nama Barang yang terpotong ganti halaman
+                    cont_nama = (
+                        clean_str(row[nama_i])
+                        if nama_i is not None and nama_i < len(row)
+                        else ""
+                    )
+                    if cont_nama and pending_record is not None:
+                        existing = clean_str(pending_record.get("Nama Barang", ""))
+                        pending_record["Nama Barang"] = (
+                            f"{existing} {cont_nama}".strip() if existing else cont_nama
+                        )
+                        wrapped_lines += 1
+                        continue
+
+                    # Baris kosong di dalam tabel -> selesai blok tabel
+                    if not any(cell is not None and clean_str(cell) != "" for cell in row):
+                        in_table = False
                     continue
+
+                # Baris item baru -> simpan record sebelumnya dulu
+                flush_pending()
 
                 record: dict[str, Any] = {}
                 for col_name in TABLE_COLUMNS:
@@ -120,44 +256,60 @@ def parse_faktur_xlsx(input_path: Path, output_path: Path) -> tuple[int, int]:
                     val = row[idx] if (idx is not None and idx < len(row)) else None
                     record[col_name] = format_value(val)
 
-                # Isi metadata dari header blok faktur (jika tidak ada di baris item)
+                # Lengkapi metadata dari header blok faktur jika kosong
                 if not record["Nomor #"] and current_meta.get("Nomor #"):
                     record["Nomor #"] = current_meta["Nomor #"]
                 if not record["Tanggal"] and current_meta.get("Tanggal"):
                     record["Tanggal"] = current_meta["Tanggal"]
                 if not record["Pelanggan"] and current_meta.get("Pelanggan"):
                     record["Pelanggan"] = current_meta["Pelanggan"]
-                if record["Sub Total"] == "" and current_meta.get("Sub Total") is not None:
-                    record["Sub Total"] = current_meta["Sub Total"]
+                if record["Sub Total"] == "" and current_meta.get("Sub Total") != "":
+                    record["Sub Total"] = current_meta.get("Sub Total", "")
 
                 for meta_col in EXTRA_META_COLUMNS:
                     record[meta_col] = current_meta.get(meta_col, "")
 
-                writer.writerow(record)
-                row_count += 1
-                if record["Nomor #"]:
-                    invoice_numbers.add(str(record["Nomor #"]))
+                pending_record = record
                 continue
 
-            # Baca metadata blok header faktur (sebelum baris tabel)
-            # Sisi kiri: label di kolom B (idx 1), nilai di kolom E (idx 4)
-            left_label = clean_str(row[1]) if len(row) > 1 else ""
-            if left_label in {"Nomor #", "Tanggal", "Pelanggan", "Mata Uang"}:
-                val = row[4] if len(row) > 4 else None
-                if left_label == "Nomor #":
-                    # Awal blok faktur baru -> reset metadata
-                    current_meta = {}
-                current_meta[left_label] = format_value(val)
+            # Di luar tabel: baca metadata blok header faktur
+            prev_nomor = current_meta.get("Nomor #")
+            if parse_meta_row(row, current_meta):
+                header_blocks += 1
+                # Jika sudah pindah ke faktur berbeda, flush pending_record sebelumnya
+                if (
+                    pending_record is not None
+                    and prev_nomor
+                    and current_meta.get("Nomor #") != prev_nomor
+                ):
+                    flush_pending()
+                continue
 
-            # Sisi kanan: label di kolom X (idx 23), nilai di kolom AC (idx 28)
-            right_label = clean_str(row[23]) if len(row) > 23 else ""
-            if right_label in {"Nama Biaya", "Sub Total", "Total Biaya", "Total"}:
-                val = row[28] if len(row) > 28 else None
-                key = "Total Faktur" if right_label == "Total" else right_label
-                current_meta[key] = format_value(val)
+            # Cek apakah ada nomor faktur di luar tabel yang mungkin terlewat
+            nomor_idx = col_map["Nomor #"] if col_map and "Nomor #" in col_map else 14
+            if nomor_idx < len(row):
+                maybe_inv = clean_str(row[nomor_idx])
+                if INV_PATTERN.match(maybe_inv):
+                    missed_inv_rows.append((r_idx, maybe_inv))
+
+        flush_pending()
 
     wb.close()
-    return row_count, len(invoice_numbers)
+
+    return {
+        "rows": row_count,
+        "unique_invoices": len(invoice_numbers),
+        "header_blocks": header_blocks,
+        "subtotal_rows": subtotal_count,
+        "wrapped_lines": wrapped_lines,
+        "parsed_qty": parsed_qty,
+        "subtotal_qty": subtotal_qty,
+        "qty_diff": parsed_qty - subtotal_qty,
+        "parsed_total": parsed_total,
+        "subtotal_total": subtotal_total,
+        "total_diff": parsed_total - subtotal_total,
+        "missed_inv_rows": missed_inv_rows,
+    }
 
 
 def main() -> None:
@@ -184,8 +336,28 @@ def main() -> None:
 
     output_path = Path(args.output) if args.output else input_path.with_suffix(".csv")
 
-    row_count, invoice_count = parse_faktur_xlsx(input_path, output_path)
-    print(f"Selesai: {row_count} baris item dari {invoice_count} faktur -> {output_path}")
+    stats = parse_faktur_xlsx(input_path, output_path)
+    print(f"Selesai: {stats['rows']} baris item dari {stats['unique_invoices']} faktur -> {output_path}")
+    print(
+        f"Rekonsiliasi blok   : header={stats['header_blocks']}, "
+        f"faktur unik={stats['unique_invoices']}, baris subtotal={stats['subtotal_rows']}, "
+        f"baris teks tersambung={stats['wrapped_lines']}"
+    )
+    print(
+        f"Rekonsiliasi Qty    : CSV={stats['parsed_qty']:,.2f} vs "
+        f"Subtotal Excel={stats['subtotal_qty']:,.2f} (selisih={stats['qty_diff']:,.4f})"
+    )
+    print(
+        f"Rekonsiliasi Harga  : CSV={stats['parsed_total']:,.2f} vs "
+        f"Subtotal Excel={stats['subtotal_total']:,.2f} (selisih={stats['total_diff']:,.4f})"
+    )
+    if stats["missed_inv_rows"]:
+        print(
+            f"PERINGATAN: {len(stats['missed_inv_rows'])} baris bernomor faktur terdeteksi di luar tabel: "
+            f"{stats['missed_inv_rows'][:5]}"
+        )
+    else:
+        print("Status cek terlewat : AMAN (0 baris faktur di luar tabel)")
 
 
 if __name__ == "__main__":
