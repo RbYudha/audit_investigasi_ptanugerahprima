@@ -30,6 +30,7 @@ flowchart TB
    - `[INDIKASI/HIPOTESIS]` — anomali/ketidaksesuaian yang memerlukan verifikasi lanjutan.
    - `[PERLU KONFIRMASI]` — dokumen belum lengkap atau menunggu klarifikasi/konfirmasi pihak terkait.
 4. **Sitasi Sumber (*Audit Trail*)**: Setiap angka dan temuan wajib merujuk sumber dokumen `(Sumber: Nama File, Bagian/Halaman/Baris, Tanggal/No. Bukti)`.
+5. **Prioritas Format Data (Hindari `.xlsx` & `.pdf`)**: Sebisa mungkin hindari membaca file `.xlsx` dan `.pdf` secara langsung. Tanyakan terlebih dahulu kepada pengguna apakah tersedia versi `.csv` atau `.md`. File `.xlsx` atau `.pdf` hanya boleh dibaca langsung apabila pengguna menyatakan tidak dapat menyediakan format data selain itu.
 
 ---
 

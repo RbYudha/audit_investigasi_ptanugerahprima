@@ -13,9 +13,10 @@
 | :---: | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
 | **2026** | 05 Jan–22 Des 2026 | 4.400 | 343 | Rp 33.481.566.039,64 | Rp 1.147.581.300,00 *(2.004 faktur)* | Rp 92.936.360,19 *(50 faktur)* | Rp 9.563.407.466,41 *(1.140 faktur)* | Selesai |
 | **2025** | 02 Jan–31 Des 2025 | 4.514 | 362 | Rp 26.891.251.208,16 | Rp 1.319.338.500,00 *(2.120 faktur)* | Rp 193.404.129,93 *(87 faktur)* | Rp 246.607.939,55 *(37 faktur)* | Selesai |
-| **Total 2025–2026** | — | **8.914** | — | **Rp 60.372.817.247,80** | **Rp 2.466.919.800,00 *(4.124 faktur)*** | **Rp 286.340.490,12 *(137 faktur)*** | **Rp 9.810.015.405,96 *(1.177 faktur)*** | — |
+| **2024** | 02 Jan–31 Des 2024 | 5.753 | 384 | Rp 36.475.921.461,16 | Rp 1.261.607.700,00 *(1.697 faktur)* | Rp 228.915.447,26 *(107 faktur)* | Rp 2.488.900,00 *(2 faktur)* | Selesai |
+| **Total 2024–2026** | — | **14.667** | — | **Rp 96.848.738.708,96** | **Rp 3.728.527.500,00 *(5.821 faktur)*** | **Rp 515.255.937,38 *(244 faktur)*** | **Rp 9.812.504.305,96 *(1.179 faktur)*** | — |
 
-*(Baris tahun 2024, 2023, dan 2022 akan ditambahkan seiring pemeriksaan file berikutnya.)*
+*(Baris tahun 2023 dan 2022 akan ditambahkan seiring pemeriksaan file berikutnya.)*
 
 ---
 
@@ -310,3 +311,131 @@ Top 10 pelanggan *overdue* 2025 *(sudah menunggak **311–432 hari** — sangat 
 ### 6. Catatan Teknis Pengolahan Data 2025
 - Kedua file CSV sangat bersih: **`ItemSum vs SubTotal > Rp 1 = 0`**, **0 *overlap*** antar file, dan **`DPP + PPN` cocok dengan `Header Total`** (selisih pembulatan total hanya Rp 13,38 dari Rp 26,89 Miliar).
 - Terlihat satu faktur berlabel tenaga penjual `(Kosong)` yang menyumbang **saldo piutang negatif `-Rp 1.712.700,00`** sehingga saldo piutang neto (`Rp 244,90 jt`) lebih kecil daripada total piutang overdue bruto (`Rp 246,61 jt`).
+
+---
+
+## Tahun 2024
+
+- **Sumber Data:** 2 file CSV flat di `data accurate/faktur_penjualan/csv/` (`rincian_faktur_penjualan_ptanugerahprima_2024_1.csv` & `rincian_faktur_penjualan_ptanugerahprima_2024_2.csv`; total 23.766 baris item, *overlap* 0 baris)
+- **Cut-Off Pengujian Jatuh Tempo:** 23 Desember 2026
+- **Status Dokumen:** `[TERVERIFIKASI]` *(rekonsiliasi internal CSV Accurate sangat bersih: `ItemSum vs SubTotal > Rp 1 = 0` faktur)* | `[INDIKASI/HIPOTESIS]` & `[PERLU KONFIRMASI]` *(penyebab pengurang faktur, gap pelunasan, dan faktur tanpa nama tenaga penjual)*
+
+### 1. Ringkasan Eksekutif & Rekapitulasi Total (`[TERVERIFIKASI]`)
+
+| Komponen | Nilai (Rp) | Keterangan |
+| :--- | ---: | :--- |
+| Jumlah Faktur Unik / Pelanggan Unik | **5.753 / 384** | Rentang: `2024-01-02` s/d `2024-12-31` |
+| Nilai Bruto (`Qty × @Harga`) | 48.043.042.526,00 | — |
+| Diskon Item | 10.305.513.364,84 | 21,45% dari nilai bruto |
+| `Header SubTotal` | 37.737.529.161,16 | Cocok 100% dengan jumlah baris item (`0` selisih > Rp 1) |
+| `Header Total Biaya` | 0,00 | — |
+| **`Header Total`** *(Tagihan Neto)* | **36.475.921.461,16** | — |
+| **Selisih `SubTotal + Biaya − Total`** | **1.261.607.700,00** | Muncul di **1.697 faktur** (29,5% dari total faktur) — indikasi diskon/potongan tingkat faktur |
+| `Total Pembayaran` (di modul Faktur) | 36.244.517.113,90 | — |
+| `Total Piutang` | 2.488.900,00 | Seluruhnya overdue (2 faktur) |
+| `Total Piutang Pajak` | 0,00 | — |
+| **Gap `Total − (Pembayaran + Piutang + Piutang Pajak)`** | **228.915.447,26** | Muncul di **107 faktur** (`> Rp 1`), **100% berstatus `Lunas`** — `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]` |
+| `Sum Penjualan` (DPP) | 32.861.482.673,16 | — |
+| `Sum PPN Barang` | 3.614.441.506,96 | `DPP + PPN = Rp 36.475.924.180,12` *(selisih pembulatan Rp 2.718,96 vs `Header Total`)* |
+
+### 2. Rekapitulasi per Status Faktur (`[TERVERIFIKASI]`)
+
+| Status | Jumlah Faktur | Total Faktur (Rp) | Pembayaran (Rp) | Piutang (Rp) |
+| :--- | ---: | ---: | ---: | ---: |
+| `Lunas` | 5.751 | 36.469.418.061,16 | 36.240.502.613,90 | 0,00 |
+| `Belum Lunas` | 2 | 6.503.400,00 | 4.014.500,00 | 2.488.900,00 |
+
+### 3. Rekapitulasi per Tenaga Penjual (`[TERVERIFIKASI]`)
+
+| Nama Tenaga Penjual | Faktur | Belum Lunas | SubTotal (Rp) | Pengurang Header (Rp) | % Pengurang Header | Total (Rp) | Piutang (Rp) |
+| :--- | ---: | ---: | ---: | ---: | :---: | ---: | ---: |
+| `(Kosong)` | 105 | 0 | **12.440.891.550,00** | 0,00 | 0,00% | 12.440.891.550,00 | 0,00 |
+| `Heroson Widjaja` | 562 | 1 | 6.025.920.555,23 | 186.988.000,00 | 3,10% | 5.838.932.555,23 | 259.000,00 |
+| `Sales 2` | 1.527 | 0 | 6.013.100.725,02 | 280.079.600,00 | 4,66% | 5.733.021.125,02 | 0,00 |
+| `Sales 1` | 1.651 | 0 | 5.770.164.278,46 | 318.555.400,00 | 5,52% | 5.451.608.878,46 | 0,00 |
+| `Sales 3` | 1.040 | 1 | 4.452.473.076,33 | 264.518.300,00 | **5,94%** | 4.187.954.776,33 | 2.229.900,00 |
+| `Sales 4` | 868 | 0 | 3.034.978.976,13 | 211.466.400,00 | **6,97%** | 2.823.512.576,13 | 0,00 |
+
+- **Temuan Korelasi Laba/Rugi 2024 vs 2025:** Sebanyak **105 faktur** tanpa nama tenaga penjual (`(Kosong)`) bernilai **Rp 12,44 Miliar** (34,1% omzet 2024) dengan diskon header 0%. Angka ini sejalan dengan saldo akun `Penjualan` (non-KIP) pada L/R 2024 sebesar **Rp 11,19 Miliar** yang kemudian turun menjadi **Rp 0** pada L/R 2025 *(Sumber: [01_Penelaahan_Laba_Rugi_2020-2026.md](file:///c:/Users/RB%20Yudha%20Rangga/OneDrive/Documents/Audit/Investigasi/ptanugerahprima-main/Kertas%20Kerja/01_Penelaahan_Laba_Rugi_2020-2026.md#L25))*. `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
+
+### 4. Rekapitulasi per Pembuat Data & per Bulan (`[TERVERIFIKASI]`)
+
+| Pembuat Data | Faktur | Total (Rp) | Pengurang Header (Rp) |
+| :--- | ---: | ---: | ---: |
+| `Desyana Ayu Wulandari` | 5.701 | 36.189.343.467,18 | 1.236.305.900,00 |
+| `Lastri Accounting` | 49 | 258.536.243,98 | 22.571.800,00 |
+| `Admin` | 3 | 28.041.750,00 | 2.730.000,00 |
+
+| Bulan | Faktur | SubTotal (Rp) | Pengurang Header (Rp) | Total (Rp) | Piutang (Rp) |
+| :---: | ---: | ---: | ---: | ---: | ---: |
+| `2024-01` | 429 | 3.313.639.759,95 | 23.738.000,00 | 3.289.901.759,95 | 2.229.900,00 |
+| `2024-02` | 402 | 3.414.004.643,91 | 28.570.000,00 | 3.385.434.643,91 | 0,00 |
+| `2024-03` | 337 | 3.846.860.642,33 | 27.145.000,00 | 3.819.715.642,33 | 0,00 |
+| `2024-04` | 246 | 1.907.852.714,83 | 56.399.200,00 | 1.851.453.514,83 | 0,00 |
+| `2024-05` | 496 | 3.394.490.891,51 | 113.643.800,00 | 3.280.847.091,51 | 0,00 |
+| `2024-06` | 505 | 3.253.597.996,53 | 128.286.600,00 | 3.125.311.396,53 | 0,00 |
+| `2024-07` | 882 | 4.433.027.319,11 | 219.394.200,00 | 4.213.633.119,11 | 0,00 |
+| `2024-08` | 675 | 3.215.304.005,66 | 127.607.500,00 | 3.087.696.505,66 | 0,00 |
+| `2024-09` | 539 | 3.409.464.430,36 | 174.700.800,00 | 3.234.763.630,36 | 0,00 |
+| `2024-10` | 528 | 3.590.688.769,43 | 146.115.200,00 | 3.444.573.569,43 | 259.000,00 |
+| `2024-11` | 399 | 2.104.239.511,06 | 113.719.600,00 | 1.990.519.911,06 | 0,00 |
+| `2024-12` | 315 | 1.854.358.476,49 | 102.287.800,00 | 1.752.070.676,49 | 0,00 |
+
+### 5. Temuan Prioritas & Daftar Sampel Uji Lanjut
+
+#### A. Gap `Total − (Pembayaran + Piutang + Piutang Pajak)` = **Rp 228.915.447,26** (107 faktur — 100% `Lunas`) `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
+Top 15 faktur dengan selisih terbesar:
+
+| No. Faktur | Tanggal | Pelanggan | Sales | Status | Total (Rp) | Pembayaran (Rp) | Piutang (Rp) | Selisih (Rp) |
+| :--- | :---: | :--- | :--- | :--- | ---: | ---: | ---: | ---: |
+| `INV/03/2024/00327` | 2024-03-26 | SEDERHANA DAGANG HUTAMA PT | `Sales 3` | `Lunas` | 20.353.275,00 | 0,00 | 0,00 | **20.353.275,00** |
+| `INV/05/2024/00494` | 2024-05-20 | PT Cinter Belosa Jaya | `Heroson Widjaja` | `Lunas` | 11.655.000,00 | 0,00 | 0,00 | **11.655.000,00** |
+| `INV/08/2024/00071` | 2024-08-02 | Sinar Mas Stationery | `Sales 4` | `Lunas` | 10.023.750,00 | 0,00 | 0,00 | **10.023.750,00** |
+| `INV/03/2024/00328` | 2024-03-28 | Mitra Agung | `Sales 1` | `Lunas` | 9.282.735,00 | 0,00 | 0,00 | **9.282.735,00** |
+| `INV/03/2024/00111` | 2024-03-08 | Wijaya Stationery | `Sales 4` | `Lunas` | 7.336.980,00 | 0,00 | 0,00 | **7.336.980,00** |
+| `INV/08/2024/00512` | 2024-08-23 | Florence,Tk | `Sales 3` | `Lunas` | 6.549.300,00 | 0,00 | 0,00 | **6.549.300,00** |
+| `INV/08/2024/00513` | 2024-08-23 | Makmur Stationary (Bogor) | `Sales 3` | `Lunas` | 6.309.900,00 | 525.825,00 | 0,00 | **5.784.075,00** |
+| `INV/09/2024/00186` | 2024-09-11 | Nusantara Grosir ATK | `Sales 2` | `Lunas` | 34.220.933,25 | 28.555.489,50 | 0,00 | **5.665.443,75** |
+| `INV/08/2024/00522` | 2024-08-23 | JAYA ABADI STATIONERY | `Sales 2` | `Lunas` | 5.001.750,00 | 0,00 | 0,00 | **5.001.750,00** |
+| `INV/10/2024/00185` | 2024-10-10 | Toko Hen Hen | `Sales 1` | `Lunas` | 4.885.650,00 | 0,00 | 0,00 | **4.885.650,00** |
+| `INV/08/2024/00089` | 2024-08-05 | Ridwan Irfandi | `Sales 2` | `Lunas` | 16.094.100,00 | 11.598.600,00 | 0,00 | **4.495.500,00** |
+| `INV/12/2024/00191` | 2024-12-17 | Sumber Jaya Stationery | `Sales 4` | `Lunas` | 4.266.000,00 | 0,00 | 0,00 | **4.266.000,00** |
+| `INV/09/2024/00079` | 2024-09-04 | Jaya Toko | `Sales 1` | `Lunas` | 4.187.700,00 | 0,00 | 0,00 | **4.187.700,00** |
+| `INV/08/2024/00664` | 2024-08-31 | ISTANA ATK | `Sales 1` | `Lunas` | 4.117.500,00 | 0,00 | 0,00 | **4.117.500,00** |
+| `INV/07/2024/00322` | 2024-07-12 | IDEP Toko | `Heroson Widjaja` | `Lunas` | 4.882.500,00 | 832.500,00 | 0,00 | **4.050.000,00** |
+
+> *Pola berulang lintas tahun:* **`SEDERHANA DAGANG HUTAMA PT` (`Sales 3`)** kembali menjadi **Gap #1** (setelah juga menempati #1 di 2025). Gabungan Gap 2024 + 2025 + 2026 kini mencapai **Rp 515.255.937,38 (244 faktur)**.
+
+#### B. Pengurang Header Faktur (`SubTotal + Biaya − Total`) = **Rp 1.261.607.700,00** (1.697 faktur) `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
+Top 10 faktur dengan pengurang tingkat faktur terbesar:
+
+| No. Faktur | Tanggal | Pelanggan | Sales | SubTotal (Rp) | Total (Rp) | Pengurang (Rp) | % |
+| :--- | :---: | :--- | :--- | ---: | ---: | ---: | :---: |
+| `INV/09/2024/00015` | 2024-09-02 | AA | `Heroson Widjaja` | 76.848.750,00 | 66.153.750,00 | 10.695.000,00 | 13,9% |
+| `INV/11/2024/00037` | 2024-11-04 | CV HARUM SARI PRIMA | `Sales 1` | 60.417.000,00 | 52.257.000,00 | 8.160.000,00 | 13,5% |
+| `INV/06/2024/00259` | 2024-06-18 | AA | `Heroson Widjaja` | 55.588.050,00 | 48.201.850,00 | 7.386.200,00 | 13,3% |
+| `INV/09/2024/00465` | 2024-09-26 | AA | `Heroson Widjaja` | 51.232.500,00 | 44.102.500,00 | 7.130.000,00 | 13,9% |
+| `INV/10/2024/00217` | 2024-10-12 | CV BELANJA INDO GLOBAL | `Sales 1` | 30.375.000,00 | 23.375.000,00 | 7.000.000,00 | **23,0%** |
+| `INV/09/2024/00035` | 2024-09-03 | SEDERHANA DAGANG HUTAMA PT | `Sales 3` | 43.865.775,00 | 37.475.775,00 | 6.390.000,00 | 14,6% |
+| `INV/11/2024/00036` | 2024-11-04 | CV HARUM SARI PRIMA | `Sales 1` | 48.657.600,00 | 42.571.200,00 | 6.086.400,00 | 12,5% |
+| `INV/06/2024/00368` | 2024-06-24 | Hon Fui | `Sales 3` | 37.599.480,00 | 32.051.880,00 | 5.547.600,00 | 14,8% |
+| `INV/06/2024/00011` | 2024-06-03 | IDEP Toko | `Heroson Widjaja` | 54.945.000,00 | 49.665.000,00 | 5.280.000,00 | 9,6% |
+| `INV/11/2024/00334` | 2024-11-25 | SEDERHANA DAGANG HUTAMA PT | `Sales 3` | 34.023.015,00 | 28.816.215,00 | 5.206.800,00 | 15,3% |
+
+#### C. Piutang Lewat Jatuh Tempo per 23 Des 2026 — **Rp 2.488.900,00** (2 faktur) `[PERLU KONFIRMASI]`
+- `INV/01/2024/00409` (JT `2024-03-01`, 1.027 hari) — `WIDYA GRAHA PD.` (`Sales 3`): **Rp 2.229.900,00** *(dari Total Rp 5.229.900,00)*
+- `INV/10/2024/00282` (JT `2024-12-15`, 738 hari) — `YENI ROSWITA` (`Heroson Widjaja`): **Rp 259.000,00** *(dari Total Rp 1.273.500,00)*
+
+#### D. Anomali Formula Diskon Item & Diskon Efektif Tinggi `[INDIKASI/HIPOTESIS]`
+- **5 baris tanpa string `Diskon %`, namun `Total Harga < Qty × @Harga`:**
+  - `INV/07/2024/00390` (`FIBF5004`): `1 × 1.830.000` → `1.390.800,00` (selisih `-439.200,00`)
+  - `INV/04/2024/00068` (`FFDA4012`): `1 × 1.173.000` → `793.974,38` (selisih `-379.025,63`)
+  - `INV/02/2024/00083` (`FICH4052`): `1 × 284.400` → `213.300,00` (selisih `-71.100,00`)
+  - `INV/05/2024/00113` (`FINBS012`): `12 × 11.800` → `97.704,00` (selisih `-43.896,00`)
+  - `INV/06/2024/00227` (`FIEFM002`): `4 × 14.000` → `42.000,00` (selisih `-14.000,00`)
+- **2 faktur dengan diskon efektif > 50%:**
+  - `INV/09/2024/00162` (2024-09-09, `Ani Jaya ( cibitung )`, `Sales 4`): Gross `1.830.000,00` → Total `532.500,00` (**70,9%**)
+  - `INV/09/2024/00379` (2024-09-23, `HIDUP BARU Stationery`, `Sales 4`): Gross `6.990.000,00` → Total `3.261.720,00` (**53,3%**)
+
+### 6. Catatan Teknis Pengolahan Data 2024
+- Kedua file CSV sangat bersih: **`ItemSum vs SubTotal > Rp 1 = 0`**, **0 *overlap*** antar file, dan **`DPP + PPN` cocok dengan `Header Total`** (selisih pembulatan total Rp 2.718,96 dari Rp 36,48 Miliar).
