@@ -12,8 +12,10 @@
 | Tahun | Cakupan Tanggal | Jumlah Faktur | Pelanggan Unik | Total Faktur (`Header Total`) | Diskon/Pengurang Header (`Sub+Biaya−Total`) | Gap `Total − (Bayar+Piutang)` | Piutang Lewat Jatuh Tempo | Status |
 | :---: | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
 | **2026** | 05 Jan–22 Des 2026 | 4.400 | 343 | Rp 33.481.566.039,64 | Rp 1.147.581.300,00 *(2.004 faktur)* | Rp 92.936.360,19 *(50 faktur)* | Rp 9.563.407.466,41 *(1.140 faktur)* | Selesai |
+| **2025** | 02 Jan–31 Des 2025 | 4.514 | 362 | Rp 26.891.251.208,16 | Rp 1.319.338.500,00 *(2.120 faktur)* | Rp 193.404.129,93 *(87 faktur)* | Rp 246.607.939,55 *(37 faktur)* | Selesai |
+| **Total 2025–2026** | — | **8.914** | — | **Rp 60.372.817.247,80** | **Rp 2.466.919.800,00 *(4.124 faktur)*** | **Rp 286.340.490,12 *(137 faktur)*** | **Rp 9.810.015.405,96 *(1.177 faktur)*** | — |
 
-*(Baris tahun 2025, 2024, 2023, dan 2022 akan ditambahkan seiring pemeriksaan file berikutnya.)*
+*(Baris tahun 2024, 2023, dan 2022 akan ditambahkan seiring pemeriksaan file berikutnya.)*
 
 ---
 
@@ -171,4 +173,140 @@ Ditemukan 2 baris dengan string diskon bertingkat yang terpotong tanda titik di 
    - Ke mana uang masuk atas **Rp 20,57 Miliar** `Pembayaran` faktur 2026 (Bank resmi vs Kas/perantara) — lalu cocokkan dengan **Rekening Koran Bank asli**.
 2. Konfirmasi tertulis kepada **10 pelanggan *overdue* terbesar** (terutama `CV BELANJA INDO GLOBAL`, `IDEP Toko`, `KALAWATU PRIMA`, `Nusantara Grosir ATK`, dan `PT SUNLI SAMA SUKSES`).
 3. Minta dokumen persetujuan/kebijakan diskon untuk memverifikasi **Rp 1,15 Miliar pengurang tingkat faktur**.
-4. Lanjutkan pemeriksaan tahun berikutnya (`2025` — terlihat file `rincian_faktur_penjualan_ptanugerahprima_2025_1.xlsx` sudah tersedia di folder `data accurate/faktur_penjualan/`).
+4. Lanjutkan pemeriksaan tahun berikutnya (`2025` — lihat bagian di bawah ini).
+
+---
+
+## Tahun 2025
+
+- **Sumber Data:** 2 file CSV flat di `data accurate/faktur_penjualan/csv/` (`rincian_faktur_penjualan_ptanugerahprima_2025_1.csv` & `rincian_faktur_penjualan_ptanugerahprima_2025_2.csv`; total 23.640 baris item, *overlap* 0 baris)
+- **Cut-Off Pengujian Jatuh Tempo:** 23 Desember 2026
+- **Status Dokumen:** `[TERVERIFIKASI]` *(rekonsiliasi internal CSV Accurate sangat bersih: `ItemSum vs SubTotal > Rp 1 = 0` faktur)* | `[INDIKASI/HIPOTESIS]` & `[PERLU KONFIRMASI]` *(penyebab pengurang faktur, gap pelunasan, dan piutang lewat jatuh tempo)*
+
+### 1. Ringkasan Eksekutif & Rekapitulasi Total (`[TERVERIFIKASI]`)
+
+| Komponen | Nilai (Rp) | Keterangan |
+| :--- | ---: | :--- |
+| Jumlah Faktur Unik / Pelanggan Unik | **4.514 / 362** | Rentang: `2025-01-02` s/d `2025-12-31` |
+| Nilai Bruto (`Qty × @Harga`) | 39.389.518.758,00 | — |
+| Diskon Item | 11.178.929.049,84 | 28,38% dari nilai bruto |
+| `Header SubTotal` | 28.210.589.708,16 | Cocok 100% dengan jumlah baris item (`0` selisih > Rp 1) |
+| `Header Total Biaya` | 0,00 | — |
+| **`Header Total`** *(Tagihan Neto)* | **26.891.251.208,16** | — |
+| **Selisih `SubTotal + Biaya − Total`** | **1.319.338.500,00** | Muncul di **2.120 faktur** (47,0% dari total faktur) — indikasi diskon/potongan tingkat faktur |
+| `Total Pembayaran` (di modul Faktur) | 26.452.951.838,68 | — |
+| `Total Piutang` | 244.895.239,55 | Neto *(terdapat saldo negatif `-Rp 1.712.700,00` pada faktur tanpa nama sales; piutang overdue bruto = `Rp 246.607.939,55`)* |
+| `Total Piutang Pajak` | 0,00 | — |
+| **Gap `Total − (Pembayaran + Piutang + Piutang Pajak)`** | **193.404.129,93** | Muncul di **87 faktur** (`> Rp 1`), **99,1% (`Rp 191.691.429,93`) pada status `Lunas`** — `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]` |
+| `Sum Penjualan` (DPP) | 24.226.352.453,16 | — |
+| `Sum PPN Barang` | 2.664.898.768,38 | `DPP + PPN = Rp 26.891.251.221,54` *(selisih pembulatan Rp 13,38 vs `Header Total`!)* |
+
+### 2. Rekapitulasi per Status Faktur (`[TERVERIFIKASI]`)
+
+| Status | Jumlah Faktur | Total Faktur (Rp) | Pembayaran (Rp) | Piutang (Rp) |
+| :--- | ---: | ---: | ---: | ---: |
+| `Lunas` | 4.476 | 26.521.093.728,50 | 26.329.402.298,58 | 0,00 |
+| `Belum Lunas` | 38 | 370.157.479,66 | 123.549.540,10 | 244.895.239,55 |
+
+### 3. Rekapitulasi per Tenaga Penjual (`[TERVERIFIKASI]`)
+
+| Nama Tenaga Penjual | Faktur | Belum Lunas | SubTotal (Rp) | Pengurang Header (Rp) | % Pengurang Header | Total (Rp) | Piutang (Rp) |
+| :--- | ---: | ---: | ---: | ---: | :---: | ---: | ---: |
+| `Sales 2` | 1.099 | 1 | 6.916.951.099,57 | 310.098.500,00 | 4,48% | 6.606.852.599,57 | 1.585.600,00 |
+| `Sales 1` | 1.499 | 23 | 6.858.605.723,18 | 353.567.700,00 | 5,16% | 6.505.038.023,18 | 177.375.970,99 |
+| `Heroson Widjaja` | 419 | 5 | 5.551.415.917,00 | 142.299.000,00 | 2,56% | 5.409.116.917,00 | 27.448.329,56 |
+| `Sales 3` | 731 | 2 | 4.422.513.690,60 | 291.768.100,00 | **6,60%** | 4.130.745.590,60 | 1.801.990,00 |
+| `Sales 4` | 755 | 6 | 4.227.857.752,26 | 221.605.200,00 | 5,24% | 4.006.252.552,26 | 38.396.049,00 |
+| `(Kosong)` | 11 | 1 | 233.245.525,56 | 0,00 | 0,00% | 233.245.525,56 | -1.712.700,00 |
+
+- **Pola Konsisten dengan 2026:** `Sales 3` kembali mencatat **rasio pengurang header tertinggi** (**6,60%** di 2025 dan **5,49%** di 2026), dibanding `Heroson Widjaja` (2,56% di 2025 dan 1,67% di 2026). `[INDIKASI/HIPOTESIS]`
+
+### 4. Rekapitulasi per Pembuat Data & per Bulan (`[TERVERIFIKASI]`)
+
+| Pembuat Data | Faktur | Total (Rp) | Pengurang Header (Rp) |
+| :--- | ---: | ---: | ---: |
+| `Miranda` | 3.851 | 22.927.021.609,63 | 1.081.425.000,00 |
+| `Desyana Ayu Wulandari` | 634 | 3.653.119.765,78 | 228.763.300,00 |
+| `Lastri Accounting` | 29 | 311.109.832,75 | 9.150.200,00 |
+
+| Bulan | Faktur | SubTotal (Rp) | Pengurang Header (Rp) | Total (Rp) | Piutang (Rp) |
+| :---: | ---: | ---: | ---: | ---: | ---: |
+| `2025-01` | 372 | 2.525.230.288,12 | 166.649.000,00 | 2.358.581.288,12 | 0,00 |
+| `2025-02` | 303 | 1.676.417.329,56 | 75.435.900,00 | 1.600.981.429,56 | 2.722.415,00 |
+| `2025-03` | 212 | 1.194.272.504,55 | 55.211.600,00 | 1.139.060.904,55 | 0,00 |
+| `2025-04` | 266 | 1.675.751.934,74 | 84.617.000,00 | 1.591.134.934,74 | 1.585.600,00 |
+| `2025-05` | 362 | 2.187.253.234,95 | 95.061.000,00 | 2.092.192.234,95 | 0,00 |
+| `2025-06` | 352 | 2.516.694.743,71 | 102.282.700,00 | 2.414.412.043,71 | 0,00 |
+| `2025-07` | 616 | 3.734.051.402,88 | 177.394.200,00 | 3.556.657.202,88 | 3.686.128,00 |
+| `2025-08` | 544 | 3.124.646.134,08 | 140.247.800,00 | 2.984.398.334,08 | 2.510.150,00 |
+| `2025-09` | 424 | 2.582.647.746,59 | 106.202.000,00 | 2.476.445.746,59 | 23.103.735,20 |
+| `2025-10` | 408 | 2.636.671.459,06 | 112.401.300,00 | 2.524.270.159,06 | 91.772.971,15 |
+| `2025-11` | 347 | 2.064.620.731,96 | 99.525.700,00 | 1.965.095.031,96 | 66.278.601,48 |
+| `2025-12` | 308 | 2.292.332.197,97 | 104.310.300,00 | 2.188.021.897,97 | 53.235.638,73 |
+
+### 5. Temuan Prioritas & Daftar Sampel Uji Lanjut
+
+#### A. Gap `Total − (Pembayaran + Piutang + Piutang Pajak)` = **Rp 193.404.129,93** (87 faktur) `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
+Top 15 faktur (seluruhnya berstatus **`Lunas`** — perlu segera dicocokkan ke **Retur Penjualan / Kredit Memo / Uang Muka / Penerimaan Penjualan**):
+
+| No. Faktur | Tanggal | Pelanggan | Sales | Status | Total (Rp) | Pembayaran (Rp) | Piutang (Rp) | Selisih (Rp) |
+| :--- | :---: | :--- | :--- | :--- | ---: | ---: | ---: | ---: |
+| `INV/03/2025/00144` | 2025-03-17 | SEDERHANA DAGANG HUTAMA PT | `Sales 3` | `Lunas` | 21.945.000,00 | 0,00 | 0,00 | **21.945.000,00** |
+| `INV/09/2025/00404` | 2025-09-30 | Gallery Stationery | `Sales 4` | `Lunas` | 53.324.150,10 | 40.293.275,10 | 0,00 | **13.030.875,00** |
+| `INV/03/2025/00208` | 2025-03-26 | SEDERHANA DAGANG HUTAMA PT | `Sales 3` | `Lunas` | 10.431.000,00 | 0,00 | 0,00 | **10.431.000,00** |
+| `INV/05/2025/00360` | 2025-05-31 | KALAWATU PRIMA | `Sales 1` | `Lunas` | 18.681.750,00 | 9.340.875,00 | 0,00 | **9.340.875,00** |
+| `INV/04/2025/00157` | 2025-04-22 | SEDERHANA DAGANG HUTAMA PT | `Sales 3` | `Lunas` | 8.894.778,75 | 0,00 | 0,00 | **8.894.778,75** |
+| `INV/05/2025/00297` | 2025-05-27 | Toko Sejati Stationery | `Sales 2` | `Lunas` | 6.075.000,00 | 0,00 | 0,00 | **6.075.000,00** |
+| `INV/12/2025/00168` | 2025-12-13 | JAYA ABADI STATIONERY | `Sales 2` | `Lunas` | 30.078.945,00 | 24.037.357,50 | 0,00 | **6.041.587,50** |
+| `INV/08/2025/00386` | 2025-08-22 | RINI STATIONARY | `Sales 4` | `Lunas` | 5.495.853,60 | 0,00 | 0,00 | **5.495.853,60** |
+| `INV/05/2025/00292` | 2025-05-27 | LESMIGO 3 | `Sales 4` | `Lunas` | 5.187.836,00 | 0,00 | 0,00 | **5.187.836,00** |
+| `INV/10/2025/00367` | 2025-10-29 | JAYA ABADI STATIONERY | `Sales 2` | `Lunas` | 35.200.788,75 | 30.054.251,25 | 0,00 | **5.146.537,50** |
+| `INV/10/2025/00076` | 2025-10-07 | SINAR KENCANA CV. | `Sales 3` | `Lunas` | 8.253.480,00 | 3.716.280,00 | 0,00 | **4.537.200,00** |
+| `INV/05/2025/00291` | 2025-05-27 | SINAR KENCANA CV. | `Sales 3` | `Lunas` | 26.670.091,00 | 22.911.691,00 | 0,00 | **3.758.400,00** |
+| `INV/02/2025/00100` | 2025-02-11 | Toko Kartika | `Sales 1` | `Lunas` | 5.793.100,00 | 2.099.500,00 | 0,00 | **3.693.600,00** |
+| `INV/03/2025/00169` | 2025-03-19 | SAMA SAMA SUNLI | `Sales 2` | `Lunas` | 7.020.000,00 | 3.465.000,00 | 0,00 | **3.555.000,00** |
+| `INV/04/2025/00247` | 2025-04-30 | SINAR KENCANA CV. | `Sales 3` | `Lunas` | 8.430.228,00 | 5.120.352,00 | 0,00 | **3.309.876,00** |
+
+> *Sorotan pola:* **`SEDERHANA DAGANG HUTAMA PT` (`Sales 3`)** muncul 3 kali di Top 5 (`INV/03/2025/00144`, `INV/03/2025/00208`, `INV/04/2025/00157`) dengan total **`Rp 41.270.778,75`** berstatus `Lunas` namun `Pembayaran = 0`. Pelanggan ini wajib diprioritaskan pada uji silang retur & konfirmasi pelanggan.
+
+#### B. Pengurang Header Faktur (`SubTotal + Biaya − Total`) = **Rp 1.319.338.500,00** (2.120 faktur) `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
+Top 10 faktur dengan pengurang tingkat faktur terbesar:
+
+| No. Faktur | Tanggal | Pelanggan | Sales | SubTotal (Rp) | Total (Rp) | Pengurang (Rp) | % |
+| :--- | :---: | :--- | :--- | ---: | ---: | ---: | :---: |
+| `INV/09/2025/00038` | 2025-09-03 | SEDERHANA DAGANG HUTAMA PT | `Sales 3` | 77.598.517,50 | 69.201.317,50 | 8.397.200,00 | 10,8% |
+| `INV/08/2025/00358` | 2025-08-21 | IDEP Toko | `Heroson Widjaja` | 53.719.782,19 | 47.089.782,19 | 6.630.000,00 | 12,3% |
+| `INV/06/2025/00196` | 2025-06-19 | AA | `Heroson Widjaja` | 49.005.000,00 | 43.285.000,00 | 5.720.000,00 | 11,7% |
+| `INV/12/2025/00021` | 2025-12-02 | AA | `Heroson Widjaja` | 78.286.601,25 | 72.696.601,25 | 5.590.000,00 | 7,1% |
+| `INV/05/2025/00193` | 2025-05-21 | Hon Fui | `Sales 3` | 68.913.957,60 | 63.392.957,60 | 5.521.000,00 | 8,0% |
+| `INV/11/2025/00240` | 2025-11-20 | Toko Kartika | `Sales 1` | 29.548.800,00 | 24.993.800,00 | 4.555.000,00 | 15,4% |
+| `INV/01/2025/00034` | 2025-01-06 | TIMUR SEJAHTERA | `Sales 1` | 27.562.500,00 | 23.012.500,00 | 4.550.000,00 | 16,5% |
+| `INV/09/2025/00180` | 2025-09-12 | Hon Fui | `Sales 3` | 43.435.265,40 | 38.939.265,40 | 4.496.000,00 | 10,4% |
+| `INV/01/2025/00305` | 2025-01-23 | Hon Fui | `Sales 3` | 49.099.230,00 | 44.655.030,00 | 4.444.200,00 | 9,1% |
+| `INV/08/2025/00330` | 2025-08-19 | CV KAKA | `Heroson Widjaja` | 36.731.475,00 | 32.311.475,00 | 4.420.000,00 | 12,0% |
+
+#### C. Piutang Lewat Jatuh Tempo per 23 Des 2026 — **Rp 246.607.939,55** (37 faktur) `[PERLU KONFIRMASI]`
+Top 10 pelanggan *overdue* 2025 *(sudah menunggak **311–432 hari** — sangat prioritas untuk dikonfirmasi apakah benar belum dibayar atau sudah dibayar lewat sales)*:
+
+| Pelanggan | Faktur Overdue | Piutang Overdue (Rp) |
+| :--- | ---: | ---: |
+| **KALAWATU PRIMA** | **21** | **175.932.365,99** *(71,3%)* |
+| Toko Buku Ani Jaya | 4 | 32.652.224,00 |
+| GALERI PENA | 1 | 12.881.331,60 |
+| Bangkit Mandiri Wibawa | 3 | 7.548.628,00 |
+| PT Mulia Makmur Lestari | 1 | 7.018.369,96 |
+| Sahabat Stationery | 1 | 3.581.400,00 |
+| PT Dutha Citras Servindo | 1 | 2.162.425,00 |
+| Toko 21 | 1 | 1.585.600,00 |
+| Toko Alisa Stationery | 1 | 1.278.600,00 |
+| RIMA STATIONERI | 1 | 1.242.000,00 |
+
+> *Lintas tahun:* **`KALAWATU PRIMA` (`Sales 1`)** memiliki piutang *overdue* **Rp 175,93 jt (2025)** + **Rp 616,82 jt (2026)** = **Rp 792.750.201,89 (48 faktur)**.
+
+#### D. Anomali Formula Diskon Item & Diskon Efektif Tinggi `[INDIKASI/HIPOTESIS]`
+- **Formula diskon terpotong titik (1 baris):** `INV/12/2025/00285` (2025-12-24, `FFBFA509`, `2 × 1.350.000`, `Disc: 25+2.`): Ekspektasi `1.984.500,00` vs Aktual `1.723.629,38` (**selisih `-260.870,63`** — pola identik dengan `INV/01/2026/00062` di tahun 2026).
+- **Diskon efektif > 50% (1 faktur):** `INV/11/2025/00271` (2025-11-24, `Nusantara Grosir ATK`, `Sales 2`): Gross `3.537.600,00` → Total `1.368.678,00` (**61,3%**).
+
+### 6. Catatan Teknis Pengolahan Data 2025
+- Kedua file CSV sangat bersih: **`ItemSum vs SubTotal > Rp 1 = 0`**, **0 *overlap*** antar file, dan **`DPP + PPN` cocok dengan `Header Total`** (selisih pembulatan total hanya Rp 13,38 dari Rp 26,89 Miliar).
+- Terlihat satu faktur berlabel tenaga penjual `(Kosong)` yang menyumbang **saldo piutang negatif `-Rp 1.712.700,00`** sehingga saldo piutang neto (`Rp 244,90 jt`) lebih kecil daripada total piutang overdue bruto (`Rp 246,61 jt`).
