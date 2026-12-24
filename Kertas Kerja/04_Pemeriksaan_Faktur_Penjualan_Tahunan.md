@@ -14,9 +14,13 @@
 | **2026** | 05 Jan–22 Des 2026 | 4.400 | 343 | Rp 33.481.566.039,64 | Rp 1.147.581.300,00 *(2.004 faktur)* | Rp 92.936.360,19 *(50 faktur)* | Rp 9.563.407.466,41 *(1.140 faktur)* | Selesai |
 | **2025** | 02 Jan–31 Des 2025 | 4.514 | 362 | Rp 26.891.251.208,16 | Rp 1.319.338.500,00 *(2.120 faktur)* | Rp 193.404.129,93 *(87 faktur)* | Rp 246.607.939,55 *(37 faktur)* | Selesai |
 | **2024** | 02 Jan–31 Des 2024 | 5.753 | 384 | Rp 36.475.921.461,16 | Rp 1.261.607.700,00 *(1.697 faktur)* | Rp 228.915.447,26 *(107 faktur)* | Rp 2.488.900,00 *(2 faktur)* | Selesai |
-| **Total 2024–2026** | — | **14.667** | — | **Rp 96.848.738.708,96** | **Rp 3.728.527.500,00 *(5.821 faktur)*** | **Rp 515.255.937,38 *(244 faktur)*** | **Rp 9.812.504.305,96 *(1.179 faktur)*** | — |
+| **2023** *(s/d Okt)* | 02 Jan–31 Okt 2023* | 3.822 | 362 | Rp 29.140.912.347,62 | Rp 429.147.000,10 *(455 faktur)* | Rp 752.628.668,56 *(92 faktur)** | Rp 0,00 *(0 faktur)* | Selesai *(Nov–Des belum ada)* |
+| **2022** *(s/d Okt)* | 03 Jan–31 Okt 2022* | 4.554 | 399 | Rp 31.221.054.123,07 | Rp -366.300,00 *(1 faktur)*** | Rp 651.624.858,26 *(153 faktur)*** | Rp 0,00 *(0 faktur)* | Selesai *(Nov–Des belum ada)* |
+| **2021** | 05 Jan–31 Des 2021 | 6.192 | 553 | Rp 33.184.337.433,89 | Rp -348.749.213,36 *(68 faktur)**** | Rp 892.209.486,20 *(232 faktur)* | Rp 0,00 *(0 faktur)* | Selesai |
+| **2020** *(Nov–Des)* | 26 Nov–23 Des 2020 | 329 | 157 | Rp 940.082.086,74 | Rp 0,00 *(0 faktur)* | Rp 6.588.592,50 *(4 faktur)* | Rp 0,00 *(0 faktur)* | Selesai |
+| **Total 2020–2026** | — | **29.564** | — | **Rp 191.335.124.700,28** | **Rp 3.808.558.986,74 *(6.345 faktur)*** | **Rp 2.818.307.542,90 *(725 faktur)*** | **Rp 9.812.504.305,96 *(1.179 faktur)*** | **Lengkap** |
 
-*(Baris tahun 2023 dan 2022 akan ditambahkan seiring pemeriksaan file berikutnya.)*
+*(\*Catatan 2023: data CSV hanya mencakup Jan–Okt 2023; dan Rp 470,75 jt dari Gap 2023 cocok secara DPP dengan `Retur Penjualan (Umum)` Feb 2023 Rp -424,10 jt. \*\*Catatan 2022: data CSV hanya mencakup Jan–Okt 2022; tidak terdapat pengurang header (1 faktur berselisih `-Rp 366.300,00` atau +11% PPN di atas SubTotal); dan Rp 244,20 jt dari Gap 2022 cocok secara DPP dengan `Retur Penjualan` Mei 2022 Rp -220,00 jt. \*\*\*Catatan 2021: selisih header negatif `-Rp 348,75 jt` berasal dari penambahan PPN 10% di atas `SubTotal` pada faktur `PT KHARISMA INTERPLAST PRA` Mei–Agt 2021. Seluruh rentang tahun 2020–2026 yang tersedia telah selesai diperiksa.)*
 
 ---
 
@@ -439,3 +443,353 @@ Top 10 faktur dengan pengurang tingkat faktur terbesar:
 
 ### 6. Catatan Teknis Pengolahan Data 2024
 - Kedua file CSV sangat bersih: **`ItemSum vs SubTotal > Rp 1 = 0`**, **0 *overlap*** antar file, dan **`DPP + PPN` cocok dengan `Header Total`** (selisih pembulatan total Rp 2.718,96 dari Rp 36,48 Miliar).
+
+---
+
+## Tahun 2023 *(Januari–Oktober)*
+
+- **Sumber Data:** 2 file CSV flat di `data accurate/faktur_penjualan/csv/` (`rincian_faktur_penjualan_ptanugerahprima_2023_1.csv` & `rincian_faktur_penjualan_ptanugerahprima_2023_2.csv`; total 18.049 baris item unik setelah melewati **8.580 baris *overlap*** antar file)
+- **Peringatan Cakupan Data:** `[PERLU KONFIRMASI]` Data hanya mencakup **`2023-01-02` s/d `2023-10-31`** — transaksi **November dan Desember 2023 belum tersedia** di file ekspor.
+- **Status Dokumen:** `[TERVERIFIKASI]` *(rekonsiliasi internal CSV bersih: `ItemSum vs SubTotal > Rp 1 = 0` faktur)* | `[INDIKASI/HIPOTESIS]` & `[PERLU KONFIRMASI]` *(penyebab pengurang faktur, gap pelunasan, dan anomali harga item)*
+
+### 1. Ringkasan Eksekutif & Rekapitulasi Total (`[TERVERIFIKASI]`)
+
+| Komponen | Nilai (Rp) | Keterangan |
+| :--- | ---: | :--- |
+| Jumlah Faktur Unik / Pelanggan Unik | **3.822 / 362** | Rentang: `2023-01-02` s/d `2023-10-31` *(Nov–Des belum ada)* |
+| Nilai Bruto (`Qty × @Harga`) | 37.771.948.641,00 | — |
+| Diskon Item | 8.201.889.293,28 | 21,71% dari nilai bruto |
+| `Header SubTotal` | 29.570.059.347,72 | Cocok 100% dengan jumlah baris item (`0` selisih > Rp 1) |
+| `Header Total Biaya` | 0,00 | — |
+| **`Header Total`** *(Tagihan Neto)* | **29.140.912.347,62** | — |
+| **Selisih `SubTotal + Biaya − Total`** | **429.147.000,10** | Muncul di **455 faktur** *(baru dimulai sejak **April 2023**; Jan–Mar Rp 0)* |
+| `Total Pembayaran` (di modul Faktur) | 28.388.283.679,06 | — |
+| `Total Piutang` | 0,00 | Seluruh 3.822 faktur berstatus **`Lunas`** |
+| **Gap `Total − (Pembayaran + Piutang)`** | **752.628.668,56** | **92 faktur (`100% Lunas`)** — *Rp 470,75 jt di antaranya terindikasi retur penuh Feb 2023 (lihat 5.A); sisa **Rp 281,88 jt** masih perlu ditelusuri* |
+| `Sum Penjualan` (DPP) | 26.253.142.001,62 | — |
+| `Sum PPN Barang` | 2.887.772.156,12 | `DPP + PPN = Rp 29.140.914.157,74` *(selisih pembulatan Rp 1.810,12)* |
+
+### 2. Rekapitulasi per Tenaga Penjual (`[TERVERIFIKASI]`)
+
+| Nama Tenaga Penjual | Faktur | SubTotal (Rp) | Pengurang Header (Rp) | % Pengurang Header | Total (Rp) |
+| :--- | ---: | ---: | ---: | :---: | ---: |
+| `(Kosong)` | 56 | 9.906.770.407,75 | 0,00 | 0,00% | 9.906.770.407,75 |
+| `Sales 2` | 1.077 | 4.829.054.953,90 | 110.490.000,00 | 2,29% | 4.718.564.953,90 |
+| `Sales 1` | 1.030 | 4.373.738.577,32 | 145.109.000,00 | **3,32%** | 4.228.629.577,32 |
+| `Sales 3` | 785 | 3.901.255.911,46 | 27.293.000,10 | 0,70% | 3.873.962.911,36 |
+| `Heroson Widjaja` | 252 | 3.918.943.209,96 | 91.535.000,00 | 2,34% | 3.827.408.209,96 |
+| `Sales 4` | 622 | 2.640.296.287,34 | 54.720.000,00 | 2,07% | 2.585.576.287,34 |
+
+### 3. Rekapitulasi per Pembuat Data & per Bulan (`[TERVERIFIKASI]`)
+
+| Pembuat Data | Faktur | Total (Rp) | Pengurang Header (Rp) |
+| :--- | ---: | ---: | ---: |
+| `Desyana Ayu Wulandari` | 3.808 | 29.095.076.723,62 | 427.702.000,10 |
+| `Lastri Accounting` | 14 | 45.835.624,00 | 1.445.000,00 |
+
+| Bulan | Faktur | SubTotal (Rp) | Pengurang Header (Rp) | Total (Rp) |
+| :---: | ---: | ---: | ---: | ---: |
+| `2023-01` | 425 | 2.796.196.176,68 | 0,00 | 2.796.196.176,68 |
+| `2023-02` | 338 | 2.731.464.939,30 | 0,00 | 2.731.464.939,30 |
+| `2023-03` | 293 | 3.039.953.275,58 | 0,00 | 3.039.953.275,58 |
+| `2023-04` | 91 | 1.726.464.086,63 | **27.477.000,00** | 1.698.987.086,63 |
+| `2023-05` | 394 | 3.473.427.145,75 | 75.223.000,00 | 3.398.204.145,75 |
+| `2023-06` | 372 | 3.867.593.579,68 | 81.367.000,00 | 3.786.226.579,68 |
+| `2023-07` | 488 | 2.711.295.293,63 | 76.408.000,00 | 2.634.887.293,63 |
+| `2023-08` | 491 | 2.278.595.655,88 | 70.390.000,00 | 2.208.205.655,88 |
+| `2023-09` | 461 | 3.230.743.024,39 | 53.593.000,10 | 3.177.150.024,29 |
+| `2023-10` | 469 | 3.714.326.170,22 | 44.689.000,00 | 3.669.637.170,22 |
+
+> **Temuan Tren:** Praktik **pengurang tingkat faktur (`SubTotal − Total`) baru muncul mulai April 2023** (Jan–Mar 2023 bernilai Rp 0).
+
+### 4. Temuan Prioritas & Korelasi Laba/Rugi
+
+#### A. Gap `Total − (Pembayaran + Piutang)` = **Rp 752.628.668,56** (92 faktur — 100% `Lunas`) `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
+- **Korelasi Kuat dengan L/R Februari 2023 (`Retur Penjualan Umum Rp -424.099.100`):**
+  - Dua faktur `PT KHARISMA INTERPLAST PRA` (`(Kosong)`) tanggal **02 Feb 2023** tercatat `Lunas` dengan `Pembayaran = 0`:
+    - `INV/02/2023/00065`: **Rp 375.000.000,00**
+    - `INV/02/2023/00066`: **Rp 95.750.000,00**
+  - Total bruto kedua faktur = **Rp 470.750.000,00**, yang nilai DPP-nya (`÷ 1,11`) = **Rp 424.099.099,10** — cocok dengan anomali **`Retur Penjualan (Umum)` Feb 2023 (`Rp -424.099.100`)** pada `KKP-TAHAP1-01`. `[INDIKASI/HIPOTESIS]` *(Tetap perlu bukti fisik retur & konfirmasi alasan retur 100%.)*
+- **Sisa Gap di luar 2 faktur KIP tersebut = Rp 281.878.668,56 (90 faktur `Lunas`)**:
+
+| No. Faktur | Tanggal | Pelanggan | Sales | Total (Rp) | Pembayaran (Rp) | Selisih (Rp) |
+| :--- | :---: | :--- | :--- | ---: | ---: | ---: |
+| `INV/06/2023/00201` | 2023-06-17 | **Megah Jaya Global** | `Sales 1` | 48.250.000,00 | 0,00 | **48.250.000,00** |
+| `INV/01/2023/00024` | 2023-01-03 | PD Embun Pagi | `Sales 1` | 29.291.625,00 | 1.235.250,00 | **28.056.375,00** |
+| `INV/01/2023/00112` | 2023-01-10 | PD Embun Pagi | `Sales 1` | 25.479.562,50 | 13.299.187,50 | **12.180.375,00** |
+| `INV/08/2023/00095` | 2023-08-07 | **Megah Jaya Global** | `Sales 1` | 13.255.920,00 | 1.575.936,00 | **11.679.984,00** |
+| `INV/09/2023/00257` | 2023-09-19 | **Megah Jaya Global** | `Sales 1` | 10.853.370,00 | 0,00 | **10.853.370,00** |
+| `INV/07/2023/00425` | 2023-07-27 | Toko Sejati Stationery | `Sales 2` | 12.203.654,40 | 3.536.006,40 | **8.667.648,00** |
+| `INV/10/2023/00455` | 2023-10-31 | Hon Fui | `Sales 3` | 12.624.930,00 | 5.226.187,50 | **7.398.742,50** |
+| `INV/05/2023/00133` | 2023-05-12 | Mitra Jaya Stationery | `Sales 1` | 7.361.550,00 | 0,00 | **7.361.550,00** |
+| `INV/09/2023/00324` | 2023-09-21 | SEDERHANA DAGANG HUTAMA PT | `Sales 3` | 21.808.741,50 | 14.485.666,50 | **7.323.075,00** |
+| `INV/07/2023/00081` | 2023-07-06 | **Megah Jaya Global** | `Sales 1` | 11.636.550,00 | 5.053.050,00 | **6.583.500,00** |
+| `INV/01/2023/00130` | 2023-01-11 | Kharisma Jaya | `Sales 1` | 6.572.812,50 | 0,00 | **6.572.812,50** |
+
+> *Sorotan:* **`Megah Jaya Global` (`Sales 1`)** muncul 4 kali di Top 10 (**total Gap Rp 77.366.854,00**), dan `INV/06/2023/00201` juga mendapat pengurang header besar (**Rp 12,50 jt / 20,6%**).
+
+#### B. Pengurang Header Faktur (`SubTotal + Biaya − Total`) = **Rp 429.147.000,10** (455 faktur) `[INDIKASI/HIPOTESIS]`
+Top 5 faktur:
+- `INV/04/2023/00051` (`AA`, `Heroson Widjaja`): `Sub 111.375.000` → `Tot 92.875.000` (pengurang **Rp 18.500.000 / 16,6%**)
+- `INV/05/2023/00384` (`AA`, `Heroson Widjaja`): `Sub 95.073.750` → `Tot 81.608.750` (pengurang **Rp 13.465.000 / 14,2%**)
+- `INV/06/2023/00201` (`Megah Jaya Global`, `Sales 1`): `Sub 60.750.000` → `Tot 48.250.000` (pengurang **Rp 12.500.000 / 20,6%**)
+- `INV/08/2023/00458` (`AA`, `Heroson Widjaja`): `Sub 59.028.750` → `Tot 49.223.750` (pengurang **Rp 9.805.000 / 16,6%**)
+- `INV/07/2023/00232` (`AA`, `Heroson Widjaja`): `Sub 62.100.000` → `Tot 56.100.000` (pengurang **Rp 6.000.000 / 9,7%**)
+
+#### C. Anomali Formula Diskon Item (3 baris) `[INDIKASI/HIPOTESIS]`
+- `INV/10/2023/00341` (2023-10-23, **`KOAB00A2`**, `13 × 2.181.150`, `Disc` kosong): Ekspektasi `28.354.950,00` vs Aktual `17.895.517,82` (**selisih `-Rp 10.459.432,18`**)
+- `INV/01/2023/00325` (`FFBF502F`, `Disc: 25+5+10+1`): selisih `-Rp 85.703,06`
+- `INV/06/2023/00155` (`FFBF511F`, `Disc: 25+5+10+1`): selisih `-Rp 85.703,06`
+
+---
+
+## Tahun 2022 *(Januari–Oktober)*
+
+- **Sumber Data:** 2 file CSV flat di `data accurate/faktur_penjualan/csv/` (`rincian_faktur_penjualan_ptanugerahprima_2022_1.csv` & `rincian_faktur_penjualan_ptanugerahprima_2022_2.csv`; total 19.729 baris item unik setelah melewati **9.702 baris *overlap*** antar file)
+- **Peringatan Cakupan Data:** `[PERLU KONFIRMASI]` Data hanya mencakup **`2022-01-03` s/d `2022-10-31`** — transaksi **November dan Desember 2022 belum tersedia** di file ekspor.
+- **Cut-Off Pengujian Jatuh Tempo:** 23 Desember 2026
+- **Status Dokumen:** `[TERVERIFIKASI]` *(rekonsiliasi internal CSV bersih: `ItemSum vs SubTotal > Rp 1 = 0` faktur)* | `[INDIKASI/HIPOTESIS]` & `[PERLU KONFIRMASI]` *(penyebab gap pelunasan, selisih PPN header, dan korelasi retur penjualan)*
+
+### 1. Ringkasan Eksekutif & Rekapitulasi Total (`[TERVERIFIKASI]`)
+
+| Komponen | Nilai (Rp) | Keterangan |
+| :--- | ---: | :--- |
+| Jumlah Faktur Unik / Pelanggan Unik | **4.554 / 399** | Rentang: `2022-01-03` s/d `2022-10-31` *(Nov–Des belum ada)* |
+| Nilai Bruto (`Qty × @Harga`) | 38.861.491.033,83 | — |
+| Diskon Item | 7.640.803.210,76 | 19,66% dari nilai bruto |
+| `Header SubTotal` | 31.220.687.823,07 | Cocok 100% dengan jumlah baris item (`0` selisih > Rp 1) |
+| `Header Total Biaya` | 0,00 | — |
+| **`Header Total`** *(Tagihan Neto)* | **31.221.054.123,07** | — |
+| **Selisih `SubTotal + Biaya − Total`** | **-366.300,00** | Muncul di **1 faktur** *(negatif: `Header Total` 11% lebih tinggi dari `SubTotal`; tidak ada pengurang/diskon header di 2022)* |
+| `Total Pembayaran` (di modul Faktur) | 30.569.429.264,82 | — |
+| `Total Piutang` | 0,00 | Seluruh **4.554 faktur** berstatus **`Lunas`** |
+| `Total Piutang Pajak` | 0,00 | — |
+| **Gap `Total − (Pembayaran + Piutang + Piutang Pajak)`** | **651.624.858,26** | **153 faktur (`100% Lunas`)** — *Rp 244,20 jt di antaranya terindikasi retur penuh Mei 2022 (lihat 5.A); sisa **Rp 407,42 jt** masih perlu ditelusuri* |
+| `Sum Penjualan` (DPP) | 28.219.570.358,07 | — |
+| `Sum PPN Barang` | 3.001.485.777,42 | `DPP + PPN = Rp 31.221.056.135,49` *(selisih pembulatan Rp 2.012,42 vs `Header Total`)* |
+
+### 2. Rekapitulasi per Status Faktur (`[TERVERIFIKASI]`)
+
+| Status | Jumlah Faktur | Total Faktur (Rp) | Pembayaran (Rp) | Piutang (Rp) |
+| :--- | ---: | ---: | ---: | ---: |
+| `Lunas` | 4.554 | 31.221.054.123,07 | 30.569.429.264,82 | 0,00 |
+
+### 3. Rekapitulasi per Tenaga Penjual (`[TERVERIFIKASI]`)
+
+| Nama Tenaga Penjual | Faktur | Belum Lunas | SubTotal (Rp) | Selisih Header (Rp) | % Selisih Header | Total (Rp) | Piutang (Rp) |
+| :--- | ---: | ---: | ---: | ---: | :---: | ---: | ---: |
+| `(Kosong)` | 101 | 0 | 12.252.246.886,57 | -366.300,00 | 0,00% | 12.252.613.186,57 | 0,00 |
+| `Sales 1` | 1.385 | 0 | 4.622.244.074,88 | 0,00 | 0,00% | 4.622.244.074,88 | 0,00 |
+| `Sales 2` | 1.172 | 0 | 4.517.759.888,94 | 0,00 | 0,00% | 4.517.759.888,94 | 0,00 |
+| `Sales 3` | 898 | 0 | 4.011.869.227,96 | 0,00 | 0,00% | 4.011.869.227,96 | 0,00 |
+| `Sales 4` | 876 | 0 | 3.067.713.764,14 | 0,00 | 0,00% | 3.067.713.764,14 | 0,00 |
+| `Heroson Widjaja` | 119 | 0 | 2.726.939.856,28 | 0,00 | 0,00% | 2.726.939.856,28 | 0,00 |
+| `Sales Mksr 2` | 3 | 0 | 21.914.124,31 | 0,00 | 0,00% | 21.914.124,31 | 0,00 |
+
+- **Temuan Pola Lintas Tahun:** Tidak terdapat pengurang/diskon header sama sekali sepanjang Jan–Okt 2022 *(selaras dengan temuan 2023 bahwa praktik pengurang header baru dimulai pada April 2023)*. Label `(Kosong)` tetap mendominasi nilai transaksi (**Rp 12,25 Miliar** atau 39,2% omzet Jan–Okt 2022). `[TERVERIFIKASI]`
+
+### 4. Rekapitulasi per Pembuat Data & per Bulan (`[TERVERIFIKASI]`)
+
+| Pembuat Data | Faktur | Total (Rp) | Selisih Header (Rp) |
+| :--- | ---: | ---: | ---: |
+| `Desyana Ayu Wulandari` | 4.541 | 30.733.099.584,94 | -366.300,00 |
+| `Accounting` | 6 | 383.115.664,38 | 0,00 |
+| `Lastri Accounting` | 6 | 102.920.253,75 | 0,00 |
+| `Garnadi Tandjo` | 1 | 1.918.620,00 | 0,00 |
+
+| Bulan | Faktur | SubTotal (Rp) | Selisih Header (Rp) | Total (Rp) | Piutang (Rp) |
+| :---: | ---: | ---: | ---: | ---: | ---: |
+| `2022-01` | 586 | 3.902.736.143,89 | 0,00 | 3.902.736.143,89 | 0,00 |
+| `2022-02` | 437 | 3.997.316.077,18 | 0,00 | 3.997.316.077,18 | 0,00 |
+| `2022-03` | 443 | 3.393.289.245,50 | 0,00 | 3.393.289.245,50 | 0,00 |
+| `2022-04` | 281 | 2.188.291.794,65 | -366.300,00 | 2.188.658.094,65 | 0,00 |
+| `2022-05` | 322 | 2.940.611.881,06 | 0,00 | 2.940.611.881,06 | 0,00 |
+| `2022-06` | 415 | 1.782.583.532,36 | 0,00 | 1.782.583.532,36 | 0,00 |
+| `2022-07` | 520 | 3.169.807.248,22 | 0,00 | 3.169.807.248,22 | 0,00 |
+| `2022-08` | 539 | 3.599.604.221,71 | 0,00 | 3.599.604.221,71 | 0,00 |
+| `2022-09` | 521 | 3.168.914.212,51 | 0,00 | 3.168.914.212,51 | 0,00 |
+| `2022-10` | 490 | 3.077.533.466,00 | 0,00 | 3.077.533.466,00 | 0,00 |
+
+### 5. Temuan Prioritas & Korelasi Laba/Rugi
+
+#### A. Gap `Total − (Pembayaran + Piutang)` = **Rp 651.624.858,26** (153 faktur — 100% `Lunas`) `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
+- **Korelasi Kuat dengan L/R Mei 2022 (`Retur Penjualan non-KIP Rp -220.000.000`):**
+  - Faktur **`INV/05/2022/00240`** tanggal **23 Mei 2022** kepada `PT KHARISMA INTERPLAST PRA` (`(Kosong)`) tercatat `Lunas` dengan `Pembayaran = 0` dan `Total = Rp 244.200.000,00`.
+  - Nilai DPP faktur tersebut (`Rp 244.200.000,00 ÷ 1,11`) = **Rp 220.000.000,00** — cocok persis dengan anomali **`Retur Penjualan` (non-KIP) Mei 2022 (`Rp -220.000.000`)** pada `KKP-TAHAP1-01` *(Sumber: [01_Penelaahan_Laba_Rugi_2020-2026.md](file:///c:/Users/RB%20Yudha%20Rangga/OneDrive/Documents/Audit/Investigasi/ptanugerahprima-main/Kertas%20Kerja/01_Penelaahan_Laba_Rugi_2020-2026.md#L56))*. `[INDIKASI/HIPOTESIS]` *(Tetap perlu bukti fisik retur & konfirmasi alasan retur 100%.)*
+- **Sisa Gap di luar `INV/05/2022/00240` = Rp 407.424.858,26 (152 faktur `Lunas`)** *(termasuk `INV-Mksr/01/2022/00005` sebesar Rp 130,21 jt pada `CV.SURYA JAYA ABADI`)*:
+
+| No. Faktur | Tanggal | Pelanggan | Sales | Status | Total (Rp) | Pembayaran (Rp) | Piutang (Rp) | Selisih (Rp) |
+| :--- | :---: | :--- | :--- | :--- | ---: | ---: | ---: | ---: |
+| `INV/05/2022/00240` | 2022-05-23 | **PT KHARISMA INTERPLAST PRA** | `(Kosong)` | `Lunas` | 244.200.000,00 | 0,00 | 0,00 | **244.200.000,00** |
+| `INV-Mksr/01/2022/00005` | 2022-01-21 | **CV.SURYA JAYA ABADI** | `(Kosong)` | `Lunas` | 349.885.174,54 | 219.671.157,04 | 0,00 | **130.214.017,50** |
+| `INV/01/2022/00317` | 2022-01-17 | Multi Karya Utama | `Sales 2` | `Lunas` | 21.007.125,00 | 0,00 | 0,00 | **21.007.125,00** |
+| `INV/02/2022/00194` | 2022-02-15 | Toko Maju Bersama | `Sales 4` | `Lunas` | 18.124.650,00 | 0,00 | 0,00 | **18.124.650,00** |
+| `INV/03/2022/00439` | 2022-03-31 | PT Mulia Makmur Lestari | `Heroson Widjaja` | `Lunas` | 9.593.100,00 | 0,00 | 0,00 | **9.593.100,00** |
+| `INV/03/2022/00103` | 2022-03-08 | Joy Jaya Karya | `Sales 1` | `Lunas` | 7.149.318,75 | 0,00 | 0,00 | **7.149.318,75** |
+| `INV/08/2022/00448` | 2022-08-26 | Makmur Stationary (Bogor) | `Sales 3` | `Lunas` | 10.995.300,00 | 4.132.800,00 | 0,00 | **6.862.500,00** |
+| `INV/02/2022/00385` | 2022-02-25 | Makmur (cibinong) | `Sales 3` | `Lunas` | 5.924.200,00 | 0,00 | 0,00 | **5.924.200,00** |
+| `INV/07/2022/00132` | 2022-07-08 | CYRUS CV | `Sales 4` | `Lunas` | 5.350.500,00 | 0,00 | 0,00 | **5.350.500,00** |
+| `INV/08/2022/00334` | 2022-08-19 | CV Hidup Baru | `Sales 1` | `Lunas` | 4.812.750,00 | 0,00 | 0,00 | **4.812.750,00** |
+| `INV/01/2022/00289` | 2022-01-15 | DAMAI STATIONERY (ITC) | `Sales 1` | `Lunas` | 4.522.500,00 | 0,00 | 0,00 | **4.522.500,00** |
+| `INV/09/2022/00359` | 2022-09-22 | Toko Djaya Makmur | `Sales 1` | `Lunas` | 4.278.375,00 | 0,00 | 0,00 | **4.278.375,00** |
+| `INV/01/2022/00111` | 2022-01-06 | PT THEA THEO STATIONARY | `Sales 2` | `Lunas` | 4.020.825,00 | 0,00 | 0,00 | **4.020.825,00** |
+| `INV/08/2022/00065` | 2022-08-04 | ASOOY STATIONERY | `Sales 2` | `Lunas` | 3.938.016,00 | 0,00 | 0,00 | **3.938.016,00** |
+| `INV/10/2022/00296` | 2022-10-19 | KARYA INDAH CV. | `Sales 3` | `Lunas` | 3.568.032,00 | 0,00 | 0,00 | **3.568.032,00** |
+
+#### B. Selisih Header Faktur (`SubTotal + Biaya − Total`) = **-Rp 366.300,00** (1 faktur) `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
+- Tidak ditemukan pengurang/diskon tingkat faktur di tahun 2022. Satu-satunya faktur berselisih justru bernilai **negatif (-11,0%)**:
+  - `INV/04/2022/00243` (2022-04-20, `PT KHARISMA INTERPLAST PRA`, `(Kosong)`): `SubTotal Rp 3.330.000,00` → `Total Rp 3.696.300,00` (**selisih `-Rp 366.300,00`**, tepat 11% PPN di atas `SubTotal` — indikasi ketidaksesuaian *setting* harga inklusif/eksklusif PPN). `[PERLU KONFIRMASI]`
+
+#### C. Piutang Lewat Jatuh Tempo per 23 Des 2026 (`[TERVERIFIKASI]`)
+- **Rp 0,00 (0 faktur)** — seluruh 4.554 faktur Jan–Okt 2022 berstatus `Lunas`.
+
+#### D. Anomali Formula Diskon Item & Diskon Efektif Tinggi (`[INDIKASI/HIPOTESIS]`)
+- **Formula diskon item terpotong (1 baris):** `INV-Mksr/01/2022/00003` (2022-01-06, `FFBF410F`, `40 × 30.200`, `Disc: 17,5+5+15+14,`): Ekspektasi `692.088,87` vs Aktual `689.795,32` (**selisih `-Rp 2.293,55`**).
+- **Diskon efektif > 50%:** **0 faktur**.
+
+### 6. Catatan Teknis Pengolahan Data 2022
+- Kedua file CSV sangat bersih: **`ItemSum vs SubTotal > Rp 1 = 0`**, **9.702 baris *overlap*** antar file berhasil dilewati otomatis, **`DPP + PPN` cocok dengan `Header Total`** (selisih pembulatan total Rp 2.012,42 dari Rp 31,22 Miliar; `DPP+PPN vs TotHrg > Rp 10` hanya pada 2 baris).
+- **Cakupan belum lengkap:** Transaksi **November–Desember 2022 belum tersedia** di kedua CSV. Perlu permintaan ekspor lanjutan jika ingin menguji penuh 12 bulan tahun 2022 *(termasuk korelasi koreksi `Beban Operasional Lainnya` Rp 45.045 pada Des 2022 di `KKP-TAHAP1-01`)*.
+
+---
+
+## Tahun 2021
+
+- **Sumber Data:** 3 file CSV flat di `data accurate/faktur_penjualan/csv/` (`rincian_faktur_penjualan_ptanugerahprima_2021_1.csv`, `..._2021_2.csv`, & `..._2021_3.csv`; total 20.735 baris item unik setelah melewati **9.371 baris *overlap*** antar file)
+- **Kaitan dengan `KKP-TAHAP1-01`:** Laporan Laba/Rugi 2021 **belum tersedia** di workspace, sehingga data faktur ini menjadi satu-satunya acuan awal penjualan tahun 2021.
+- **Status Dokumen:** `[TERVERIFIKASI]` *(rekonsiliasi internal CSV bersih: `ItemSum vs SubTotal > Rp 1 = 0` faktur)* | `[INDIKASI/HIPOTESIS]` & `[PERLU KONFIRMASI]` *(penyebab Gap pelunasan dan ketidaksesuaian inklusif/eksklusif PPN)*
+
+### 1. Ringkasan Eksekutif & Rekapitulasi Total (`[TERVERIFIKASI]`)
+
+| Komponen | Nilai (Rp) | Keterangan |
+| :--- | ---: | :--- |
+| Jumlah Faktur Unik / Pelanggan Unik | **6.192 / 553** | Rentang penuh 12 bulan: `2021-01-05` s/d `2021-12-31` |
+| Nilai Bruto (`Qty × @Harga`) | 39.804.501.190,00 | — |
+| Diskon Item | 6.968.912.969,47 | 17,51% dari nilai bruto |
+| `Header SubTotal` | 32.835.588.220,53 | Cocok 100% dengan jumlah baris item (`0` selisih > Rp 1) |
+| `Header Total Biaya` | 0,00 | — |
+| **`Header Total`** *(Tagihan Neto)* | **33.184.337.433,89** | — |
+| **Selisih `SubTotal + Biaya − Total`** | **-348.749.213,36** | 68 faktur (`> Rp 1`) — dominan **PPN 10%** ditambahkan di atas `SubTotal` pada faktur KIP Mei–Agt 2021 |
+| `Total Pembayaran` (di modul Faktur) | 32.292.127.947,69 | — |
+| `Total Piutang` | 0,00 | Seluruh 6.192 faktur berstatus **`Lunas`** |
+| **Gap `Total − (Pembayaran + Piutang)`** | **892.209.486,20** | **232 faktur (`100% Lunas`)** — `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]` |
+| `Sum Penjualan` (DPP) | 30.167.749.805,89 | — |
+| `Sum PPN Barang` | 3.016.590.253,99 | Tarif PPN 10% (`DPP + PPN = Rp 33.184.340.059,88`, selisih pembulatan Rp 2.625,99) |
+
+### 2. Rekapitulasi per Tenaga Penjual (`[TERVERIFIKASI]`)
+
+| Nama Tenaga Penjual | Faktur | SubTotal (Rp) | Selisih Header (Rp) | % | Total (Rp) |
+| :--- | ---: | ---: | ---: | :---: | ---: |
+| `(Kosong)` | 238 | 17.032.620.627,95 | -351.934.252,04 | -2,07% | 17.384.554.879,99 |
+| `Sales 2` | 1.705 | 4.347.624.343,21 | 0,00 | 0,00% | 4.347.624.343,21 |
+| `Sales 1` | 1.864 | 4.327.467.244,43 | -80.850,00 | 0,00% | 4.327.548.094,43 |
+| `Sales 3` | 1.061 | 3.616.796.220,44 | 0,00 | 0,00% | 3.616.796.220,44 |
+| `Sales 4` | 1.095 | 3.000.208.965,03 | 0,00 | 0,00% | 3.000.208.965,03 |
+| `Sales Mksr 2` | 83 | 201.809.560,90 | 1.050.980,86 | 0,52% | 200.758.580,04 |
+| `Sales 5` | 66 | 190.651.292,05 | 0,00 | 0,00% | 190.651.292,05 |
+| `Sales Mksr 1` | 80 | 118.409.966,53 | 2.214.907,82 | 1,87% | 116.195.058,71 |
+
+### 3. Rekapitulasi per Pembuat Data & per Bulan (`[TERVERIFIKASI]`)
+
+| Pembuat Data | Faktur | Total (Rp) | Selisih Header (Rp) |
+| :--- | ---: | ---: | ---: |
+| `Desyana Ayu Wulandari` | 5.959 | 32.762.756.720,98 | -354.875.850,00 |
+| `Accounting` | 230 | 417.370.385,41 | 6.126.636,64 |
+| `Lastri Accounting` | 2 | 1.198.140,00 | 0,00 |
+| `Silvester Endy` | 1 | 3.012.187,50 | 0,00 |
+
+| Bulan | Faktur | SubTotal (Rp) | Selisih Header (Rp) | Total (Rp) |
+| :---: | ---: | ---: | ---: | ---: |
+| `2021-01` | 469 | 1.589.324.694,45 | 1.968.414,74 | 1.587.356.279,71 |
+| `2021-02` | 557 | 1.444.679.755,16 | 729.006,32 | 1.443.950.748,84 |
+| `2021-03` | 614 | 1.599.861.125,05 | 0,00 | 1.599.861.125,05 |
+| `2021-04` | 430 | 1.280.944.014,73 | 33.884,40 | 1.280.910.130,33 |
+| `2021-05` | 257 | 1.027.691.029,68 | -30.254.362,18 | 1.057.945.391,86 |
+| `2021-06` | 532 | 3.233.236.082,30 | -154.518.792,70 | 3.387.754.875,00 |
+| `2021-07` | 402 | 2.456.468.097,35 | -126.951.091,15 | 2.583.419.188,50 |
+| `2021-08` | 534 | 2.641.166.754,63 | -39.780.000,00 | 2.680.946.754,63 |
+| `2021-09` | 709 | 4.142.700.425,47 | 0,00 | 4.142.700.425,47 |
+| `2021-10` | 605 | 5.704.574.108,81 | 23.727,21 | 5.704.550.381,61 |
+| `2021-11` | 580 | 4.194.687.196,32 | 0,00 | 4.194.687.196,32 |
+| `2021-12` | 503 | 3.520.254.936,58 | 0,00 | 3.520.254.936,58 |
+
+### 4. Temuan Prioritas & Anomali Tahun 2021
+
+#### A. Gap `Total − Pembayaran` = **Rp 892.209.486,20** (232 faktur — 100% `Lunas`) `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
+Top 10 faktur terbesar *(karena L/R 2021 belum tersedia, seluruh item ini perlu diuji silang ke `Rincian Retur Penjualan` & `Rincian Penerimaan Penjualan` 2021)*:
+
+| No. Faktur | Tanggal | Pelanggan | Sales | Total (Rp) | Pembayaran (Rp) | Selisih (Rp) |
+| :--- | :---: | :--- | :--- | ---: | ---: | ---: |
+| `INV/07/2021/00360` | 2021-07-16 | **PT KHARISMA INTERPLAST PRA** | `(Kosong)` | 298.320.000,00 | 88.491.500,00 | **209.828.500,00** |
+| `INV/05/2021/00238` | 2021-05-28 | Median Toko | `(Kosong)` | 124.146.000,00 | 0,00 | **124.146.000,00** |
+| `INV/09/2021/00689` | 2021-09-28 | **PT KHARISMA INTERPLAST PRA** | `(Kosong)` | 64.449.000,00 | 0,00 | **64.449.000,00** |
+| `INV/09/2021/00183` | 2021-09-03 | **PT KHARISMA INTERPLAST PRA** | `(Kosong)` | 62.370.000,00 | 0,00 | **62.370.000,00** |
+| `INV/06/2021/00233` | 2021-06-07 | DAKSA KARYA SAHAJA CV | `(Kosong)` | 29.944.800,00 | 0,00 | **29.944.800,00** |
+| `INV/02/2021/00494` | 2021-02-25 | Melati Rico | `Sales 2` | 21.785.997,75 | 0,00 | **21.785.997,75** |
+| `INV/12/2021/00224` | 2021-12-11 | Bumi Putera Raya, CV | `(Kosong)` | 14.722.650,00 | 0,00 | **14.722.650,00** |
+| `INV/01/2021/00351` | 2021-01-18 | Indo Prima. CV | `(Kosong)` | 10.199.100,00 | 0,00 | **10.199.100,00** |
+| `INV/11/2021/00008` | 2021-10-28 | Gallery Stationery | `Sales 5` | 9.495.900,00 | 0,00 | **9.495.900,00** |
+| `INV-Mksr/12/2021/00007` | 2021-12-14 | TOKO AGUNG | `Sales Mksr 2` | 8.723.212,88 | 0,00 | **8.723.212,88** |
+
+#### B. Selisih Header Negatif (PPN 10% Eksklusif) = **-Rp 348.749.213,36** (68 faktur) `[TERVERIFIKASI]`
+- Faktur terbesar berasal dari `PT KHARISMA INTERPLAST PRA` (`(Kosong)`) pada Mei–Agt 2021 dengan PPN 10% ditambahkan di atas `SubTotal` (contoh: `INV/06/2021/00399` `Sub 784,75 jt` → `Tot 863,23 jt`, `-Rp 78.475.000,00`; `INV/06/2021/00400` `-Rp 59.350.000,00`; `INV/07/2021/00362` `-Rp 36.220.000,00`).
+
+#### C. Anomali Diskon Item & Diskon Efektif Tinggi `[INDIKASI/HIPOTESIS]`
+- **8 baris anomali formula diskon item:** terbesar `INV/01/2021/00223` (`FIBF4017`, `Disc` kosong, selisih `-Rp 38.925,00`) serta 4 faktur Makassar dengan string diskon terpotong koma/titik (`17,5+5+15+14,` / `17,5+5+15+14.`).
+- **8 faktur dengan diskon efektif > 50%** (tertinggi **58,8%** pada `INV/10/2021/00378` `SADULUR`, `INV/10/2021/00381` `Tunas Baru`, `INV/11/2021/00246` & `INV/11/2021/00323` `Alqi Jaya Stationery`).
+
+### 5. Catatan Teknis Pengolahan Data 2021
+- Ketiga file CSV sangat bersih: **`ItemSum vs SubTotal > Rp 1 = 0`**, **9.371 baris *overlap*** antar file berhasil dilewati otomatis, dan **`DPP + PPN` cocok dengan `Header Total`** (selisih pembulatan Rp 2.625,99 dari Rp 33,18 Miliar).
+
+---
+
+## Tahun 2020 *(November–Desember)*
+
+- **Sumber Data:** 2 file CSV flat di `data accurate/faktur_penjualan/csv/` (`rincian_faktur_penjualan_ptanugerahprima_2020_1.csv` & `..._2020_2.csv`; total 1.076 baris item, *overlap* 0 baris)
+- **Status Dokumen:** `[TERVERIFIKASI]` *(rekonsiliasi internal CSV bersih 100%: `ItemSum vs SubTotal > Rp 1 = 0`, anomali formula diskon = 0, anomali DPP+PPN = 0)* | `[PERLU KONFIRMASI]` *(4 faktur Gap pelunasan)*
+
+### 1. Ringkasan Eksekutif & Rekapitulasi Total (`[TERVERIFIKASI]`)
+
+| Komponen | Nilai (Rp) | Keterangan |
+| :--- | ---: | :--- |
+| Jumlah Faktur Unik / Pelanggan Unik | **329 / 157** | Rentang: `2020-11-26` s/d `2020-12-23` *(awal implementasi Accurate)* |
+| Nilai Bruto (`Qty × @Harga`) | 1.374.135.100,00 | — |
+| Diskon Item | 434.053.013,26 | 31,59% dari nilai bruto |
+| `Header SubTotal` / `Header Total` | **940.082.086,74** | `Total Biaya = 0`, **`Pengurang Header = Rp 0,00`** |
+| `Total Pembayaran` (di modul Faktur) | 933.493.494,24 | — |
+| `Total Piutang` | 0,00 | Seluruh 329 faktur berstatus **`Lunas`** |
+| **Gap `Total − (Pembayaran + Piutang)`** | **6.588.592,50** | **4 faktur (`100% Lunas`)** |
+| `Sum Penjualan` (DPP) / `Sum PPN Barang` | 854.620.221,74 / 85.462.007,89 | PPN 10%; cocok dengan `Header Total` *(selisih pembulatan Rp 142,89)* |
+
+> *Korelasi dengan `KKP-TAHAP1-01`:* Pendapatan neto L/R 2020 tercatat **Rp 832.224.012**, dibanding DPP faktur **Rp 854.620.221,74** (selisih **Rp 22,40 jt** — perlu dicek ke retur/diskon pembayaran 2020). `[PERLU KONFIRMASI]`
+
+### 2. Rekapitulasi per Tenaga Penjual, Pembuat Data & Bulan (`[TERVERIFIKASI]`)
+
+| Nama Tenaga Penjual | Faktur | Total (Rp) |
+| :--- | ---: | ---: |
+| `Sales 1` | 101 | 252.703.837,43 |
+| `Sales 2` | 103 | 228.948.899,38 |
+| `Sales 3` | 60 | 222.698.505,94 |
+| `Sales 4` | 55 | 136.029.012,75 |
+| `(Kosong)` | 10 | 99.701.831,25 |
+
+- **Pembuat Data:** `Desyana Ayu Wulandari` (326 faktur, Rp 882.499.786,74), `Lastri Accounting` (3 faktur, Rp 57.582.300,00).
+- **Bulan:** `2020-11` (18 faktur, Rp 13.296.960,00), `2020-12` (311 faktur, Rp 926.785.126,74).
+
+### 3. Daftar Seluruh Faktur Gap `Total − Pembayaran` (4 Faktur — Rp 6.588.592,50) `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
+
+| No. Faktur | Tanggal | Pelanggan | Sales | Status | Total (Rp) | Pembayaran (Rp) | Selisih (Rp) |
+| :--- | :---: | :--- | :--- | :--- | ---: | ---: | ---: |
+| `INV/11/2020/00013` | 2020-11-28 | KARYA INDAH CV. | `Sales 3` | `Lunas` | 2.270.880,00 | 0,00 | **2.270.880,00** |
+| `INV/12/2020/00180` | 2020-12-16 | HM Stationary | `Sales 1` | `Lunas` | 1.835.400,00 | 0,00 | **1.835.400,00** |
+| `INV/12/2020/00238` | 2020-12-19 | Surya Mas (Bekasi) | `Sales 4` | `Lunas` | 12.224.812,50 | 10.858.500,00 | **1.366.312,50** |
+| `INV/12/2020/00078` | 2020-12-10 | YENI FARM | `Sales 3` | `Lunas` | 1.116.000,00 | 0,00 | **1.116.000,00** |
+
+---
+
+## Ringkasan Pola Kunci Lintas Tahun (2020–2026)
+
+1. **Pengurang Tingkat Faktur (`SubTotal − Total`) baru dimulai April 2023:** 2020 (Rp 0), 2021 (tidak ada diskon header reguler; selisih negatif adalah PPN eksklusif KIP), Jan–Okt 2022 (Rp 0), Jan–Mar 2023 (Rp 0), lalu melonjak menjadi **Rp 429,15 jt (Apr–Okt 2023)**, **Rp 1,26 M (2024)**, **Rp 1,32 M (2025)**, dan **Rp 1,15 M (2026)**. `[TERVERIFIKASI]`
+2. **Gap `Total − (Pembayaran + Piutang)` kumulatif 2020–2026 = Rp 2.818.307.542,90 (725 faktur):** Sebesar Rp 714,95 jt telah teridentifikasi cocok secara DPP dengan retur besar KIP di Mei 2022 (`Rp 244,20 jt`) & Feb 2023 (`Rp 470,75 jt`). Sisa **± Rp 2,10 Miliar** (termasuk **Rp 515,26 jt** pada 2024–2026 dan anomali berulang pada `SEDERHANA DAGANG HUTAMA PT` / `Sales 3` serta `Megah Jaya Global` / `Sales 1`) wajib diuji silang ke **`Rincian Penerimaan Penjualan`** dan **`Rincian Retur Penjualan`**. `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
+3. **Piutang Lewat Jatuh Tempo per 23 Des 2026 = Rp 9.812.504.305,96 (1.179 faktur):** Dominan pada 2026 (**Rp 9,56 M**) dan 2025 (**Rp 246,61 jt**, di mana `KALAWATU PRIMA` / `Sales 1` menunggak 311–397 hari sebesar Rp 175,93 jt — atau total Rp 792,75 jt gabungan 2025–2026). `[PERLU KONFIRMASI]`
+4. **Cakupan Data yang Perlu Dilengkapi:** Ekspor faktur penjualan **Nov–Des 2022** dan **Nov–Des 2023** belum tersedia, serta **Laporan Laba/Rugi 2021** belum tersedia. `[PERLU KONFIRMASI]`

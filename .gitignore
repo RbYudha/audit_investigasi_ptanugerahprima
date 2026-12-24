@@ -1,3 +1,4 @@
-data accurate/faktur_penjualan/csv/
-data accurate/faktur_penjualan/sample/
-data accurate/laba rugi/csv/
+data accurate/faktur_penjualan/*
+!data accurate/faktur_penjualan/.gitkeep
+data accurate/laba rugi/*
+!data accurate/laba rugi/.gitkeep
