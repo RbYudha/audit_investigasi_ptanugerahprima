@@ -5,6 +5,7 @@
 - **Cakupan Periode:** 2020–2026 *(dipisahkan antara **Prioritas Utama** dan **Klarifikasi Sekunder/Teknis**)*
 - **Status Dokumen:** `[PERLU KONFIRMASI]` — *Draft persiapan wawancara klarifikasi Tahap 5. Belum digunakan untuk konfrontasi sebelum seluruh bukti dokumen primer terkunci (rekening koran asli, Rincian Penerimaan Penjualan, Nota Retur & BBMG, PO/DO/Surat Jalan, SOP tertulis, dan balasan konfirmasi pelanggan).*
 - **Dokumen Pasangan (Sistem Accurate):** [09_Pertanyaan_Sistem_Accurate.md](file:///c:/Users/RB%20WAHYU%20W/Documents/Audit%20Investigasi/PT%20ANUGERAH%20PRIMA%20INDOJAYA%20INVESTIGASI/Kertas%20Kerja/09_Pertanyaan_Sistem_Accurate.md) (`ACC-01` s.d. `ACC-20`)
+- **Dokumen Terkait (Posisi GM):** [08B_Pertanyaan_Wawancara_GM.md](file:///c:/Users/RB%20WAHYU%20W/Documents/Audit%20Investigasi/PT%20ANUGERAH%20PRIMA%20INDOJAYA%20INVESTIGASI/Kertas%20Kerja/08B_Pertanyaan_Wawancara_GM.md) (`GM-01` s.d. `GM-44`)
 - **Acuan Pedoman:**
   - `Dokumen Pendukung/Wawancara investigatif dilakukan pada tahap akhir setelah seluruh bukti dokumen.docx`
   - `audit_flow.md` (*Gate Kontrol* Tahap 4 ke Tahap 5)
