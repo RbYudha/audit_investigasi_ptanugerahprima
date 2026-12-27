@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Draf Presentasi Audit Investigasi — PT Anugerah Prima Indojaya</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <main class="deck-viewport">
+    <div class="deck-stage" id="deckStage">
+
+      <!-- SLIDE 01: COVER -->
+      <section class="slide slide--cover is-active" data-title="Sampul Eksekutif" data-desc="Judul draf paparan pra-wawancara & metadata Kertas Kerja">
+        <div class="cover-accent" aria-hidden="true"></div>
+        <header class="cover-top">
+          <div class="brand-mark">
+            <div class="brand-mark__icon">AI</div>
+            <div class="brand-mark__text">Audit Investigasi &bull; PT Anugerah Prima Indojaya</div>
+          </div>
+          <div class="conf-pill">RAHASIA &mdash; DRAF PRA-WAWANCARA</div>
+        </header>
+        <div class="cover-main">
+          <p class="cover-kicker">Draf Paparan Berbasis Kertas Kerja Pemeriksaan</p>
+          <h1 class="cover-title">Temuan Awal &amp; Peta Risiko<br />PT Anugerah Prima Indojaya</h1>
+          <p class="cover-subtitle">
+            Sintesis penelaahan Laba/Rugi (2020&ndash;2026), pemeriksaan Faktur Penjualan (29.564 faktur), analisis Log Aktifitas Accurate (225.794 record), estimasi potensi eksposur, dan kesiapan wawancara klarifikasi.
+          </p>
+        </div>
+        <footer class="cover-meta">
+          <div><p class="cover-meta__label">Periode Data</p><p class="cover-meta__value">2020 &ndash; 2026 (s/d 22 Des)</p></div>
+          <div><p class="cover-meta__label">Sumber Bahan</p><p class="cover-meta__value">Kertas Kerja (01 s.d. 06)</p></div>
+          <div><p class="cover-meta__label">Tanggal Draf</p><p class="cover-meta__value">26 Desember 2026</p></div>
+          <div><p class="cover-meta__label">Status Dokumen</p><p class="cover-meta__value">Edisi Senior-Readable (20 Slide)</p></div>
+        </footer>
+      </section>
+
+      <!-- SLIDE 02: AGENDA & RUANG LINGKUP -->
+      <section class="slide slide--content" data-title="Agenda & Ruang Lingkup" data-desc="Struktur 20 slide dengan pola Summary Hero diikuti rincian">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">01 &bull; Pembukaan</p>
+            <h2 class="slide-title">Agenda Paparan &amp; Ruang Lingkup</h2>
+            <p class="slide-subtitle">Setiap topik penting ditampilkan ringkas dengan angka besar, lalu diikuti slide rincian penjelasan</p>
+          </div>
+          <span class="template-tag">Draf Internal</span>
+        </header>
+        <div class="slide-body">
+          <div class="grid-2-wide" style="flex: 1; align-items: stretch;">
+            <div class="agenda-list">
+              <div class="agenda-item">
+                <div class="agenda-item__num">01</div>
+                <div><p class="agenda-item__title">Ringkasan Eksekutif (Hero &rarr; Penjelasan)</p><p class="agenda-item__desc">Sorotan angka krusial lintas KKP &amp; batasan objektivitas audit</p></div>
+                <span class="agenda-item__tag">Slide 03&ndash;04</span>
+              </div>
+              <div class="agenda-item">
+                <div class="agenda-item__num">02</div>
+                <div><p class="agenda-item__title">Laba/Rugi &amp; Pengurang Pendapatan</p><p class="agenda-item__desc">Anjloknya GPM 2026, rugi op. 2025, &amp; 3 anomali akun 2022&ndash;2023</p></div>
+                <span class="agenda-item__tag">Slide 05&ndash;08</span>
+              </div>
+              <div class="agenda-item">
+                <div class="agenda-item__num">03</div>
+                <div><p class="agenda-item__title">Pemeriksaan Faktur Penjualan &amp; Piutang</p><p class="agenda-item__desc">29.564 faktur unik, rasio diskon sales, &amp; top overdue 2026</p></div>
+                <span class="agenda-item__tag">Slide 09&ndash;10</span>
+              </div>
+              <div class="agenda-item">
+                <div class="agenda-item__num">04</div>
+                <div><p class="agenda-item__title">Log Aktifitas &amp; Kontrol Akses Accurate</p><p class="agenda-item__desc">Lonjakan Ubah/Hapus, Sep&ndash;Okt 2026, shared account &amp; SoD</p></div>
+                <span class="agenda-item__tag">Slide 11&ndash;14</span>
+              </div>
+              <div class="agenda-item">
+                <div class="agenda-item__num">05</div>
+                <div><p class="agenda-item__title">Estimasi Eksposur, Wawancara &amp; Tindak Lanjut</p><p class="agenda-item__desc">Alur rumus, tabel re-performable, pertanyaan BAW, &amp; checklist</p></div>
+                <span class="agenda-item__tag">Slide 15&ndash;20</span>
+              </div>
+            </div>
+            <aside class="card card--navy" style="display: flex; flex-direction: column; justify-content: space-between;">
+              <div>
+                <h3 class="card__title">Cakupan Data Terolah</h3>
+                <div class="scope-stat"><div class="scope-stat__label">Laporan Laba/Rugi</div><div class="scope-stat__val">2020&ndash;2025 &amp; Jan&ndash;Nov 2026</div></div>
+                <div class="scope-stat"><div class="scope-stat__label">Faktur Penjualan Unik</div><div class="scope-stat__val">29.564 faktur (2020&ndash;2026)</div></div>
+                <div class="scope-stat"><div class="scope-stat__label">Log Aktifitas Accurate</div><div class="scope-stat__val">225.794 record (2020&ndash;2026)</div></div>
+                <div class="scope-stat"><div class="scope-stat__label">Acuan Kertas Kerja</div><div class="scope-stat__val">KKP-01 s.d. KKP-06</div></div>
+              </div>
+              <div style="padding-top: 12px; font-size: 13.5px; color: #cbd5e1; line-height: 1.45;">
+                <strong>Gate Kontrol:</strong> Wawancara dilakukan setelah rekening koran bank, penerimaan/retur, &amp; GL terkunci.
+              </div>
+            </aside>
+          </div>
+        </div>
+        <footer class="slide-footer">
+          <div class="slide-footer__left"><span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span><span class="slide-footer__dot"></span><span class="slide-footer__source">(Sumber: Kertas Kerja 01&ndash;06)</span></div>
+          <span class="slide-footer__num">02</span>
+        </footer>
+      </section>
+
+      <!-- SLIDE 03: RINGKASAN EKSEKUTIF (1/2 — HERO ANGKA KRUSIAL) -->
+      <section class="slide slide--content" data-title="Ringkasan Eksekutif (1/2)" data-desc="Sorotan angka paling krusial: Rp 2,10 M Gap Netto, Rp 9,81 M Overdue & Rp 191,34 M Faktur">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">02 &bull; Ringkasan Eksekutif (1 dari 2 &mdash; Sorotan Utama)</p>
+            <h2 class="slide-title">Angka Paling Krusial Lintas Kertas Kerja</h2>
+            <p class="slide-subtitle">Gambaran cepat eksposur awal; penjelasan konteks tersedia di Slide 04 dan rincian rumus di Slide 15&ndash;17</p>
+          </div>
+          <span class="template-tag">Lintas KKP</span>
+        </header>
+        <div class="slide-body">
+          <div class="hero-summary" style="flex: 1;">
+            <div class="hero-card">
+              <div class="hero-card__label">Gap Pelunasan Faktur Netto (2020&ndash;2026)</div>
+              <div class="hero-card__value">Rp 2,10 M</div>
+              <p class="hero-card__headline">
+                Sisa selisih <code>Total &minus; (Bayar+Piutang)</code> dari <strong>Rp 2,82 M</strong> setelah dikurangi kecocokan retur besar 2022&ndash;2023 (<strong>Rp 714,95 jt</strong>). Khusus 2024&ndash;2026: <strong>Rp 515,26 jt</strong>.
+              </p>
+              <div class="hero-card__meta">
+                <span class="badge badge--lg badge--indikasi">[INDIKASI/HIPOTESIS]</span>
+                <span class="hero-card__hint">&bull; Belum diuji ke rekening koran bank</span>
+              </div>
+            </div>
+            <div class="hero-side">
+              <div class="kpi-card kpi-card--gold" style="flex: 1;">
+                <span class="kpi-card__label">Piutang Lewat Jatuh Tempo</span>
+                <span class="kpi-card__value">Rp 9,81 M</span>
+                <span class="kpi-card__note">1.179 faktur per 23 Des 2026 (97,5% tahun 2026)</span>
+                <div><span class="badge badge--konfirm">[PERLU KONFIRMASI]</span></div>
+              </div>
+              <div class="kpi-card kpi-card--ok" style="flex: 1;">
+                <span class="kpi-card__label">Total Populasi Diuji</span>
+                <span class="kpi-card__value">Rp 191,34 M</span>
+                <span class="kpi-card__note">29.564 faktur unik &amp; 225.794 record log (2020&ndash;2026)</span>
+                <div><span class="badge badge--verified">[TERVERIFIKASI]</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="legend-bar">
+            <span class="legend-bar__title">Legenda Status:</span>
+            <span class="legend-item"><span class="badge badge--verified">[TERVERIFIKASI]</span> Data/saldo Accurate terolah</span>
+            <span class="legend-item"><span class="badge badge--indikasi">[INDIKASI/HIPOTESIS]</span> Anomali awal, perlu pembuktian</span>
+            <span class="legend-item"><span class="badge badge--konfirm">[PERLU KONFIRMASI]</span> Tunggu bukti primer / wawancara</span>
+          </div>
+        </div>
+        <footer class="slide-footer">
+          <div class="slide-footer__left"><span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span><span class="slide-footer__dot"></span><span class="slide-footer__source">(Sumber: KKP-01, KKP-03, KKP-04 &amp; KKP-05)</span></div>
+          <span class="slide-footer__num">03</span>
+        </footer>
+      </section>
+
+      <!-- SLIDE 04: RINGKASAN EKSEKUTIF (2/2 — PENJELASAN & BATASAN) -->
+      <section class="slide slide--content" data-title="Ringkasan Eksekutif (2/2)" data-desc="Poin kunci temuan awal dan batasan objektivitas audit">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">02 &bull; Ringkasan Eksekutif (2 dari 2 &mdash; Penjelasan)</p>
+            <h2 class="slide-title">Poin Kunci &amp; Batasan Objektivitas Audit</h2>
+            <p class="slide-subtitle">Penjelasan ringkas atas angka-angka krusial yang ditampilkan pada Slide 03</p>
+          </div>
+          <span class="template-tag">Konteks</span>
+        </header>
+        <div class="slide-body">
+          <div class="grid-2" style="flex: 1;">
+            <div class="card card--accent-top">
+              <h3 class="card__title">Pola Kunci Teridentifikasi</h3>
+              <ul class="clean-list">
+                <li><strong>Kinerja &amp; Margin:</strong> Rugi operasional 2025 (<code>Rp -165,72 jt</code>) tertolong <code>Pendapatan Lain-Lain</code> <code>Rp 184,35 jt</code>; GPM anjlok ke <strong>4,90%</strong> di Jan&ndash;Nov 2026.</li>
+                <li><strong>Diskon &amp; Retur:</strong> Pengurang header faktur baru muncul <strong>Apr 2023</strong> (Rp 429,15 jt &rarr; Rp 1,15&ndash;1,32 M/thn). Gap 2022&ndash;2023 cocok secara DPP dengan retur besar KIP.</li>
+                <li><strong>Modifikasi Sistem 2026:</strong> 10 besar bulan <em>late edit/backdate</em> (&gt;90 hari) seluruhnya di 2026, berpuncak pada <strong>Sep (554) &amp; Okt 2026 (674 record)</strong>.</li>
+              </ul>
+            </div>
+            <div class="card card--gold-top">
+              <h3 class="card__title">Batasan &amp; Prinsip Objektivitas</h3>
+              <ul class="clean-list">
+                <li>Laporan <em>Daftar Log Aktifitas</em> hanya memuat <strong>metadata</strong> (tanpa nominal/<em>before vs after</em>), sehingga berfungsi sebagai indikator risiko.</li>
+                <li>Selisih faktur <strong>belum</strong> merupakan kerugian kas final sebelum diuji silang ke <strong>Penerimaan, Retur, &amp; Rekening Koran Bank asli</strong>.</li>
+                <li>Seluruh temuan disajikan objektif dengan asas praduga tak bersalah (<em>indikasi penyimpangan / ketidaksesuaian prosedur</em>).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="callout callout--gold">
+            <strong>Status Aktivitas Sistem (2020&ndash;2026):</strong> Dari <strong>225.794 record</strong> log Accurate, tercatat <strong>65.400 <code>Ubah</code></strong> dan <strong>1.854 <code>Hapus</code></strong>. Rasio <code>Ubah/Buat</code> melonjak menjadi <strong>69,1%</strong> pada 2026 (&gt;3x vs 2021). <span class="badge badge--verified">[TERVERIFIKASI]</span>
+          </div>
+        </div>
+        <footer class="slide-footer">
+          <div class="slide-footer__left"><span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span><span class="slide-footer__dot"></span><span class="slide-footer__source">(Sumber: KKP-01, KKP-03, KKP-04 &amp; KKP-05)</span></div>
+          <span class="slide-footer__num">04</span>
+        </footer>
+      </section>
+
+      <!-- SLIDE 05: LABA/RUGI (1/2 — SOROTAN GPM & RUGI OP. 2025) -->
+      <section class="slide slide--content" data-title="Laba/Rugi (1/2 — Sorotan)" data-desc="Sorotan anjloknya GPM ke 4,90% (2026) & rugi operasional 2025">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">03 &bull; Penelaahan Keuangan (1 dari 2 &mdash; Sorotan)</p>
+            <h2 class="slide-title">Anjloknya Margin Laba Kotor (GPM) &amp; Rugi Op. 2025</h2>
+            <p class="slide-subtitle">Pendapatan neto 2026 naik +Rp 3,76 M vs 2025, namun laba kotor justru turun &minus;Rp 687 jt</p>
+          </div>
+          <span class="badge badge--indikasi">[INDIKASI/HIPOTESIS]</span>
+        </header>
+        <div class="slide-body">
+          <div class="hero-summary">
+            <div class="hero-card">
+              <div class="hero-card__label">GPM Jan&ndash;Nov 2026 (Terendah 6 Tahun)</div>
+              <div class="hero-card__value">4,90%</div>
+              <p class="hero-card__headline">
+                Turun tajam dari rentang normal <strong>9,03%&ndash;9,62%</strong> (2022&ndash;2024) dan <strong>8,45%</strong> (2025). Perlu pengujian HPP, diskon, dan mutasi persediaan.
+              </p>
+              <div class="hero-card__meta">
+                <span class="badge badge--lg badge--verified">[TERVERIFIKASI]</span>
+                <span class="hero-card__hint">&bull; Tabel angka lengkap &rarr; Slide 06</span>
+              </div>
+            </div>
+            <div class="hero-side">
+              <div class="kpi-card kpi-card--danger" style="flex: 1;">
+                <span class="kpi-card__label">Pendapatan Op. 2025</span>
+                <span class="kpi-card__value" style="color: #8c2d2d;">Rp &minus;165,7 jt</span>
+                <span class="kpi-card__note">Rugi operasional akibat akun Non-KIP Rp 0</span>
+              </div>
+              <div class="kpi-card kpi-card--gold" style="flex: 1;">
+                <span class="kpi-card__label">Pendapatan Lain-Lain 2025</span>
+                <span class="kpi-card__value">Rp 184,3 jt</span>
+                <span class="kpi-card__note">Menutup rugi op. hingga laba bersih Rp 17,1 jt</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="vbar-chart" aria-label="Tren GPM 2021-2026">
+            <div class="vbar-col"><span class="vbar-val">7,55%</span><div class="vbar-stick" style="height: 64%;"></div><span class="vbar-label">2021</span></div>
+            <div class="vbar-col"><span class="vbar-val">9,19%</span><div class="vbar-stick" style="height: 78%;"></div><span class="vbar-label">2022</span></div>
+            <div class="vbar-col"><span class="vbar-val">9,62%</span><div class="vbar-stick" style="height: 82%;"></div><span class="vbar-label">2023</span></div>
+            <div class="vbar-col"><span class="vbar-val">9,03%</span><div class="vbar-stick" style="height: 76%;"></div><span class="vbar-label">2024</span></div>
+            <div class="vbar-col"><span class="vbar-val">8,45%</span><div class="vbar-stick vbar-stick--gold" style="height: 71%;"></div><span class="vbar-label">2025</span></div>
+            <div class="vbar-col"><span class="vbar-val" style="color: #8c2d2d;">4,90%</span><div class="vbar-stick vbar-stick--danger" style="height: 41%;"></div><span class="vbar-label">2026*</span></div>
+          </div>
+          <p class="mini-note">*Data L/R 2026 hanya mencakup Jan&ndash;Nov 2026 (Des 2026 belum tersedia).</p>
+        </div>
+        <footer class="slide-footer">
+          <div class="slide-footer__left"><span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span><span class="slide-footer__dot"></span><span class="slide-footer__source">(Sumber: 01_Penelaahan_Laba_Rugi_2020-2026.md, Bagian 1)</span></div>
+          <span class="slide-footer__num">05</span>
+        </footer>
+      </section>
+
+      <!-- SLIDE 06: LABA/RUGI (2/2 — TABEL LENGKAP 2020–2026) -->
+      <section class="slide slide--content" data-title="Laba/Rugi (2/2 — Tabel)" data-desc="Rekapitulasi lengkap Laporan Laba/Rugi 2020-2026">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">03 &bull; Penelaahan Keuangan (2 dari 2 &mdash; Rincian Angka)</p>
+            <h2 class="slide-title">Rekapitulasi Laba/Rugi Multi-Periode (2020&ndash;2026)</h2>
+            <p class="slide-subtitle">Angka saldo laporan Laba/Rugi Accurate dalam Rupiah penuh</p>
+          </div>
+          <span class="badge badge--verified">[TERVERIFIKASI]</span>
+        </header>
+        <div class="slide-body">
+          <div class="table-wrap">
+            <table class="data-table data-table--med">
+              <thead>
+                <tr>
+                  <th>Periode</th>
+                  <th class="num">Pendapatan Neto (Rp)</th>
+                  <th class="num">Laba Kotor (Rp)</th>
+                  <th class="num">GPM</th>
+                  <th class="num">Beban Op. (Rp)</th>
+                  <th class="num">Pendapatan Op. (Rp)</th>
+                  <th class="num">Laba Bersih (Rp)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>2020</strong> (Jan&ndash;Des)</td><td class="num">832.224.012</td><td class="num">149.977.792</td><td class="num">18,02%</td><td class="num">98.755.238</td><td class="num">51.222.554</td><td class="num">51.272.581</td></tr>
+                <tr><td><strong>2021</strong> (Jan&ndash;Des)</td><td class="num">29.244.878.224</td><td class="num">2.207.272.063</td><td class="num">7,55%</td><td class="num">1.894.358.135</td><td class="num">312.913.928</td><td class="num">313.230.824</td></tr>
+                <tr><td><strong>2022</strong> (Jan&ndash;Des)</td><td class="num">32.155.186.478</td><td class="num">2.956.279.100</td><td class="num">9,19%</td><td class="num">2.171.059.795</td><td class="num">785.219.305</td><td class="num">812.195.968</td></tr>
+                <tr><td><strong>2023</strong> (Jan&ndash;Des)</td><td class="num">30.162.296.482</td><td class="num">2.901.494.430</td><td class="num">9,62%</td><td class="num">2.414.770.845</td><td class="num">486.723.585</td><td class="num">486.889.985</td></tr>
+                <tr><td><strong>2024</strong> (Jan&ndash;Des)</td><td class="num">33.274.460.403</td><td class="num">3.005.904.284</td><td class="num">9,03%</td><td class="num">2.445.936.459</td><td class="num">559.967.825</td><td class="num">601.964.207</td></tr>
+                <tr><td><strong>2025</strong> (Jan&ndash;Des)</td><td class="num">24.580.917.872</td><td class="num">2.076.059.459</td><td class="num">8,45%</td><td class="num">2.241.781.777</td><td class="num" style="color: #8c2d2d; font-weight: 700;">-165.722.318</td><td class="num">17.148.031</td></tr>
+                <tr><td><strong>2026</strong> (Jan&ndash;Nov)*</td><td class="num">28.339.143.064</td><td class="num">1.389.053.681</td><td class="num" style="color: #8c2d2d; font-weight: 700;">4,90%</td><td class="num">1.218.609.765</td><td class="num">170.443.916</td><td class="num">170.896.782</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout callout--gold">
+            <strong>Catatan Cakupan:</strong> Export L/R Des 2026 belum tersedia. Data 2021 berasal dari file <code>laba_atau_rugi_multi_periode_ptanugerahprima_2021.csv</code> (pembulatan ke rupiah penuh). Rekonsiliasi Okt&ndash;Des 2022 &amp; 2023 cocok 100%.
+          </div>
+        </div>
+        <footer class="slide-footer">
+          <div class="slide-footer__left"><span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span><span class="slide-footer__dot"></span><span class="slide-footer__source">(Sumber: 01_Penelaahan_Laba_Rugi_2020-2026.md, Bagian 1)</span></div>
+          <span class="slide-footer__num">06</span>
+        </footer>
+      </section>
+
+      <!-- SLIDE 07: PENGURANG PENDAPATAN (1/2 — TABEL) -->
+      <section class="slide slide--content" data-title="Pengurang Pendapatan (1/2)" data-desc="Rincian akun penjualan, retur, diskon pembayaran & pendapatan lain-lain 2021-2026">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">03 &bull; Penelaahan Keuangan (1 dari 2 &mdash; Rincian Akun)</p>
+            <h2 class="slide-title">Akun Pengurang Pendapatan (2021&ndash;2026)</h2>
+            <p class="slide-subtitle">Konsistensi tinggi Sales Diskon (Pembayaran) &amp; hilangnya saldo Penjualan Non-KIP pada tahun 2025</p>
+          </div>
+          <span class="badge badge--verified">[TERVERIFIKASI]</span>
+        </header>
+        <div class="slide-body">
+          <div class="table-wrap">
+            <table class="data-table data-table--med">
+              <thead>
+                <tr>
+                  <th>Komponen Akun</th>
+                  <th class="num">2021</th>
+                  <th class="num">2022</th>
+                  <th class="num">2023</th>
+                  <th class="num">2024</th>
+                  <th class="num">2025</th>
+                  <th class="num">2026 (Jan&ndash;Nov)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Penjualan &ndash; KIP (Bruto)</td><td class="num">19,56 M</td><td class="num">29,15 M</td><td class="num">29,64 M</td><td class="num">31,93 M</td><td class="num">35,12 M</td><td class="num">41,67 M</td></tr>
+                <tr><td><strong>Penjualan (Non-KIP)</strong></td><td class="num">13,95 M</td><td class="num">11,89 M</td><td class="num">10,15 M</td><td class="num">11,19 M</td><td class="num" style="color: #8c2d2d; font-weight: 700;">0</td><td class="num">273,09 jt</td></tr>
+                <tr><td>Retur &ndash; Penjualan KIP</td><td class="num">&minus;423,84 jt</td><td class="num">&minus;558,58 jt</td><td class="num">&minus;302,78 jt</td><td class="num">&minus;374,55 jt</td><td class="num">&minus;238,15 jt</td><td class="num">&minus;112,58 jt</td></tr>
+                <tr><td>Retur Penjualan (Umum)</td><td class="num">&minus;115,29 jt</td><td class="num" style="color: #8c2d2d; font-weight: 700;">&minus;221,41 jt</td><td class="num" style="color: #8c2d2d; font-weight: 700;">&minus;424,10 jt</td><td class="num">0*</td><td class="num">0*</td><td class="num">0*</td></tr>
+                <tr><td>Sales Diskon &ndash; KIP</td><td class="num">&minus;5,46 M</td><td class="num">&minus;8,15 M</td><td class="num">&minus;8,67 M</td><td class="num">&minus;9,16 M</td><td class="num">&minus;10,01 M</td><td class="num">&minus;12,27 M</td></tr>
+                <tr><td><strong>Sales Diskon (Pembayaran)</strong></td><td class="num">&minus;298,09 jt</td><td class="num">&minus;426,24 jt</td><td class="num">&minus;441,06 jt</td><td class="num">&minus;429,43 jt</td><td class="num">&minus;455,35 jt</td><td class="num">&minus;328,54 jt</td></tr>
+                <tr><td><strong>Pendapatan Lain-Lain</strong></td><td class="num">5,95 jt</td><td class="num">29,86 jt</td><td class="num">0,88 jt</td><td class="num">42,65 jt</td><td class="num" style="color: #9a5b00; font-weight: 700;">184,35 jt</td><td class="num">1,99 jt</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout">
+            <strong>Keterangan:</strong> Angka dalam M (miliar) / jt (juta) adalah pembulatan tampilan dari nilai presisi di KKP-01. Total <code>Sales Diskon (Pembayaran)</code> 2021&ndash;2026 mencapai <strong>Rp 2,38 M</strong>. *Akun <code>Retur Penjualan (Umum)</code> tidak bersaldo pada 2024&ndash;2026.
+          </div>
+        </div>
+        <footer class="slide-footer">
+          <div class="slide-footer__left"><span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span><span class="slide-footer__dot"></span><span class="slide-footer__source">(Sumber: 01_Penelaahan_Laba_Rugi_2020-2026.md, Bagian 2)</span></div>
+          <span class="slide-footer__num">07</span>
+        </footer>
+      </section>
+
+      <!-- SLIDE 08: PENGURANG PENDAPATAN (2/2 — 3 ANOMALI KUNCI) -->
+      <section class="slide slide--content" data-title="Anomali L/R 2022-2023 (2/2)" data-desc="Penjelasan 3 anomali akun besar pada 2022-2023 yang wajib ditarik GL-nya">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">03 &bull; Penelaahan Keuangan (2 dari 2 &mdash; Penjelasan Anomali)</p>
+            <h2 class="slide-title">Tiga Anomali Jurnal Besar (2022&ndash;2023)</h2>
+            <p class="slide-subtitle">Memerlukan penarikan Buku Besar (GL) &amp; dokumen primer untuk memastikan keabsahan dan otorisasinya</p>
+          </div>
+          <span class="badge badge--indikasi">[INDIKASI/HIPOTESIS]</span>
+        </header>
+        <div class="slide-body">
+          <div class="grid-3" style="flex: 1;">
+            <div class="card card--danger-top" style="display: flex; flex-direction: column; gap: 12px;">
+              <h3 class="card__title">1. Retur Umum Tunggal Besar</h3>
+              <div style="font-family: var(--font-mono); font-size: 28px; font-weight: 800; color: #8c2d2d;">Rp &minus;644,10 jt</div>
+              <p>Tercatat nominal tunggal <strong>Rp &minus;220,00 jt</strong> (Mei 2022) dan <strong>Rp &minus;424,10 jt</strong> (Feb 2023). Perlu cek Nota Retur, BBMG fisik gudang, dan alasan akun tidak bersaldo lagi di 2024&ndash;2026.</p>
+              <div style="margin-top: auto;"><span class="badge badge--konfirm">[PERLU KONFIRMASI]</span></div>
+            </div>
+            <div class="card card--gold-top" style="display: flex; flex-direction: column; gap: 12px;">
+              <h3 class="card__title">2. Inventory Adjustment 2022</h3>
+              <div style="font-family: var(--font-mono); font-size: 28px; font-weight: 800; color: var(--gold-600);">Rp &minus;91,65 jt</div>
+              <p>Didominasi Agustus 2022 sebesar <strong>Rp &minus;84,88 jt</strong>. Pada log aktivitas Accurate, hampir seluruh jurnal penyesuaian Agt 2022 dieksekusi akun <code>Garnadi Tandjo</code>.</p>
+              <div style="margin-top: auto;"><span class="badge badge--konfirm">[PERLU KONFIRMASI]</span></div>
+            </div>
+            <div class="card card--accent-top" style="display: flex; flex-direction: column; gap: 12px;">
+              <h3 class="card__title">3. Debit &amp; Pembalik Beban</h3>
+              <div style="font-family: var(--font-mono); font-size: 28px; font-weight: 800; color: var(--navy-900);">Rp 274,95 jt</div>
+              <p><code>Beban Op. Lainnya</code> didebit <strong>Rp 274,95 jt</strong> (Apr 2022), dibalik <strong>Rp &minus;275,00 jt</strong> (Mei 2022), &amp; dikoreksi Rp 45.045 (Des 2022) hingga saldo akhir Rp 0.</p>
+              <div style="margin-top: auto;"><span class="badge badge--indikasi">[INDIKASI/HIPOTESIS]</span></div>
+            </div>
+          </div>
+          <div class="callout callout--gold">
+            <strong>Korelasi Log Aktifitas (KKP-03):</strong> Pada Apr 2022, <code>Accounting</code> juga melakukan <code>Ubah</code> massal terhadap &ge;15 Jurnal Umum seri 2020&ndash;2021 bertanggal <strong>30 Apr 2022</strong> (termasuk <code>JV/10/2021/01953</code> diedit <strong>17x</strong>). Wajib dibuka di Accurate Web.
+          </div>
+        </div>
+        <footer class="slide-footer">
+          <div class="slide-footer__left"><span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span><span class="slide-footer__dot"></span><span class="slide-footer__source">(Sumber: 01_Penelaahan_Laba_Rugi_2020-2026.md, Bagian 3 &amp; KKP-03)</span></div>
+          <span class="slide-footer__num">08</span>
+        </footer>
+      </section>
+
+      <!-- SLIDE 09: FAKTUR PENJUALAN LINTAS TAHUN (KKP-04 & 05) -->
+      <section class="slide slide--content" data-title="Faktur Penjualan 2020-2026" data-desc="Rekap 29.564 faktur unik, diskon header, gap pelunasan, & piutang overdue">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">04 &bull; Pemeriksaan Faktur (KKP-04 &amp; 05)</p>
+            <h2 class="slide-title">Rekapitulasi Faktur Penjualan (2020&ndash;2026)</h2>
+            <p class="slide-subtitle">Dihitung 1 kali per Nomor Faktur unik (bukan per baris item) dari ekspor Accurate</p>
+          </div>
+          <span class="badge badge--verified">[TERVERIFIKASI]</span>
+        </header>
+        <div class="slide-body">
+          <div class="table-wrap">
+            <table class="data-table data-table--med">
+              <thead>
+                <tr>
+                  <th>Tahun</th>
+                  <th class="num">Faktur</th>
+                  <th class="num">Header Total (Rp)</th>
+                  <th class="num">Pengurang Header (Rp)</th>
+                  <th class="num">Gap Pelunasan (Rp)</th>
+                  <th class="num">Piutang Overdue (Rp)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>2026</strong></td><td class="num">4.400</td><td class="num">33.481.566.040</td><td class="num">1.147.581.300 (2.004)</td><td class="num">92.936.360 (50)</td><td class="num" style="color: #8c2d2d; font-weight: 700;">9.563.407.466 (1.140)</td></tr>
+                <tr><td><strong>2025</strong></td><td class="num">4.514</td><td class="num">26.891.251.208</td><td class="num">1.319.338.500 (2.120)</td><td class="num">193.404.130 (87)</td><td class="num">246.607.940 (37)</td></tr>
+                <tr><td><strong>2024</strong></td><td class="num">5.753</td><td class="num">36.475.921.461</td><td class="num">1.261.607.700 (1.697)</td><td class="num">228.915.447 (107)</td><td class="num">2.488.900 (2)</td></tr>
+                <tr><td><strong>2023*</strong> (s/d Okt)</td><td class="num">3.822</td><td class="num">29.140.912.348</td><td class="num">429.147.000 (455)</td><td class="num">752.628.669 (92)</td><td class="num">0 (0)</td></tr>
+                <tr><td><strong>2022*</strong> (s/d Okt)</td><td class="num">4.554</td><td class="num">31.221.054.123</td><td class="num">&minus;366.300 (1)</td><td class="num">651.624.858 (153)</td><td class="num">0 (0)</td></tr>
+                <tr><td><strong>2021</strong></td><td class="num">6.192</td><td class="num">33.184.337.434</td><td class="num">&minus;348.749.213 (68)**</td><td class="num">892.209.486 (232)</td><td class="num">0 (0)</td></tr>
+                <tr><td><strong>2020</strong> (Nov&ndash;Des)</td><td class="num">329</td><td class="num">940.082.087</td><td class="num">0 (0)</td><td class="num">6.588.593 (4)</td><td class="num">0 (0)</td></tr>
+              </tbody>
+              <tfoot>
+                <tr><td>TOTAL 2020&ndash;2026</td><td class="num">29.564</td><td class="num">191.335.124.700</td><td class="num">3.808.558.987 (6.345)</td><td class="num">2.818.307.543 (725)</td><td class="num">9.812.504.306 (1.179)</td></tr>
+              </tfoot>
+            </table>
+          </div>
+          <div class="callout">
+            <strong>Temuan Pola:</strong> Pengurang tingkat faktur baru dimulai <strong>April 2023</strong> (Rp 429,15 jt &rarr; Rp 1,15&ndash;1,32 M/thn). Dari total Gap <strong>Rp 2,82 M</strong>, sisa non-retur besar adalah <strong>&plusmn; Rp 2,10 M</strong> (lihat rincian Slide 15&ndash;17). <span class="badge badge--indikasi">[INDIKASI]</span>
+          </div>
+          <p class="mini-note">*Faktur <strong>Nov&ndash;Des 2022</strong> &amp; <strong>Nov&ndash;Des 2023</strong> belum tersedia. **Selisih negatif 2021 akibat PPN 10% eksklusif PT Kharisma Interplast Pra. Angka dalam kurung = jumlah faktur.</p>
+        </div>
+        <footer class="slide-footer">
+          <div class="slide-footer__left"><span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span><span class="slide-footer__dot"></span><span class="slide-footer__source">(Sumber: 04_Pemeriksaan_Faktur_Penjualan_Tahunan.md &amp; KKP-05)</span></div>
+          <span class="slide-footer__num">09</span>
+        </footer>
+      </section>
+
+      <!-- SLIDE 10: DISKON SALES & TOP PIUTANG OVERDUE -->
+      <section class="slide slide--content" data-title="Diskon Sales & Overdue" data-desc="Perbandingan rasio pengurang header per sales dan top overdue 2026">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">04 &bull; Pemeriksaan Faktur (KKP-04)</p>
+            <h2 class="slide-title">Rasio Pengurang Header per Sales &amp; Top Overdue</h2>
+            <p class="slide-subtitle"><code>Sales 3</code> konsisten mencatat persentase potongan faktur tertinggi pada 2025 &amp; 2026</p>
+          </div>
+          <span class="badge badge--konfirm">[PERLU KONFIRMASI]</span>
+        </header>
+        <div class="slide-body">
+          <div class="grid-2-wide" style="flex: 1;">
+            <div class="chart-card" style="gap: 11px;">
+              <div style="display: flex; justify-content: space-between; align-items: center;">
+                <h3 class="card__title" style="margin: 0;">% Pengurang Header / SubTotal</h3>
+                <div class="chart-legend">
+                  <span><i class="chart-legend__dot" style="background: var(--navy-800);"></i>2025</span>
+                  <span><i class="chart-legend__dot" style="background: var(--gold-500);"></i>2026</span>
+                </div>
+              </div>
+              <div class="bar-group"><div class="bar-group__head"><span><code>Sales 3</code> (Tertinggi)</span><span class="bar-group__delta">Rp 291,8 jt / Rp 280,3 jt</span></div><div class="bar-track"><div class="bar-fill bar-fill--book" style="width: 82%;">6,60%</div></div><div class="bar-track"><div class="bar-fill bar-fill--actual" style="width: 69%;">5,49%</div></div></div>
+              <div class="bar-group"><div class="bar-group__head"><span><code>Sales 4</code></span><span class="bar-group__delta">Rp 221,6 jt / Rp 168,2 jt</span></div><div class="bar-track"><div class="bar-fill bar-fill--book" style="width: 65%;">5,24%</div></div><div class="bar-track"><div class="bar-fill bar-fill--actual" style="width: 46%;">3,70%</div></div></div>
+              <div class="bar-group"><div class="bar-group__head"><span><code>Sales 1</code></span><span class="bar-group__delta">Rp 353,6 jt / Rp 322,1 jt</span></div><div class="bar-track"><div class="bar-fill bar-fill--book" style="width: 64%;">5,16%</div></div><div class="bar-track"><div class="bar-fill bar-fill--actual" style="width: 43%;">3,41%</div></div></div>
+              <div class="bar-group"><div class="bar-group__head"><span><code>Sales 2</code></span><span class="bar-group__delta">Rp 310,1 jt / Rp 243,8 jt</span></div><div class="bar-track"><div class="bar-fill bar-fill--book" style="width: 56%;">4,48%</div></div><div class="bar-track"><div class="bar-fill bar-fill--actual" style="width: 41%;">3,29%</div></div></div>
+              <div class="bar-group"><div class="bar-group__head"><span><code>Heroson Widjaja</code></span><span class="bar-group__delta">Rp 142,3 jt / Rp 133,3 jt</span></div><div class="bar-track"><div class="bar-fill bar-fill--book" style="width: 32%;">2,56%</div></div><div class="bar-track"><div class="bar-fill bar-fill--actual" style="width: 21%;">1,67%</div></div></div>
+            </div>
+            <aside class="card card--navy" style="display: flex; flex-direction: column; justify-content: space-between;">
+              <div>
+                <h3 class="card__title">Top Overdue 2026 (23 Des)</h3>
+                <div class="variance-item"><span>CV BELANJA INDO GLOBAL (41)</span><span class="variance-item__val">982,6 jt</span></div>
+                <div class="variance-item"><span>IDEP Toko (17)</span><span class="variance-item__val">941,8 jt</span></div>
+                <div class="variance-item"><span>KALAWATU PRIMA (27)*</span><span class="variance-item__val">616,8 jt</span></div>
+                <div class="variance-item"><span>Nusantara Grosir ATK (34)</span><span class="variance-item__val">421,7 jt</span></div>
+                <div class="variance-item"><span>JAYA ABADI STATIONERY (29)</span><span class="variance-item__val">362,1 jt</span></div>
+                <div class="variance-item"><span>SEDERHANA DAGANG HUTAMA (16)</span><span class="variance-item__val">355,5 jt</span></div>
+                <div class="variance-item"><span>PT SUNLI SAMA SUKSES (3)</span><span class="variance-item__val">252,0 jt</span></div>
+              </div>
+              <div style="font-size: 13px; color: #cbd5e1; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.14); line-height: 1.4;">
+                *Ditambah tunggakan 2025 <strong>Rp 175,93 jt</strong> (311&ndash;397 hari) &rarr; total <strong>Rp 792,75 jt</strong>.
+              </div>
+            </aside>
+          </div>
+          <p class="mini-note">Label generik <code>Sales 1</code>&ndash;<code>Sales 5</code> perlu dipetakan ke nama personel resmi. Anomali diskon item terpotong juga ditemukan di 2 baris 2026 &amp; 8 baris 2021.</p>
+        </div>
+        <footer class="slide-footer">
+          <div class="slide-footer__left"><span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span><span class="slide-footer__dot"></span><span class="slide-footer__source">(Sumber: 04_Pemeriksaan_Faktur_Penjualan_Tahunan.md, 2025&ndash;2026)</span></div>
+          <span class="slide-footer__num">10</span>
+        </footer>
+      </section>
+
+      <!-- SLIDE 11: LOG AKTIFITAS (1/2 — LONJAKAN UBAH & HAPUS) -->
+      <section class="slide slide--content" data-title="Log Aktifitas (1/2 — Tren)" data-desc="Tren tahunan 225.794 record log (2020-2026): lonjakan Ubah 2026 & Hapus 2025">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">05 &bull; Log Aktifitas Accurate (1 dari 2 &mdash; Tren Tahunan)</p>
+            <h2 class="slide-title">Lonjakan <code>Ubah</code> &amp; <code>Hapus</code> (2020&ndash;2026)</h2>
+            <p class="slide-subtitle">Dari 225.794 record log (23 Nov 2020 s/d 22 Des 2026), rasio Ubah/Buat 2026 melonjak &gt;3x vs 2021</p>
+          </div>
+          <span class="badge badge--verified">[TERVERIFIKASI]</span>
+        </header>
+        <div class="slide-body">
+          <div class="table-wrap">
+            <table class="data-table data-table--med">
+              <thead>
+                <tr>
+                  <th>Tahun</th>
+                  <th class="num">Total Record</th>
+                  <th class="num">Buat</th>
+                  <th class="num">Ubah</th>
+                  <th class="num">Hapus</th>
+                  <th class="num">Rasio U/B</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>2020*</strong> (23 Nov&ndash;28 Des)</td><td class="num">8.524</td><td class="num">3.797</td><td class="num">4.704</td><td class="num">23</td><td class="num">123,9%*</td></tr>
+                <tr><td><strong>2021</strong></td><td class="num">36.427</td><td class="num">29.821</td><td class="num">6.424</td><td class="num">182</td><td class="num">21,5%</td></tr>
+                <tr><td><strong>2022</strong></td><td class="num">37.768</td><td class="num">28.351</td><td class="num">9.258</td><td class="num">159</td><td class="num">32,7%</td></tr>
+                <tr><td><strong>2023</strong></td><td class="num">31.992</td><td class="num">22.840</td><td class="num">9.042</td><td class="num">110</td><td class="num">39,6%</td></tr>
+                <tr><td><strong>2024</strong></td><td class="num">34.307</td><td class="num">25.796</td><td class="num">8.393</td><td class="num">118</td><td class="num">32,5%</td></tr>
+                <tr><td><strong>2025</strong></td><td class="num">37.149</td><td class="num">24.704</td><td class="num">11.523</td><td class="num" style="color: #9a5b00; font-weight: 700;">922</td><td class="num">46,6%</td></tr>
+                <tr><td><strong>2026**</strong> (s/d 22 Des)</td><td class="num">39.627</td><td class="num">23.231</td><td class="num" style="color: #8c2d2d; font-weight: 700;">16.056</td><td class="num" style="color: #8c2d2d; font-weight: 700;">340</td><td class="num" style="color: #8c2d2d; font-weight: 700;">69,1%</td></tr>
+              </tbody>
+              <tfoot>
+                <tr><td>TOTAL (2020&ndash;2026)</td><td class="num">225.794</td><td class="num">158.540</td><td class="num">65.400</td><td class="num">1.854</td><td class="num">41,3%</td></tr>
+              </tfoot>
+            </table>
+          </div>
+          <div class="callout callout--gold">
+            <strong>Catatan 2020 &amp; Nama File:</strong> Rasio 2020 (123,9%) didominasi setup <em>master data</em> oleh <code>Admin</code> (Kontak: 1.804; Pelanggan: 1.801). Nama file sumber log <strong>2020 &amp; 2021 tertukar</strong>; seluruh angka dihitung berdasarkan header aktual.
+          </div>
+        </div>
+        <footer class="slide-footer">
+          <div class="slide-footer__left"><span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span><span class="slide-footer__dot"></span><span class="slide-footer__source">(Sumber: 03_Analisis_Log_Aktifitas_2020-2026.md, Bagian 1)</span></div>
+          <span class="slide-footer__num">11</span>
+        </footer>
+      </section>
+
+      <!-- SLIDE 12: LOG AKTIFITAS (2/2 — MODUL PRIORITAS & POLA HAPUS) -->
+      <section class="slide slide--content" data-title="Log Aktifitas (2/2 — Modul)" data-desc="Rincian tindakan Ubah/Hapus per modul prioritas & pola Hapus→Buat ulang">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">05 &bull; Log Aktifitas Accurate (2 dari 2 &mdash; Rincian Modul)</p>
+            <h2 class="slide-title">Modul Prioritas &amp; Pola <code>Hapus</code> &rarr; <code>Buat</code> Ulang</h2>
+            <p class="slide-subtitle">244 dari 701 tindakan hapus prioritas (34,8%) diikuti input ulang pada nomor referensi yang sama</p>
+          </div>
+          <span class="badge badge--indikasi">[INDIKASI/HIPOTESIS]</span>
+        </header>
+        <div class="slide-body">
+          <div class="grid-3">
+            <div class="kpi-card kpi-card--danger">
+              <span class="kpi-card__label">Hapus &rarr; Buat Ulang</span>
+              <span class="kpi-card__value">244 Rec</span>
+              <span class="kpi-card__note">34,8% dari 701 hapus prioritas (&le;60 hari)</span>
+            </div>
+            <div class="kpi-card kpi-card--gold">
+              <span class="kpi-card__label">Dominan Hapus 2025</span>
+              <span class="kpi-card__value">582 Rec</span>
+              <span class="kpi-card__note">Modul <code>Pembayaran Pembelian</code> (dari 922)</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-card__label">Pergeseran Hapus 2026</span>
+              <span class="kpi-card__value">119 / 72</span>
+              <span class="kpi-card__note"><code>Penerimaan Penj.</code> (119) &amp; <code>Jurnal Umum</code> (72)</span>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Modul Prioritas (2020&ndash;2026)</th>
+                  <th class="num">Total Ubah</th>
+                  <th class="num">Total Hapus</th>
+                  <th>Sorotan Perubahan 2025&ndash;2026</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Faktur Penjualan</strong></td><td class="num">12.840</td><td class="num">13</td><td>2025: 4.064 U | 2026: 2.969 U</td></tr>
+                <tr><td><strong>Penerimaan Penjualan</strong></td><td class="num">6.373</td><td class="num">212</td><td>Melonjak ke <strong>2.676 U / 119 H</strong> pada 2026</td></tr>
+                <tr><td><strong>Pembayaran</strong></td><td class="num">2.004</td><td class="num">176</td><td>2025: 347 U / 61 H | 2026: 573 U / 35 H</td></tr>
+                <tr><td><strong>Jurnal Umum</strong></td><td class="num">804</td><td class="num">130</td><td>Melonjak ke <strong>402 U / 72 H</strong> pada 2026</td></tr>
+                <tr><td><strong>Retur Penjualan &amp; Harga/Diskon</strong></td><td class="num">752</td><td class="num">22</td><td>Retur: 515 U / 15 H | Diskon: 237 U / 7 H</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mini-note">Lampiran data lengkap: <code>Log_Hapus_Prioritas_2020-2026.csv</code> (701 baris) &amp; <code>Log_Edit_Berulang_2020-2026.csv</code> (1.461 referensi &ge;3x Ubah).</p>
+        </div>
+        <footer class="slide-footer">
+          <div class="slide-footer__left"><span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span><span class="slide-footer__dot"></span><span class="slide-footer__source">(Sumber: 03_Analisis_Log_Aktifitas_2020-2026.md, Bagian 1.2 &amp; 2)</span></div>
+          <span class="slide-footer__num">12</span>
+        </footer>
+      </section>
+
+      <!-- SLIDE 13: LATE EDIT, BACKDATE & REFERENSI RISIKO TINGGI -->
+      <section class="slide slide--content" data-title="Late Edit & Ref. Prioritas" data-desc="4.301 record jeda >90 hari memuncak Sep-Okt 2026 & daftar cek manual">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">05 &bull; Log Aktifitas Accurate (KKP-03)</p>
+            <h2 class="slide-title">Gelombang <em>Late Edit</em> &amp; Referensi Risiko Tinggi</h2>
+            <p class="slide-subtitle">Seluruh 10 besar bulan <em>late edit</em> (&gt;90 hari) periode 2020&ndash;2026 berada di tahun 2026</p>
+          </div>
+          <span class="badge badge--indikasi">[INDIKASI/HIPOTESIS]</span>
+        </header>
+        <div class="slide-body">
+          <div class="grid-3">
+            <div class="kpi-card kpi-card--danger">
+              <span class="kpi-card__label">Puncak Oktober 2026</span>
+              <span class="kpi-card__value">674 Rec</span>
+              <span class="kpi-card__note">PP: 460 | JV: 210 | Faktur: 4</span>
+            </div>
+            <div class="kpi-card kpi-card--gold">
+              <span class="kpi-card__label">Puncak September 2026</span>
+              <span class="kpi-card__value">554 Rec</span>
+              <span class="kpi-card__note">PP: 353 | JV: 197 | Faktur: 4</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-card__label">Jeda Maksimum</span>
+              <span class="kpi-card__value">2.159 Hari</span>
+              <span class="kpi-card__note">&plusmn;5,9 thn (total 4.301 record late edit)</span>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table data-table--med">
+              <thead>
+                <tr>
+                  <th>Modul</th>
+                  <th>No. Referensi Prioritas</th>
+                  <th>Tgl Transaksi</th>
+                  <th>Aktivitas &amp; Jeda</th>
+                  <th>Pengguna</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Penerimaan Penj.</td><td><span class="code-pill">102001.2023.08.00004</span></td><td>04 Agt 2023</td><td><strong>Ubah 25x</strong> (20 hari)</td><td>Lastri; Accounting</td></tr>
+                <tr><td>Penerimaan Penj.</td><td><span class="code-pill">102001.2025.07.00020</span>*</td><td>31 Jan 2026</td><td><strong>Ubah 18x</strong> (seri 07/2025 &rarr; 2026)</td><td>Lastri Accounting</td></tr>
+                <tr><td>Faktur Penjualan</td><td><span class="code-pill">INV/06/2023/00334</span></td><td>27 Jun 2023</td><td><strong>Ubah 18x</strong> (86 hari)</td><td>Lastri; Desyana</td></tr>
+                <tr><td>Faktur Penjualan</td><td><span class="code-pill">INV/01/2016/00001&ndash;02</span></td><td>19 Jan 2016</td><td><strong>Buat 03 Agt 2021</strong> (2.023 hari)</td><td>finance</td></tr>
+                <tr><td>Jurnal Umum</td><td><span class="code-pill">JV/11/2020/00065</span></td><td>30 Nov 2020</td><td><strong>Hapus 02 Okt 2026</strong> (2.132 hari)</td><td>Accounting</td></tr>
+                <tr><td>Jurnal Umum</td><td><span class="code-pill">JV/01/2026/00677</span></td><td>28 Feb 2021</td><td><strong>Hapus 02 Okt 2026</strong> (seri 2026!)</td><td>Accounting</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mini-note">*Pola serupa pada seri <code>102001.2025.07.00063</code>, <code>00016</code>, <code>00065</code>, &amp; <code>00030</code>. Juga cek 8 retur terhapus massal <code>SRT/11/2022/00014&ndash;21</code> oleh <code>Admin</code> (01 Feb 2023).</p>
+        </div>
+        <footer class="slide-footer">
+          <div class="slide-footer__left"><span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span><span class="slide-footer__dot"></span><span class="slide-footer__source">(Sumber: 03_Analisis_Log_Aktifitas_2020-2026.md, Bagian 2.3, 3, 4 &amp; 7)</span></div>
+          <span class="slide-footer__num">13</span>
+        </footer>
+      </section>
+
+      <!-- SLIDE 14: KONTROL AKSES, SHARED ACCOUNT & SOD -->
+      <section class="slide slide--content" data-title="Kontrol Akses & SoD" data-desc="Anomali email silang, 22.261 aktivitas akhir pekan & kelemahan pemisahan tugas">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">06 &bull; Pengendalian Internal &amp; Akses (KKP-03)</p>
+            <h2 class="slide-title">Anomali Akun, Akhir Pekan &amp; Pemisahan Tugas</h2>
+            <p class="slide-subtitle">Evaluasi kondisi aktual log terhadap cetak Daftar Akses Grup Accurate (22 Des 2026)</p>
+          </div>
+          <span class="badge badge--konfirm">[PERLU KONFIRMASI]</span>
+        </header>
+        <div class="slide-body">
+          <div class="grid-2" style="flex: 1;">
+            <div class="compare-card compare-card--fact">
+              <div class="compare-card__head"><h3 class="compare-card__title">Kondisi Aktual Log Aktivitas</h3><span class="badge badge--indikasi">TEMUAN</span></div>
+              <ul class="clean-list" style="font-size: 15px;">
+                <li><strong>Email Tidak Sesuai Nama (Shared/Rotasi):</strong><br />&bull; <code>Desyana</code> &rarr; <code>lastri@</code> (42.977 rec; sejak 2020)<br />&bull; <code>Lastri Acc.</code> &rarr; <code>yenyen@</code> (37.852 rec; sejak 2020)<br />&bull; <code>Accounting</code> &rarr; <code>makasar@</code> (1.064 Hapus; 2021)</li>
+                <li><strong>Akun Generik Berkuasa:</strong> <code>finance</code> (Super user; 248 Hapus) &amp; <code>Admin</code> (tidak ada di cetak grup 22 Des 2026).</li>
+                <li><strong>Aktivitas Sabtu/Minggu:</strong> <strong>22.261 record</strong> (6.230 Ubah &amp; 106 Hapus; puncak 4.922 di 2026).</li>
+              </ul>
+            </div>
+            <div class="compare-card compare-card--sop">
+              <div class="compare-card__head"><h3 class="compare-card__title">Matriks Hak Akses (22 Des 2026)</h3><span class="badge badge--verified">EXPORT</span></div>
+              <ul class="clean-list" style="font-size: 15px;">
+                <li><strong>Pembatasan Hari:</strong> Seluruh 8 grup dibatasi <strong>Senin&ndash;Jumat</strong> (kontras dengan 22.261 log akhir pekan).</li>
+                <li><strong>Diskon &amp; Tanggal:</strong> <code>Sales</code> &amp; <code>Warehouse</code> (<code>Wati</code>) punya hak ubah diskon &amp; tanggal dokumen penjualan.</li>
+                <li><strong>Ubah/Hapus e-Faktur:</strong> Grup <code>Accounting</code> &amp; <code>finance</code> berhak mengubah transaksi ber-e-Faktur.</li>
+                <li><strong>Kontradiksi Finance:</strong> Tercatat <code>Ubah = TIDAK</code>, padahal <code>Lastri Acc.</code> mencatat <strong>22.964 Ubah</strong>.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="root-cause-grid">
+            <div class="root-cause-box"><div class="root-cause-box__label">Risiko 01 &bull; Akuntabilitas</div><p class="root-cause-box__text">Akun generik &amp; email silang menyulitkan penelusuran penanggung jawab riil transaksi.</p></div>
+            <div class="root-cause-box"><div class="root-cause-box__label">Risiko 02 &bull; Pemisahan Tugas</div><p class="root-cause-box__text">Sales &amp; gudang dapat mengakses penyesuaian diskon dan tanggal tanpa batas tegas.</p></div>
+            <div class="root-cause-box"><div class="root-cause-box__label">Risiko 03 &bull; Tutup Buku</div><p class="root-cause-box__text">Transaksi 2020&ndash;2023 masih dapat dibuka, diubah, atau dihapus pada tahun 2026.</p></div>
+          </div>
+        </div>
+        <footer class="slide-footer">
+          <div class="slide-footer__left"><span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span><span class="slide-footer__dot"></span><span class="slide-footer__source">(Sumber: 03_Analisis_Log_Aktifitas_2020-2026.md, Bagian 5)</span></div>
+          <span class="slide-footer__num">14</span>
+        </footer>
+      </section>
+
+      <!-- SLIDE 15: ESTIMASI POTENSI KERUGIAN (1/2 — SOROTAN UTAMA) -->
+      <section class="slide slide--content" data-title="Estimasi Kerugian (1/2)" data-desc="Sorotan 4 lapisan eksposur pra-rekonsiliasi (bukan kerugian final)">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">07 &bull; Estimasi Potensi Kerugian (1 dari 2 &mdash; Sorotan Utama)</p>
+            <h2 class="slide-title">Estimasi Potensi Kerugian / Eksposur Perusahaan</h2>
+            <p class="slide-subtitle">Pemisahan tegas antara selisih awal belum terjelaskan, indikasi internal, dan risiko kredit (pra-rekonsiliasi bank)</p>
+          </div>
+          <span class="badge badge--konfirm">[PERLU KONFIRMASI]</span>
+        </header>
+        <div class="slide-body">
+          <div class="hero-summary">
+            <div class="hero-card">
+              <div class="hero-card__label">Gap Pelunasan Faktur Netto (2020&ndash;2026)</div>
+              <div class="hero-card__value">Rp 2,10 M</div>
+              <p class="hero-card__headline">
+                Sisa <code>Total &minus; (Bayar+Piutang)</code> dari 725 faktur pasca-koreksi retur besar 2022&ndash;2023. <strong>Wajib diuji ke Rekening Koran Bank &amp; Retur KIP.</strong>
+              </p>
+              <div class="hero-card__meta">
+                <span class="badge badge--lg badge--indikasi">[INDIKASI/HIPOTESIS]</span>
+                <span class="hero-card__hint">&bull; Rincian rumus &amp; tabel &rarr; Slide 16&ndash;17</span>
+              </div>
+            </div>
+            <div class="hero-side">
+              <div class="kpi-card kpi-card--danger" style="flex: 1;">
+                <span class="kpi-card__label">Gap 2024&ndash;2026 (Terkini)</span>
+                <span class="kpi-card__value">Rp 515,3 jt</span>
+                <span class="kpi-card__note">244 faktur periode berjalan</span>
+              </div>
+              <div class="kpi-card kpi-card--gold" style="flex: 1;">
+                <span class="kpi-card__label">Indikasi Awal Internal</span>
+                <span class="kpi-card__value">&plusmn; Rp 400 jt</span>
+                <span class="kpi-card__note">Versi internal (<code>kronologi.md</code>)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid-3">
+            <div class="kpi-card kpi-card--danger">
+              <span class="kpi-card__label">Overdue &gt; 1 Thn (2024&ndash;2025)</span>
+              <span class="kpi-card__value" style="font-size: 28px;">Rp 249,1 jt</span>
+              <span class="kpi-card__note">39 faktur (dominan Kalawatu Prima)</span>
+            </div>
+            <div class="kpi-card kpi-card--ok">
+              <span class="kpi-card__label">Overdue 2026 (23 Des 2026)</span>
+              <span class="kpi-card__value" style="font-size: 28px;">Rp 9,56 M</span>
+              <span class="kpi-card__note">1.140 faktur (risiko kredit berjalan)</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-card__label">Diskon Pembayaran (Konteks)</span>
+              <span class="kpi-card__value" style="font-size: 28px;">Rp 2,38 M</span>
+              <span class="kpi-card__note">2021&ndash;2026 (diuji otorisasi, bukan rugi langsung)</span>
+            </div>
+          </div>
+
+          <div class="callout callout--gold">
+            <strong>Praduga Tak Bersalah:</strong> Angka di atas adalah <strong>estimasi eksposur awal</strong> dari sistem Accurate, <strong>bukan</strong> kerugian final. Penguncian angka kerugian menunggu rekonsiliasi bank asli &amp; konfirmasi pelanggan.
+          </div>
+        </div>
+        <footer class="slide-footer">
+          <div class="slide-footer__left"><span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span><span class="slide-footer__dot"></span><span class="slide-footer__source">(Sumber: KKP-01, KKP-04 &amp; kronologi.md)</span></div>
+          <span class="slide-footer__num">15</span>
+        </footer>
+      </section>
+
+      <!-- SLIDE 16: ESTIMASI KERUGIAN (2/2 — ALUR RUMUS BESAR) -->
+      <section class="slide slide--content" data-title="Alur Rumus Eksposur (2/2)" data-desc="Visualisasi rumus besar Rp 2,82 M - Rp 714,95 jt = Rp 2,10 M">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">07 &bull; Rincian Perhitungan (1 dari 2 &mdash; Alur Rumus)</p>
+            <h2 class="slide-title">Alur Asal Angka Gap Faktur Netto (Rp 2,10 M)</h2>
+            <p class="slide-subtitle">Logika aritmatika ringkas sebelum masuk ke rincian tabel lengkap per tahun pada Slide 17</p>
+          </div>
+          <span class="badge badge--verified">[TERVERIFIKASI]</span>
+        </header>
+        <div class="slide-body" style="justify-content: space-between;">
+          <div class="formula-flow" style="margin-top: 8px;">
+            <div class="formula-step">
+              <span class="formula-step__tag">Langkah 1 &bull; Gap Bruto</span>
+              <div class="formula-step__val">Rp 2,82 M</div>
+              <p class="formula-step__desc">Total <code>Total &minus; (Bayar + Piutang)</code> pada <strong>725 faktur</strong> (2020&ndash;2026) sebelum koreksi retur besar.</p>
+              <div><span class="badge badge--verified">[TERVERIFIKASI]</span></div>
+            </div>
+            <div class="formula-op">&minus;</div>
+            <div class="formula-step formula-step--minus">
+              <span class="formula-step__tag">Langkah 2 &bull; Retur Besar</span>
+              <div class="formula-step__val">Rp 714,95 jt</div>
+              <p class="formula-step__desc">Kecocokan DPP <code>Retur Penjualan (Umum)</code> Mei 2022 (<strong>244,20 jt</strong>) &amp; Feb 2023 (<strong>470,75 jt</strong>) inkl. PPN 11%.</p>
+              <div><span class="badge badge--verified">[TERVERIFIKASI]</span></div>
+            </div>
+            <div class="formula-op">=</div>
+            <div class="formula-step formula-step--result">
+              <span class="formula-step__tag">Hasil &bull; Gap Netto</span>
+              <div class="formula-step__val">Rp 2,10 M</div>
+              <p class="formula-step__desc">Presisi: <strong>Rp 2.103.357.542,90</strong> sisa eksposur yang masih perlu diuji ke bank &amp; Retur KIP.</p>
+              <div><span class="badge badge--indikasi">[INDIKASI/HIPOTESIS]</span></div>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="card card--accent-top">
+              <h3 class="card__title">Porsi Periode Terkini (2024&ndash;2026)</h3>
+              <p>Dari sisa <strong>Rp 2,10 M</strong> tersebut, sebanyak <strong>Rp 515.255.937,38</strong> (244 faktur) berasal dari tahun 2024&ndash;2026 &mdash; paling dekat dan prioritas untuk dicocokkan ke rekening koran bank 2024&ndash;2026.</p>
+            </div>
+            <div class="card card--gold-top">
+              <h3 class="card__title">Mengapa Belum Dikunci?</h3>
+              <p>Sebagian Gap bisa merupakan <code>Retur - Penjualan KIP</code> reguler, uang muka, atau kredit memo sah. Angka pasti baru dikunci pada Tahap 4 sesuai rumus penguncian di Slide 17.</p>
+            </div>
+          </div>
+        </div>
+        <footer class="slide-footer">
+          <div class="slide-footer__left"><span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span><span class="slide-footer__dot"></span><span class="slide-footer__source">(Sumber: KKP-01 Bagian 2 &amp; KKP-04 Ringkasan Lintas Tahun)</span></div>
+          <span class="slide-footer__num">16</span>
+        </footer>
+      </section>
+
+      <!-- SLIDE 17: RINCIAN PERHITUNGAN (TABEL RE-PERFORMABLE) -->
+      <section class="slide slide--content" data-title="Rincian Perhitungan (Tabel)" data-desc="Tabel aritmatika per tahun: Gap Bruto, Koreksi Retur, Overdue & Diskon Pembayaran">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">07 &bull; Rincian Perhitungan (2 dari 2 &mdash; Tabel Re-performable)</p>
+            <h2 class="slide-title">Rincian Angka Per Tahun (Dapat Ditelusuri Ulang)</h2>
+            <p class="slide-subtitle">Sumber aritmatika pasti dari setiap angka pada Slide 15 dan Slide 16</p>
+          </div>
+          <span class="badge badge--verified">[TERVERIFIKASI]</span>
+        </header>
+        <div class="slide-body">
+          <div class="grid-2" style="grid-template-columns: 1.28fr 0.72fr; gap: 18px; align-items: start;">
+            <div class="table-wrap">
+              <table class="data-table data-table--med">
+                <thead>
+                  <tr>
+                    <th>Tahun</th>
+                    <th style="text-align: center;">Faktur</th>
+                    <th class="num">Gap Bruto (Rp)</th>
+                    <th class="num">Koreksi Retur</th>
+                    <th class="num">Gap Netto (Rp)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>2020</td><td style="text-align: center;">4</td><td class="num">6.588.592,50</td><td class="num">0,00</td><td class="num">6.588.592,50</td></tr>
+                  <tr><td>2021</td><td style="text-align: center;">232</td><td class="num">892.209.486,20</td><td class="num">0,00</td><td class="num">892.209.486,20</td></tr>
+                  <tr><td>2022*</td><td style="text-align: center;">153</td><td class="num">651.624.858,26</td><td class="num">&minus;244.200.000,00</td><td class="num">407.424.858,26</td></tr>
+                  <tr><td>2023*</td><td style="text-align: center;">92</td><td class="num">752.628.668,56</td><td class="num">&minus;470.750.000,00</td><td class="num">281.878.668,56</td></tr>
+                  <tr><td>2024</td><td style="text-align: center;">107</td><td class="num">228.915.447,26</td><td class="num">0,00</td><td class="num">228.915.447,26</td></tr>
+                  <tr><td>2025</td><td style="text-align: center;">87</td><td class="num">193.404.129,93</td><td class="num">0,00</td><td class="num">193.404.129,93</td></tr>
+                  <tr><td>2026</td><td style="text-align: center;">50</td><td class="num">92.936.360,19</td><td class="num">0,00</td><td class="num">92.936.360,19</td></tr>
+                </tbody>
+                <tfoot>
+                  <tr><td>Total</td><td style="text-align: center;">725</td><td class="num">2.818.307.542,90</td><td class="num">&minus;714.950.000,00</td><td class="num">2.103.357.542,90</td></tr>
+                </tfoot>
+              </table>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 14px;">
+              <div class="table-wrap">
+                <table class="data-table data-table--med">
+                  <thead><tr><th>Overdue (23 Des)</th><th style="text-align: center;">Fktr</th><th class="num">Nominal (Rp)</th></tr></thead>
+                  <tbody>
+                    <tr><td>2024</td><td style="text-align: center;">2</td><td class="num">2.488.900,00</td></tr>
+                    <tr><td>2025</td><td style="text-align: center;">37</td><td class="num">246.607.939,55</td></tr>
+                    <tr><td>2026</td><td style="text-align: center;">1.140</td><td class="num">9.563.407.466,41</td></tr>
+                  </tbody>
+                  <tfoot><tr><td>Total</td><td style="text-align: center;">1.179</td><td class="num">9.812.504.305,96</td></tr></tfoot>
+                </table>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table data-table--med">
+                  <thead><tr><th>Diskon Pembayaran</th><th class="num">Rp</th><th>Tahun</th><th class="num">Rp</th></tr></thead>
+                  <tbody>
+                    <tr><td>2021</td><td class="num">298,09 jt</td><td>2024</td><td class="num">429,43 jt</td></tr>
+                    <tr><td>2022</td><td class="num">426,24 jt</td><td>2025</td><td class="num">455,35 jt</td></tr>
+                    <tr><td>2023</td><td class="num">441,06 jt</td><td>2026*</td><td class="num">328,54 jt</td></tr>
+                  </tbody>
+                  <tfoot><tr><td colspan="3">Total 2021&ndash;Nov 2026</td><td class="num">2.378.708.920</td></tr></tfoot>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="callout callout--navy">
+            <strong>Rumus Penguncian Tahap 4:</strong> <code>Kerugian Terverifikasi = (Gap Faktur Netto + Selisih Bank + Potongan Tanpa Otorisasi) &minus; (Retur/Kredit Memo Sah + Recovery)</code>
+          </div>
+        </div>
+        <footer class="slide-footer">
+          <div class="slide-footer__left"><span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span><span class="slide-footer__dot"></span><span class="slide-footer__source">(Sumber: KKP-01 Bagian 2 &amp; KKP-04 Ringkasan Lintas Tahun)</span></div>
+          <span class="slide-footer__num">17</span>
+        </footer>
+      </section>
+
+      <!-- SLIDE 18: PERSIAPAN WAWANCARA (1/2 — MANAJEMEN & ACCOUNTING) -->
+      <section class="slide slide--content" data-title="Draft Wawancara (1/2)" data-desc="Pertanyaan prioritas untuk Manajemen/Finance & Admin Penjualan/AR">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">08 &bull; Persiapan Wawancara (1 dari 2 &mdash; Keuangan &amp; AR)</p>
+            <h2 class="slide-title">Fokus Pertanyaan: Manajemen, Accounting &amp; AR</h2>
+            <p class="slide-subtitle">Disusun dari KKP-01, KKP-03, dan KKP-04; pelaksanaan menunggu penguncian bukti primer</p>
+          </div>
+          <span class="badge badge--konfirm">[PERLU KONFIRMASI]</span>
+        </header>
+        <div class="slide-body">
+          <div class="grid-2" style="flex: 1;">
+            <div class="card card--accent-top" style="display: flex; flex-direction: column; gap: 12px;">
+              <h3 class="card__title">Manajemen / Kepala Acc. &amp; Finance</h3>
+              <ul class="clean-list">
+                <li>Alasan <code>Penjualan Non-KIP</code> menjadi Rp 0 &amp; rugi op. 2025.</li>
+                <li>Rincian <code>Pendapatan Lain-Lain</code> 2025 (Rp 184,35 jt) &amp; GPM 2026 (4,90%).</li>
+                <li>Retur besar 2022&ndash;2023, <em>Inv. Adj.</em> Agt 2022, &amp; pembalik beban Apr&ndash;Mei 2022.</li>
+                <li>Otorisasi gelombang <em>late edit/hapus</em> Sep&ndash;Okt 2026.</li>
+              </ul>
+              <div style="margin-top: auto; font-size: 13.5px; color: var(--text-500); border-top: 1px dashed var(--border-strong); padding-top: 10px;">
+                <strong>Bukti Pembanding:</strong> GL 2022&ndash;2026, Nota Retur &amp; BBMG, BA <em>stock opname</em>, memo instruksi.
+              </div>
+            </div>
+            <div class="card card--gold-top" style="display: flex; flex-direction: column; gap: 12px;">
+              <h3 class="card__title">Admin Penjualan / AR &amp; Kas/Bank</h3>
+              <ul class="clean-list">
+                <li>Kriteria &amp; otorisasi <code>Sales Diskon (Pembayaran)</code> (Rp 328&ndash;455 jt/thn).</li>
+                <li>Dasar potongan header faktur (khususnya <code>Sales 3</code> 5,49%&ndash;6,60%).</li>
+                <li>Pola <code>Hapus</code> &rarr; <code>Buat</code> ulang (244 rec) &amp; Gap <code>Rp 2,10 M</code>.</li>
+                <li>Status penagihan top <em>overdue</em> (Rp 9,56 M di 2026).</li>
+              </ul>
+              <div style="margin-top: auto; font-size: 13.5px; color: var(--text-500); border-top: 1px dashed var(--border-strong); padding-top: 10px;">
+                <strong>Bukti Pembanding:</strong> Rincian Penerimaan &amp; Retur, Rekening Koran Bank asli, konfirmasi pelanggan.
+              </div>
+            </div>
+          </div>
+        </div>
+        <footer class="slide-footer">
+          <div class="slide-footer__left"><span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span><span class="slide-footer__dot"></span><span class="slide-footer__source">(Sumber: 06_Draft_Pertanyaan_Wawancara.md)</span></div>
+          <span class="slide-footer__num">18</span>
+        </footer>
+      </section>
+
+      <!-- SLIDE 19: PERSIAPAN WAWANCARA (2/2 — IT/ADMIN & GATE KONTROL) -->
+      <section class="slide slide--content" data-title="Draft Wawancara (2/2)" data-desc="Pertanyaan IT/Administrator sistem & prosedur Gate Kontrol wawancara">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">08 &bull; Persiapan Wawancara (2 dari 2 &mdash; IT &amp; Prosedur)</p>
+            <h2 class="slide-title">Fokus IT/Admin &amp; Prosedur Pelaksanaan BAW</h2>
+            <p class="slide-subtitle">Memastikan akuntabilitas akses sistem sebelum mengunci kesimpulan hasil audit</p>
+          </div>
+          <span class="badge badge--konfirm">[PERLU KONFIRMASI]</span>
+        </header>
+        <div class="slide-body">
+          <div class="card card--accent-top">
+            <h3 class="card__title">IT / Administrator Sistem Accurate</h3>
+            <ul class="clean-list">
+              <li>Siapa pemegang riil akun ber-email silang (<code>lastri@</code>, <code>yenyen@</code>, <code>makasar@</code>) &amp; akun generik (<code>Admin</code>, <code>finance</code>)?</li>
+              <li>Kapan pembatasan akses <strong>Senin&ndash;Jumat</strong> diberlakukan vs <strong>22.261 aktivitas Sabtu/Minggu</strong>?</li>
+              <li>Siapa yang menyetujui perubahan hak akses grup <code>Finance</code> (39 kali <code>Ubah Akses Grup</code>), hak e-Faktur, &amp; klarifikasi nama file log 2020/2021 yang tertukar?</li>
+            </ul>
+          </div>
+
+          <div class="root-cause-grid" style="margin-top: 6px;">
+            <div class="root-cause-box">
+              <div class="root-cause-box__label">Gate Kontrol 01</div>
+              <p class="root-cause-box__text">Wawancara <strong>hanya dimulai</strong> setelah seluruh bukti dokumen primer terkumpul &amp; terkunci.</p>
+            </div>
+            <div class="root-cause-box">
+              <div class="root-cause-box__label">Gate Kontrol 02</div>
+              <p class="root-cause-box__text">Dilakukan <strong>terpisah &amp; berurutan</strong> oleh <strong>2 auditor</strong> (pemimpin pertanyaan &amp; pencatat bukti).</p>
+            </div>
+            <div class="root-cause-box">
+              <div class="root-cause-box__label">Gate Kontrol 03</div>
+              <p class="root-cause-box__text">Hasil dituangkan ke <strong>Berita Acara Wawancara (BAW)</strong> bertanda tangan tiap halaman.</p>
+            </div>
+          </div>
+          <p class="mini-note">Catatan: Daftar pertanyaan detail dari <code>05_Daftar_Faktur_Gap_2021-2026.md</code> masih berstatus <em>menunggu tinjauan</em> di KKP-06.</p>
+        </div>
+        <footer class="slide-footer">
+          <div class="slide-footer__left"><span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span><span class="slide-footer__dot"></span><span class="slide-footer__source">(Sumber: 06_Draft_Pertanyaan_Wawancara.md &amp; Pedoman Wawancara)</span></div>
+          <span class="slide-footer__num">19</span>
+        </footer>
+      </section>
+
+      <!-- SLIDE 20: DATA BELUM LENGKAP & PENUTUP -->
+      <section class="slide slide--content" data-title="Tindak Lanjut & Penutup" data-desc="Checklist data wajib sebelum finalisasi LHAI & penutup">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">09 &bull; Tindak Lanjut &amp; Penutup</p>
+            <h2 class="slide-title">Data yang Perlu Dilengkapi &amp; Langkah Berikutnya</h2>
+            <p class="slide-subtitle">Aksi wajib sebelum penguncian angka kerugian dan finalisasi Laporan Hasil Audit Investigasi (LHAI)</p>
+          </div>
+          <span class="template-tag">Checklist</span>
+        </header>
+        <div class="slide-body">
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th style="width: 130px;">Prioritas</th>
+                  <th style="width: 42%;">Kebutuhan Data / Tindak Lanjut</th>
+                  <th style="width: 26%;">Tujuan Pengujian</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="badge badge--konfirm">TINGGI</span></td>
+                  <td>Rekening Koran Bank asli (2024&ndash;2026) + Rincian Penerimaan &amp; Retur Penjualan</td>
+                  <td>Rekonsiliasi Gap Rp 2,10 M &amp; indikasi &plusmn; Rp 400 jt</td>
+                  <td>Menunggu (KKP-02)</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge--konfirm">TINGGI</span></td>
+                  <td>Tab <em>Riwayat</em> Accurate Web &amp; GL (Apr&ndash;Mei 2022, Agt 2022, Feb 2023, Sep&ndash;Okt 2026)</td>
+                  <td>Lihat nilai nominal <em>before vs after</em> transaksi prioritas</td>
+                  <td>Ref. Siap (KKP-03)</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge--indikasi">MENENGAH</span></td>
+                  <td>Surat Konfirmasi Pelanggan (top <em>overdue</em> &amp; pelanggan gap berulang)</td>
+                  <td>Uji pembayaran diterima sales belum dicatat</td>
+                  <td>Draft Tersedia</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge--verified">FINAL</span></td>
+                  <td>Lengkapi Faktur Nov&ndash;Des 2022/2023, L/R Des 2026, &amp; lakukan Wawancara (BAW)</td>
+                  <td>Tutup celah data &amp; kunci LHAI final</td>
+                  <td>Pasca-Bukti</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="card card--navy" style="margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 26px; padding: 22px 28px;">
+            <div>
+              <h3 class="card__title" style="margin-bottom: 5px; font-size: 17px;">Status: Draf Pra-Wawancara untuk Review Senior</h3>
+              <p style="font-size: 14.5px; color: #cbd5e1; max-width: 760px;">
+                Seluruh angka bersumber dari folder <code>Kertas Kerja/</code> per 26 Desember 2026 dan akan diverifikasi ulang pasca-rekonsiliasi rekening koran bank dan wawancara klarifikasi.
+              </p>
+            </div>
+            <div style="text-align: right; white-space: nowrap;">
+              <div style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #a5b4c7;">Desain Deck</div>
+              <div style="font-size: 15px; font-weight: 600; color: #e2be82; margin-top: 3px;">Senior-Readable v2</div>
+            </div>
+          </div>
+        </div>
+        <footer class="slide-footer">
+          <div class="slide-footer__left"><span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span><span class="slide-footer__dot"></span><span class="slide-footer__source">(Sumber: KKP-01 s.d. KKP-06)</span></div>
+          <span class="slide-footer__num">20</span>
+        </footer>
+      </section>
+
+    </div>
+  </main>
+
+  <nav class="deck-controls" aria-label="Kontrol Slide">
+    <button class="ctrl-btn" id="prevBtn" type="button" title="Slide Sebelumnya (←)">&#8592; Sebelumnya</button>
+    <span class="ctrl-counter" id="slideCounter">01 / 20</span>
+    <button class="ctrl-btn" id="nextBtn" type="button" title="Slide Berikutnya (→)">Berikutnya &#8594;</button>
+    <span class="ctrl-sep"></span>
+    <button class="ctrl-btn" id="overviewBtn" type="button" title="Ringkasan Slide (O)">Ringkasan</button>
+    <button class="ctrl-btn" id="fullscreenBtn" type="button" title="Layar Penuh (F)">Fullscreen</button>
+    <button class="ctrl-btn" id="printBtn" type="button" title="Export PDF (Ctrl+P)">PDF</button>
+  </nav>
+
+  <aside class="overview-modal" id="overviewModal" aria-label="Ringkasan Semua Slide">
+    <div class="overview-header">
+      <h2>Ringkasan Draf Presentasi (20 Slide &mdash; Edisi Senior-Readable)</h2>
+      <button class="ctrl-btn" id="overviewClose" type="button">Tutup (Esc)</button>
+    </div>
+    <div class="overview-grid" id="overviewGrid"></div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>

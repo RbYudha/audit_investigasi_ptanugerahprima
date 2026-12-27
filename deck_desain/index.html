@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Template Desain Presentasi — Audit Investigasi (Edisi Senior-Readable)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <main class="deck-viewport">
+    <div class="deck-stage" id="deckStage">
+
+      <!-- ================================================================
+           SLIDE 1: COVER EKSEKUTIF
+           ================================================================ -->
+      <section class="slide slide--cover is-active" data-title="Sampul Eksekutif" data-desc="Judul utama dengan tipografi besar & identitas penugasan">
+        <div class="cover-accent" aria-hidden="true"></div>
+
+        <header class="cover-top">
+          <div class="brand-mark">
+            <div class="brand-mark__icon">AI</div>
+            <div class="brand-mark__text">Audit Investigasi &bull; Template Desain v2</div>
+          </div>
+          <div class="conf-pill">RAHASIA &mdash; TERBATAS</div>
+        </header>
+
+        <div class="cover-main">
+          <p class="cover-kicker">Laporan Paparan Eksekutif (Edisi Senior-Readable)</p>
+          <h1 class="cover-title">Hasil Audit Investigasi<br />PT Anugerah Prima Indojaya</h1>
+          <p class="cover-subtitle">
+            Dirancang agar nyaman dibaca jajaran senior: huruf besar &amp; jelas, ruang napas lega, dan pola <strong>Summary Angka Krusial &rarr; Slide Rincian</strong>.
+          </p>
+        </div>
+
+        <footer class="cover-meta">
+          <div>
+            <p class="cover-meta__label">Periode Pemeriksaan</p>
+            <p class="cover-meta__value">[Bulan YYYY &ndash; Bulan YYYY]</p>
+          </div>
+          <div>
+            <p class="cover-meta__label">Tanggal Paparan</p>
+            <p class="cover-meta__value">[DD Bulan YYYY]</p>
+          </div>
+          <div>
+            <p class="cover-meta__label">Disusun Oleh</p>
+            <p class="cover-meta__value">[Tim Audit Investigasi]</p>
+          </div>
+          <div>
+            <p class="cover-meta__label">Status Dokumen</p>
+            <p class="cover-meta__value">Template Desain (Data Contoh)</p>
+          </div>
+        </footer>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 2: AGENDA & RUANG LINGKUP
+           ================================================================ -->
+      <section class="slide slide--content" data-title="Agenda & Ruang Lingkup" data-desc="Daftar isi paparan & ruang lingkup dengan huruf besar">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">01 &bull; Pembukaan</p>
+            <h2 class="slide-title">Agenda Paparan &amp; Ruang Lingkup</h2>
+            <p class="slide-subtitle">Setiap topik penting disajikan ringkas lebih dulu, lalu diikuti slide rincian penjelasan</p>
+          </div>
+          <span class="template-tag">Layout: Agenda</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-2-wide" style="flex: 1; align-items: stretch;">
+            <div class="agenda-list">
+              <div class="agenda-item">
+                <div class="agenda-item__num">01</div>
+                <div>
+                  <p class="agenda-item__title">Ringkasan Eksekutif (Hero &rarr; Penjelasan)</p>
+                  <p class="agenda-item__desc">Sorotan angka paling krusial di satu slide, lalu uraian konteksnya</p>
+                </div>
+                <span class="agenda-item__tag">Slide 03&ndash;04</span>
+              </div>
+              <div class="agenda-item">
+                <div class="agenda-item__num">02</div>
+                <div>
+                  <p class="agenda-item__title">Kronologi Peristiwa Utama</p>
+                  <p class="agenda-item__desc">Timeline 3 titik per slide agar teks tetap besar dan terbaca jelas</p>
+                </div>
+                <span class="agenda-item__tag">Slide 05</span>
+              </div>
+              <div class="agenda-item">
+                <div class="agenda-item__num">03</div>
+                <div>
+                  <p class="agenda-item__title">Matriks Temuan Utama</p>
+                  <p class="agenda-item__desc">Maksimal 4 baris per slide; temuan berikutnya lanjut ke slide baru</p>
+                </div>
+                <span class="agenda-item__tag">Slide 06</span>
+              </div>
+              <div class="agenda-item">
+                <div class="agenda-item__num">04</div>
+                <div>
+                  <p class="agenda-item__title">Rekonsiliasi &amp; Rincian Perhitungan</p>
+                  <p class="agenda-item__desc">Grafik perbandingan tegas &amp; alur rumus besar yang mudah diikuti</p>
+                </div>
+                <span class="agenda-item__tag">Slide 07&ndash;08</span>
+              </div>
+              <div class="agenda-item">
+                <div class="agenda-item__num">05</div>
+                <div>
+                  <p class="agenda-item__title">Kepatuhan SOP &amp; Rekomendasi</p>
+                  <p class="agenda-item__desc">Evaluasi kondisi vs. kriteria serta rencana tindak lanjut manajemen</p>
+                </div>
+                <span class="agenda-item__tag">Slide 09&ndash;10</span>
+              </div>
+            </div>
+
+            <aside class="card card--navy" style="display: flex; flex-direction: column; justify-content: space-between;">
+              <div>
+                <h3 class="card__title">Prinsip Desain v2</h3>
+                <div class="scope-stat">
+                  <div class="scope-stat__label">Target Pembaca</div>
+                  <div class="scope-stat__val">Direksi &amp; Senior Manajemen</div>
+                </div>
+                <div class="scope-stat">
+                  <div class="scope-stat__label">Ukuran Minimum Teks</div>
+                  <div class="scope-stat__val">13 px &ndash; 17+ px (Isi Utama)</div>
+                </div>
+                <div class="scope-stat">
+                  <div class="scope-stat__label">Struktur Topik</div>
+                  <div class="scope-stat__val">Summary Besar &rarr; Slide Rincian</div>
+                </div>
+                <div class="scope-stat">
+                  <div class="scope-stat__label">Kepadatan Slide</div>
+                  <div class="scope-stat__val">Pecah Slide Jika Mulai Padat</div>
+                </div>
+              </div>
+              <div style="padding-top: 12px; font-size: 13.5px; color: #b5c3d6; line-height: 1.45;">
+                Seluruh angka pada template ini adalah <strong>data contoh</strong> untuk pratinjau desain.
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <div class="slide-footer__left">
+            <span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span>
+            <span class="slide-footer__dot"></span>
+            <span class="slide-footer__source">Template Desain v2 (Senior-Readable)</span>
+          </div>
+          <span class="slide-footer__num">02</span>
+        </footer>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 3: RINGKASAN EKSEKUTIF — HERO ANGKA KRUSIAL (1/2)
+           ================================================================ -->
+      <section class="slide slide--content" data-title="Summary Angka Krusial (1/2)" data-desc="Sorotan 1 angka utama super besar & 2 angka pendukung krusial">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">02 &bull; Ringkasan Eksekutif (1 dari 2 &mdash; Sorotan Utama)</p>
+            <h2 class="slide-title">Angka Paling Krusial Hasil Pemeriksaan</h2>
+            <p class="slide-subtitle">Dirancang agar pesan inti terbaca dalam 3 detik; penjelasan rinci tersedia di Slide 04</p>
+          </div>
+          <span class="template-tag">Layout: Hero Summary</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="hero-summary" style="flex: 1;">
+            <div class="hero-card">
+              <div class="hero-card__label">Eksposur / Selisih Utama yang Perlu Dijelaskan</div>
+              <div class="hero-card__value">Rp X,XX M</div>
+              <p class="hero-card__headline">
+                Kalimat ringkasan krusial maksimal 2 baris yang langsung menjawab <strong>&ldquo;seberapa besar dampaknya dan apa statusnya&rdquo;</strong>.
+              </p>
+              <div class="hero-card__meta">
+                <span class="badge badge--lg badge--indikasi">[INDIKASI/HIPOTESIS]</span>
+                <span class="hero-card__hint">&bull; Rincian asal angka &rarr; lihat Slide 04 &amp; Slide 08</span>
+              </div>
+            </div>
+
+            <div class="hero-side">
+              <div class="kpi-card kpi-card--danger" style="flex: 1;">
+                <span class="kpi-card__label">Metrik Krusial #2</span>
+                <span class="kpi-card__value">Rp XXX Jt</span>
+                <span class="kpi-card__note">Keterangan singkat 1 baris yang jelas.</span>
+                <div><span class="badge badge--konfirm">[PERLU KONFIRMASI]</span></div>
+              </div>
+              <div class="kpi-card kpi-card--ok" style="flex: 1;">
+                <span class="kpi-card__label">Total Nilai Diuji</span>
+                <span class="kpi-card__value">Rp XX,X M</span>
+                <span class="kpi-card__note">XX.XXX dokumen / transaksi terolah.</span>
+                <div><span class="badge badge--verified">[TERVERIFIKASI]</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="legend-bar">
+            <span class="legend-bar__title">Status Bukti:</span>
+            <span class="legend-item"><span class="badge badge--verified">[TERVERIFIKASI]</span> Bukti primer lengkap</span>
+            <span class="legend-item"><span class="badge badge--indikasi">[INDIKASI/HIPOTESIS]</span> Perlu pembuktian lanjutan</span>
+            <span class="legend-item"><span class="badge badge--konfirm">[PERLU KONFIRMASI]</span> Tunggu dokumen / klarifikasi</span>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <div class="slide-footer__left">
+            <span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span>
+            <span class="slide-footer__dot"></span>
+            <span class="slide-footer__source">(Sumber: [Nama File KKP / Referensi], Bagian/Baris, Tanggal)</span>
+          </div>
+          <span class="slide-footer__num">03</span>
+        </footer>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 4: PENJELASAN RINGKASAN EKSEKUTIF (2/2)
+           ================================================================ -->
+      <section class="slide slide--content" data-title="Penjelasan Summary (2/2)" data-desc="Uraian makna & batasan angka krusial dari Slide 03 dengan teks lega">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">02 &bull; Ringkasan Eksekutif (2 dari 2 &mdash; Penjelasan)</p>
+            <h2 class="slide-title">Penjelasan &amp; Konteks Angka pada Slide 03</h2>
+            <p class="slide-subtitle">Memisahkan angka besar (Slide 03) dan penjelasannya (Slide 04) agar setiap slide tetap lapang</p>
+          </div>
+          <span class="template-tag">Layout: Summary Detail</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-2" style="flex: 1;">
+            <div class="card card--accent-top">
+              <h3 class="card__title">Poin Kunci Eksekutif</h3>
+              <ul class="clean-list">
+                <li><strong>Temuan Utama 1:</strong> Penjelasan singkat &amp; objektif mengenai penyebab utama terbentuknya angka pada Slide 03.</li>
+                <li><strong>Temuan Utama 2:</strong> Pola perubahan data atau ketidaksesuaian SOP yang perlu ditindaklanjuti dengan konfirmasi tertulis.</li>
+                <li><strong>Temuan Utama 3:</strong> Pemisahan tegas antara nilai terverifikasi bukti primer dan eksposur yang masih perlu diuji silang.</li>
+              </ul>
+            </div>
+
+            <div class="card card--gold-top">
+              <h3 class="card__title">Batasan &amp; Prinsip Objektivitas</h3>
+              <ul class="clean-list">
+                <li>Diksi disajikan netral dan berbasis fakta; <strong>tidak</strong> menarik kesimpulan pidana atau menyalahkan pihak tertentu.</li>
+                <li>Angka yang menunggu rekening koran, dokumen pendukung, atau BAW ditandai eksplisit <code>[PERLU KONFIRMASI]</code>.</li>
+                <li>Setiap nominal pada laporan final wajib mencantumkan sumber spesifik (nama file, halaman/baris, dan tanggal bukti).</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="callout callout--gold">
+            <strong>Kaidah Pemecahan Slide:</strong> Apabila sebuah topik ringkasan memiliki lebih dari <strong>3 poin penjelasan</strong>, buatlah slide lanjutan (<code>3 dari 3</code>) &mdash; jangan pernah mengecilkan huruf di bawah 15 px demi memaksakan teks dalam 1 halaman.
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <div class="slide-footer__left">
+            <span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span>
+            <span class="slide-footer__dot"></span>
+            <span class="slide-footer__source">(Sumber: [Nama File KKP / Referensi], Lanjutan Slide 03)</span>
+          </div>
+          <span class="slide-footer__num">04</span>
+        </footer>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 5: KRONOLOGI PERISTIWA (TIMELINE 3 KOLOM)
+           ================================================================ -->
+      <section class="slide slide--content" data-title="Kronologi Peristiwa" data-desc="Timeline 3 kolom agar tanggal, judul & penjelasan tetap besar">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">03 &bull; Kronologi (1 dari 2)</p>
+            <h2 class="slide-title">Linimasa Peristiwa &amp; Titik Anomali Utama</h2>
+            <p class="slide-subtitle">Dibatasi 3 peristiwa per slide agar terbaca nyaman dari jarak proyektor ruang rapat</p>
+          </div>
+          <span class="template-tag">Layout: Timeline 3-Col</span>
+        </header>
+
+        <div class="slide-body" style="justify-content: space-between;">
+          <div class="timeline-3" style="margin-top: 16px;">
+            <article class="tl-item">
+              <span class="tl-item__date">[DD MMM YYYY]</span>
+              <h3 class="tl-item__title">Tahap 1 &mdash; Kondisi Awal</h3>
+              <p class="tl-item__desc">Deskripsi singkat transaksi awal sesuai pencatatan sistem atau dokumen operasional yang menjadi titik acuan.</p>
+              <div><span class="badge badge--verified">[TERVERIFIKASI]</span></div>
+              <div class="tl-item__src">Sumber: [Nama File / No. Bukti]</div>
+            </article>
+
+            <article class="tl-item">
+              <span class="tl-item__date">[DD MMM YYYY]</span>
+              <h3 class="tl-item__title">Tahap 2 &mdash; Perubahan / Anomali</h3>
+              <p class="tl-item__desc">Penjelasan pola perubahan data, otorisasi non-standar, atau deviasi terhadap prosedur yang berlaku.</p>
+              <div><span class="badge badge--indikasi">[INDIKASI/HIPOTESIS]</span></div>
+              <div class="tl-item__src">Sumber: [Nama File / No. Bukti]</div>
+            </article>
+
+            <article class="tl-item">
+              <span class="tl-item__date">[DD MMM YYYY]</span>
+              <h3 class="tl-item__title">Tahap 3 &mdash; Klarifikasi</h3>
+              <p class="tl-item__desc">Permintaan konfirmasi tertulis pihak ketiga atau jadwal wawancara klarifikasi (BAW/BAAI) atas fakta tersebut.</p>
+              <div><span class="badge badge--konfirm">[PERLU KONFIRMASI]</span></div>
+              <div class="tl-item__src">Sumber: [Surat Konfirmasi / BAW]</div>
+            </article>
+          </div>
+
+          <div class="callout callout--gold">
+            <strong>Jika Lebih dari 3 Peristiwa:</strong> Duplikasi layout ini menjadi <strong>&ldquo;Kronologi (2 dari 2)&rdquo;</strong> untuk menampilkan peristiwa ke-4 s.d. ke-6 tanpa mengecilkan ukuran huruf.
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <div class="slide-footer__left">
+            <span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span>
+            <span class="slide-footer__dot"></span>
+            <span class="slide-footer__source">(Sumber: kronologi.md / Dokumen Primer Terlampir)</span>
+          </div>
+          <span class="slide-footer__num">05</span>
+        </footer>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 6: MATRIKS TEMUAN UTAMA (TABEL — MAKS. 4 BARIS)
+           ================================================================ -->
+      <section class="slide slide--content" data-title="Matriks Temuan" data-desc="Tabel eksekutif berhuruf besar (15.5px) dengan maksimal 4 baris">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">04 &bull; Temuan Pemeriksaan</p>
+            <h2 class="slide-title">Matriks Ringkasan Temuan Utama</h2>
+            <p class="slide-subtitle">Maksimal 4 baris per slide; temuan lanjutan dipindahkan ke halaman berikutnya</p>
+          </div>
+          <span class="template-tag">Layout: Data Table</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th style="width: 96px;">Kode</th>
+                  <th style="width: 34%;">Uraian Temuan (Objektif)</th>
+                  <th class="num" style="width: 170px;">Nilai (Rp)</th>
+                  <th style="width: 205px;">Status Bukti</th>
+                  <th>Sumber / Tindak Lanjut</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="code-pill">TM-01</span></td>
+                  <td>Selisih pencatatan antara laporan sistem dan dokumen primer.</td>
+                  <td class="num">XX.XXX.XXX</td>
+                  <td><span class="badge badge--verified">[TERVERIFIKASI]</span></td>
+                  <td>[File, Hal/Baris] &mdash; Rekonsiliasi final</td>
+                </tr>
+                <tr>
+                  <td><span class="code-pill">TM-02</span></td>
+                  <td>Ketidaksesuaian prosedur otorisasi atau kelengkapan lampiran.</td>
+                  <td class="num">XX.XXX.XXX</td>
+                  <td><span class="badge badge--indikasi">[INDIKASI/HIPOTESIS]</span></td>
+                  <td>[File, Hal/Baris] &mdash; Uji kepatuhan</td>
+                </tr>
+                <tr>
+                  <td><span class="code-pill">TM-03</span></td>
+                  <td>Transaksi menunggu balasan konfirmasi tertulis pihak ketiga.</td>
+                  <td class="num">XX.XXX.XXX</td>
+                  <td><span class="badge badge--konfirm">[PERLU KONFIRMASI]</span></td>
+                  <td>[Surat Konfirmasi] &mdash; Follow-up &amp; BAW</td>
+                </tr>
+                <tr>
+                  <td><span class="code-pill">TM-04</span></td>
+                  <td>Pola anomali periode tertentu yang perlu perluasan sampel.</td>
+                  <td class="num">XX.XXX.XXX</td>
+                  <td><span class="badge badge--indikasi">[INDIKASI/HIPOTESIS]</span></td>
+                  <td>[File, Hal/Baris] &mdash; Perluas sampel</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td colspan="2">TOTAL NILAI DIIKHTISARKAN (CONTOH)</td>
+                  <td class="num">XXX.XXX.XXX</td>
+                  <td colspan="2" style="font-weight: 500; font-size: 13.5px; color: #475569;">* Nilai terverifikasi vs. indikasi dipisahkan di KKP final</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+
+          <div class="callout">
+            <strong>Aturan Keterbacaan Tabel:</strong> Hindari menggabungkan lebih dari 5 kolom atau lebih dari 4&ndash;5 baris padat. Jika perlu menampilkan rincian per nomor faktur/transaksi, gunakan slide khusus lanjutan.
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <div class="slide-footer__left">
+            <span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span>
+            <span class="slide-footer__dot"></span>
+            <span class="slide-footer__source">(Sumber: [Kertas Kerja Pemeriksaan / KKP])</span>
+          </div>
+          <span class="slide-footer__num">06</span>
+        </footer>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 7: REKONSILIASI & GRAFIK PERBANDINGAN (PURE CSS)
+           ================================================================ -->
+      <section class="slide slide--content" data-title="Rekonsiliasi & Grafik" data-desc="Grafik batang horizontal tebal & ringkasan selisih kontras tinggi">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">05 &bull; Rekonsiliasi Data</p>
+            <h2 class="slide-title">Perbandingan Sistem vs. Bukti Primer</h2>
+            <p class="slide-subtitle">Visualisasi selisih menggunakan grafik CSS murni (tajam saat cetak PDF &amp; 100% offline)</p>
+          </div>
+          <span class="template-tag">Layout: Chart + Summary</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-2-wide" style="flex: 1;">
+            <div class="chart-card">
+              <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px;">
+                <h3 class="card__title" style="margin: 0;">Perbandingan Per Kategori</h3>
+                <div class="chart-legend">
+                  <span><i class="chart-legend__dot" style="background: var(--navy-800);"></i>Sistem</span>
+                  <span><i class="chart-legend__dot" style="background: var(--gold-500);"></i>Bukti Primer</span>
+                </div>
+              </div>
+
+              <div class="bar-group">
+                <div class="bar-group__head">
+                  <span>Kategori A &mdash; [Nama Pos/Unit]</span>
+                  <span class="bar-group__delta">Selisih: Rp XX Jt</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill bar-fill--book" style="width: 88%;">88%</div></div>
+                <div class="bar-track"><div class="bar-fill bar-fill--actual" style="width: 72%;">72%</div></div>
+              </div>
+
+              <div class="bar-group">
+                <div class="bar-group__head">
+                  <span>Kategori B &mdash; [Nama Pos/Unit]</span>
+                  <span class="bar-group__delta">Selisih: Rp XX Jt</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill bar-fill--book" style="width: 64%;">64%</div></div>
+                <div class="bar-track"><div class="bar-fill bar-fill--actual" style="width: 58%;">58%</div></div>
+              </div>
+
+              <div class="bar-group">
+                <div class="bar-group__head">
+                  <span>Kategori C &mdash; [Nama Pos/Unit]</span>
+                  <span class="bar-group__delta">Selisih: Rp XX Jt</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill bar-fill--book" style="width: 48%;">48%</div></div>
+                <div class="bar-track"><div class="bar-fill bar-fill--actual" style="width: 31%;">31%</div></div>
+              </div>
+
+              <p style="font-size: 13.5px; color: var(--text-500); margin: auto 0 0;">
+                * Persentase bar hanya ilustrasi proporsi. Nilai aktual merujuk langsung ke KKP rekonsiliasi.
+              </p>
+            </div>
+
+            <aside class="card card--navy" style="display: flex; flex-direction: column; justify-content: space-between;">
+              <div>
+                <h3 class="card__title">Ringkasan Rekonsiliasi</h3>
+                <div class="variance-item">
+                  <span>Saldo Sistem</span>
+                  <span class="variance-item__val">Rp X.XXX Jt</span>
+                </div>
+                <div class="variance-item">
+                  <span>Bukti Primer</span>
+                  <span class="variance-item__val">Rp X.XXX Jt</span>
+                </div>
+                <div class="variance-item">
+                  <span>Koreksi Wajar</span>
+                  <span class="variance-item__val">Rp XXX Jt</span>
+                </div>
+              </div>
+
+              <div class="variance-total">
+                <div class="variance-total__label">Selisih Belum Dijelaskan</div>
+                <div class="variance-total__val">Rp XXX Jt</div>
+                <div style="margin-top: 10px;"><span class="badge badge--indikasi">[INDIKASI/HIPOTESIS]</span></div>
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <div class="slide-footer__left">
+            <span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span>
+            <span class="slide-footer__dot"></span>
+            <span class="slide-footer__source">(Sumber: [Simulasi Matriks Rekonsiliasi / KKP])</span>
+          </div>
+          <span class="slide-footer__num">07</span>
+        </footer>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 8: POLA RINCIAN PERHITUNGAN VISUAL (FLOW RUMUS BESAR)
+           ================================================================ -->
+      <section class="slide slide--content" data-title="Alur Perhitungan" data-desc="Format visual rumus besar A - B = C agar hitungan mudah diverifikasi">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">05 &bull; Rincian Perhitungan (Visual)</p>
+            <h2 class="slide-title">Alur Asal Angka &mdash; Format Rumus Besar</h2>
+            <p class="slide-subtitle">Cocok untuk menjelaskan estimasi kerugian sebelum masuk ke tabel rincian per tahun di slide berikutnya</p>
+          </div>
+          <span class="template-tag">Layout: Formula Flow</span>
+        </header>
+
+        <div class="slide-body" style="justify-content: space-between;">
+          <div class="formula-flow" style="margin-top: 8px;">
+            <div class="formula-step">
+              <span class="formula-step__tag">Langkah 1 &bull; Bruto</span>
+              <div class="formula-step__val">Rp X,XX M</div>
+              <p class="formula-step__desc">Total selisih awal dari seluruh dokumen / faktur yang diuji (sebelum koreksi).</p>
+              <div><span class="badge badge--verified">[TERVERIFIKASI]</span></div>
+            </div>
+
+            <div class="formula-op">&minus;</div>
+
+            <div class="formula-step formula-step--minus">
+              <span class="formula-step__tag">Langkah 2 &bull; Koreksi Sah</span>
+              <div class="formula-step__val">Rp XXX Jt</div>
+              <p class="formula-step__desc">Pengurang yang telah terverifikasi (misal retur sah, kredit memo, atau <em>offset</em>).</p>
+              <div><span class="badge badge--verified">[TERVERIFIKASI]</span></div>
+            </div>
+
+            <div class="formula-op">=</div>
+
+            <div class="formula-step formula-step--result">
+              <span class="formula-step__tag">Hasil &bull; Sisa Netto</span>
+              <div class="formula-step__val">Rp X,XX M</div>
+              <p class="formula-step__desc">Sisa eksposur yang masih belum dapat dijelaskan &amp; wajib dikonfirmasi.</p>
+              <div><span class="badge badge--indikasi">[INDIKASI/HIPOTESIS]</span></div>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="card card--accent-top">
+              <h3 class="card__title">Kapan Menggunakan Layout Ini?</h3>
+              <p>Gunakan <strong>sebelum</strong> tabel rincian per tahun agar pembaca senior langsung memahami logika aritmatika besar dalam sekali pandang.</p>
+            </div>
+            <div class="card card--gold-top">
+              <h3 class="card__title">Slide Lanjutan Wajib</h3>
+              <p>Diikuti tabel rincian angka per tahun/komponen (maks. 5&ndash;7 baris per slide) sehingga perhitungan tetap <em>re-performable</em> dan tidak padat.</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <div class="slide-footer__left">
+            <span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span>
+            <span class="slide-footer__dot"></span>
+            <span class="slide-footer__source">(Sumber: [KKP Penghitungan Kerugian / KKP Rekonsiliasi])</span>
+          </div>
+          <span class="slide-footer__num">08</span>
+        </footer>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 9: KONDISI VS KRITERIA / SOP
+           ================================================================ -->
+      <section class="slide slide--content" data-title="Kondisi vs Kriteria" data-desc="Perbandingan fakta lapangan vs SOP & 3 akar masalah">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">06 &bull; Kepatuhan &amp; Analisis</p>
+            <h2 class="slide-title">Kondisi Lapangan vs. Kriteria SOP</h2>
+            <p class="slide-subtitle">Format evaluasi gap pengendalian internal dengan bahasa objektif berbasis bukti</p>
+          </div>
+          <span class="template-tag">Layout: Gap Analysis</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-2" style="flex: 1;">
+            <div class="compare-card compare-card--fact">
+              <div class="compare-card__head">
+                <h3 class="compare-card__title">Kondisi / Fakta Pemeriksaan</h3>
+                <span class="badge badge--konfirm">DEVIASI</span>
+              </div>
+              <ul class="clean-list">
+                <li><strong>Proses:</strong> Transaksi melewati tahapan verifikasi berjenjang.</li>
+                <li><strong>Dokumentasi:</strong> Lampiran belum lengkap atau tidak selaras dengan sistem.</li>
+                <li><strong>Otorisasi:</strong> Persetujuan belum mengacu pada batas kewenangan tertulis.</li>
+              </ul>
+            </div>
+
+            <div class="compare-card compare-card--sop">
+              <div class="compare-card__head">
+                <h3 class="compare-card__title">Kriteria / SOP &amp; Kebijakan</h3>
+                <span class="badge badge--verified">ACUAN</span>
+              </div>
+              <ul class="clean-list">
+                <li><strong>Pemisahan Tugas:</strong> Input, verifikasi, dan otorisasi dilakukan fungsi berbeda.</li>
+                <li><strong>Bukti Primer:</strong> Setiap transaksi wajib didukung bukti sah dan akurat.</li>
+                <li><strong>Rekonsiliasi:</strong> Penutupan periode wajib disertai rekonsiliasi independen.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="root-cause-grid">
+            <div class="root-cause-box">
+              <div class="root-cause-box__label">Akar Masalah 01</div>
+              <p class="root-cause-box__text">Lemahnya pemisahan fungsi (<em>segregation of duties</em>) pada alur harian.</p>
+            </div>
+            <div class="root-cause-box">
+              <div class="root-cause-box__label">Akar Masalah 02</div>
+              <p class="root-cause-box__text">Belum ada kontrol sistem otomatis atas deviasi batas nilai atau tanggal.</p>
+            </div>
+            <div class="root-cause-box">
+              <div class="root-cause-box__label">Akar Masalah 03</div>
+              <p class="root-cause-box__text">Monitoring dan rekonsiliasi berkala belum berjalan konsisten.</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <div class="slide-footer__left">
+            <span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span>
+            <span class="slide-footer__dot"></span>
+            <span class="slide-footer__source">(Sumber: [SOP Perusahaan / Dokumen Pendukung])</span>
+          </div>
+          <span class="slide-footer__num">09</span>
+        </footer>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 10: REKOMENDASI & PENUTUP
+           ================================================================ -->
+      <section class="slide slide--content" data-title="Rekomendasi & Penutup" data-desc="Rencana tindak lanjut prioritas, PIC, target waktu & penutup">
+        <header class="slide-header">
+          <div>
+            <p class="slide-kicker">07 &bull; Tindak Lanjut</p>
+            <h2 class="slide-title">Rekomendasi &amp; Rencana Tindak Lanjut</h2>
+            <p class="slide-subtitle">Langkah konkret untuk penyelesaian temuan dan penguatan pengendalian internal</p>
+          </div>
+          <span class="template-tag">Layout: Action Plan</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th style="width: 128px;">Prioritas</th>
+                  <th style="width: 40%;">Rekomendasi Utama</th>
+                  <th style="width: 24%;">Bukti Penyelesaian</th>
+                  <th>PIC &amp; Target</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="badge badge--konfirm">TINGGI</span></td>
+                  <td>Selesaikan konfirmasi tertulis &amp; wawancara (BAW/BAAI) atas selisih belum dijelaskan.</td>
+                  <td>Balasan konfirmasi &amp; BAW bertanda tangan</td>
+                  <td>[Tim Audit] &bull; H+14 Hari</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge--indikasi">MENENGAH</span></td>
+                  <td>Perketat pemisahan tugas dan otorisasi berjenjang sesuai SOP terbaru.</td>
+                  <td>SOP revisi &amp; matriks kewenangan</td>
+                  <td>[Manajemen] &bull; 30 Hari</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge--verified">RUTIN</span></td>
+                  <td>Jalankan rekonsiliasi bulanan independen antara sistem &amp; bukti primer.</td>
+                  <td>Berita acara rekonsiliasi bulanan</td>
+                  <td>[Finance] &bull; Akhir Bulan</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="card card--navy" style="margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 28px; padding: 26px 32px;">
+            <div>
+              <h3 class="card__title" style="margin-bottom: 6px; font-size: 18px;">Terima Kasih &mdash; Diskusi &amp; Klarifikasi</h3>
+              <p style="font-size: 15.5px; color: #cbd5e1; max-width: 740px;">
+                Dokumen ini disusun sebagai draf paparan internal untuk pengambilan keputusan manajemen. Angka final merujuk pada Laporan Hasil Audit Investigasi (LHAI).
+              </p>
+            </div>
+            <div style="text-align: right; white-space: nowrap;">
+              <div style="font-size: 12.5px; letter-spacing: 0.1em; text-transform: uppercase; color: #a5b4c7;">Kontak Tim</div>
+              <div style="font-size: 16px; font-weight: 600; color: #e2be82; margin-top: 4px;">[Nama Ketua Tim]</div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <div class="slide-footer__left">
+            <span>PT Anugerah Prima Indojaya &mdash; Audit Investigasi</span>
+            <span class="slide-footer__dot"></span>
+            <span class="slide-footer__source">Akhir Template Desain v2</span>
+          </div>
+          <span class="slide-footer__num">10</span>
+        </footer>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- KONTROL NAVIGASI -->
+  <nav class="deck-controls" aria-label="Kontrol Slide">
+    <button class="ctrl-btn" id="prevBtn" type="button" title="Slide Sebelumnya (←)">&#8592; Sebelumnya</button>
+    <span class="ctrl-counter" id="slideCounter">01 / 10</span>
+    <button class="ctrl-btn" id="nextBtn" type="button" title="Slide Berikutnya (→)">Berikutnya &#8594;</button>
+    <span class="ctrl-sep"></span>
+    <button class="ctrl-btn" id="overviewBtn" type="button" title="Ringkasan Slide (O)">Ringkasan</button>
+    <button class="ctrl-btn" id="fullscreenBtn" type="button" title="Layar Penuh (F)">Fullscreen</button>
+    <button class="ctrl-btn" id="printBtn" type="button" title="Export PDF (Ctrl+P)">PDF</button>
+  </nav>
+
+  <!-- OVERVIEW GRID -->
+  <aside class="overview-modal" id="overviewModal" aria-label="Ringkasan Semua Slide">
+    <div class="overview-header">
+      <h2>Ringkasan Template Slide (10 Layout &mdash; Edisi Senior-Readable)</h2>
+      <button class="ctrl-btn" id="overviewClose" type="button">Tutup (Esc)</button>
+    </div>
+    <div class="overview-grid" id="overviewGrid"></div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>

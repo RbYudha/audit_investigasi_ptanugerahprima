@@ -24,7 +24,7 @@
 | Sumber KKP | Nama File | Status Draft Pertanyaan |
 | :--- | :--- | :--- |
 | **KKP-TAHAP1-01** | `01_Penelaahan_Laba_Rugi_2020-2026.md` | **Selesai (Draft Awal)** |
-| **KKP-TAHAP2-03** | `03_Analisis_Log_Aktifitas_2022-2026.md` | **Selesai (Draft Awal)** |
+| **KKP-TAHAP2-03** | `03_Analisis_Log_Aktifitas_2020-2026.md` | **Selesai (Draft Awal)** |
 | **KKP-TAHAP2-FP** | `04_Pemeriksaan_Faktur_Penjualan_Tahunan.md` | **Selesai (Draft Awal)** |
 | **KKP-TAHAP2-GAP** | `05_Daftar_Faktur_Gap_2021-2026.md` | Menunggu tinjauan |
 
@@ -109,7 +109,7 @@
 
 ---
 
-## Bagian II — Draft Pertanyaan dari KKP `03` (`03_Analisis_Log_Aktifitas_2022-2026.md`)
+## Bagian II — Draft Pertanyaan dari KKP `03` (`03_Analisis_Log_Aktifitas_2020-2026.md`)
 
 > **Catatan Batasan:** Laporan *Daftar Log Aktifitas* Accurate hanya mencatat metadata (nomor referensi, tanggal, tipe tindakan, pengguna, email, dan IP) tanpa nominal maupun perubahan *before vs after*. Oleh karena itu, seluruh pertanyaan di Bagian II **wajib disandingkan dengan riwayat perubahan (*audit trail* detail) di Accurate Web** dan dokumen primer sebelum digunakan pada fase konfrontasi.
 
@@ -119,24 +119,24 @@
 
 12. **Kepemilikan & Rotasi Akun Pengguna (Indikasi *Shared Account*):**  
     Berdasarkan perbandingan log aktivitas terhadap daftar karyawan, ditemukan ketidaksesuaian antara nama pengguna dan email terdaftar:
-    - `Desyana Ayu Wulandari` terdaftar menggunakan email `lastri@aprindo.co.id` (31.756 *record*; 10.251 `Ubah`; 26 `Hapus`)
-    - `Lastri Accounting` terdaftar menggunakan email `yenyen@aprindo.co.id` (31.588 *record*; 20.564 `Ubah`; 172 `Hapus`)
-    - `Accounting` terdaftar menggunakan email generik `makasar@aprindo.co.id` (26.411 *record*; 4.974 `Ubah`; 1.058 `Hapus`)
+    - `Desyana Ayu Wulandari` terdaftar menggunakan email `lastri@aprindo.co.id` (42.977 *record*; 11.475 `Ubah`; 53 `Hapus`; aktif sejak 2020)
+    - `Lastri Accounting` terdaftar menggunakan email `yenyen@aprindo.co.id` (37.852 *record*; 22.964 `Ubah`; 231 `Hapus`; aktif sejak 2020)
+    - `Accounting` terdaftar menggunakan email generik `makasar@aprindo.co.id` (27.890 *record*; 5.179 `Ubah`; 1.064 `Hapus`; aktif sejak 2021)
     - Akun generik lain: `finance` (`finance@aprindo.co.id`), `Admin` (`admin@aprindo.co.id` — tidak tercantum pada cetak akses grup 22 Des 2026), `BOMBOM` (`sales1@aprindo.co.id`), dan `M RONI SUBEKTI` (`sales4@aprindo.co.id`)  
-    `[TERVERIFIKASI]` *(metadata)* *(Sumber: `03_Analisis_Log_Aktifitas_2022-2026.md`, Bagian 1.3 & 5.1)*  
-    - **Pertanyaan:** Siapa pemegang riil masing-masing akun dan email tersebut sepanjang 2022–2026? Apakah satu akun pernah dipakai bersama (*shared*) atau diserahterimakan antar-karyawan tanpa mengganti nama/email? `[PERLU KONFIRMASI]`
+    `[TERVERIFIKASI]` *(metadata)* *(Sumber: `03_Analisis_Log_Aktifitas_2020-2026.md`, Bagian 1.3 & 5.1)*  
+    - **Pertanyaan:** Siapa pemegang riil masing-masing akun dan email tersebut sepanjang 2020–2026? Apakah satu akun pernah dipakai bersama (*shared*) atau diserahterimakan antar-karyawan tanpa mengganti nama/email? `[PERLU KONFIRMASI]`
     - *Dokumen pembanding:* Daftar karyawan aktif/resign 2022–2026, surat tugas/serah terima akun, dan daftar user aktif Accurate Web.
 
 13. **Pengaturan Pembatasan Waktu Akses vs Aktivitas Akhir Pekan:**  
-    Pada cetak *Daftar Akses Grup* (22 Des 2026), seluruh 8 grup akses dibatasi hanya **Senin–Jumat**. Namun log aktivitas mencatat **18.720 aktivitas pada Sabtu/Minggu** sepanjang 2022–2026 (termasuk 5.828 `Ubah` dan 89 `Hapus`, meningkat menjadi 4.922 aktivitas di 2026) `[TERVERIFIKASI]` *(metadata)* *(Sumber: `03_Analisis_Log_Aktifitas_2022-2026.md`, Bagian 5.2)*.  
-    - **Pertanyaan:** Kapan pembatasan hari Senin–Jumat mulai diterapkan? Apakah aktivitas Sabtu/Minggu oleh akun `Lastri Accounting` (1.779 U/H), `Miranda` (1.762 U/H), `Desyana Ayu Wulandari` (845 U/H), `Wati` (758 U/H), `Accounting` (426 U/H), dan `finance` (190 U/H) merupakan lembur resmi atau terdapat perubahan pengaturan jam akses? `[PERLU KONFIRMASI]`
+    Pada cetak *Daftar Akses Grup* (22 Des 2026), seluruh 8 grup akses dibatasi hanya **Senin–Jumat**. Namun log aktivitas mencatat **22.261 aktivitas pada Sabtu/Minggu** sepanjang 2020–2026 (termasuk 6.230 `Ubah` dan 106 `Hapus`, meningkat menjadi 4.922 aktivitas di 2026) `[TERVERIFIKASI]` *(metadata)* *(Sumber: `03_Analisis_Log_Aktifitas_2020-2026.md`, Bagian 5.2)*.  
+    - **Pertanyaan:** Kapan pembatasan hari Senin–Jumat mulai diterapkan? Apakah aktivitas Sabtu/Minggu oleh akun `Lastri Accounting` (1.965 U/H), `Miranda` (1.762 U/H), `Desyana Ayu Wulandari` (988 U/H), `Wati` (824 U/H), `Accounting` (443 U/H), dan `finance` (190 U/H) merupakan lembur resmi atau terdapat perubahan pengaturan jam akses? `[PERLU KONFIRMASI]`
     - *Dokumen pembanding:* Riwayat perubahan `Akses Grup` (39 `Ubah` di log 2022–2026) & surat/jadwal lembur.
 
 14. **Pemisahan Tugas (*Segregation of Duties*) & Perubahan Hak Akses:**  
     Pada cetak *Daftar Akses Grup* (22 Des 2026):
     - Grup `Accounting` dan `Super user` (`finance`) memiliki hak **mengubah/menghapus transaksi yang sudah memiliki e-Faktur**.
-    - Grup `Finance` (`Garnadi Tandjo`, `Lastri Accounting`) tercatat `Ubah = TIDAK` untuk `Penerimaan Penjualan` dan `Jurnal Umum`, padahal sepanjang 2022–2026 akun `Lastri Accounting` melakukan **20.564 tindakan `Ubah`**.  
-    `[TERVERIFIKASI]` *(Sumber: `03_Analisis_Log_Aktifitas_2022-2026.md`, Bagian 5.3)*  
+    - Grup `Finance` (`Garnadi Tandjo`, `Lastri Accounting`) tercatat `Ubah = TIDAK` untuk `Penerimaan Penjualan` dan `Jurnal Umum`, padahal sepanjang 2020–2026 akun `Lastri Accounting` melakukan **22.964 tindakan `Ubah`**.  
+    `[TERVERIFIKASI]` *(Sumber: `03_Analisis_Log_Aktifitas_2020-2026.md`, Bagian 5.3)*  
     - **Pertanyaan:** Siapa yang menyetujui pemberian hak ubah/hapus transaksi ber-e-Faktur? Kapan dan atas dasar apa hak akses grup `Finance` diubah? `[PERLU KONFIRMASI]`
     - *Dokumen pembanding:* Kebijakan otorisasi IT & riwayat perubahan hak akses (`Akses Grup`).
 
@@ -154,21 +154,21 @@
 #### Fase 2 — Eksplorasi Lonjakan `Ubah`/`Hapus` & Pola *Late Edit* (2025–2026)
 
 16. **Lonjakan Drastis `Ubah` (+91,3%) dan `Hapus` (2025–2026):**  
-    Aktivitas `Ubah` meningkat dari **8.393 (2024)** menjadi **11.523 (2025)** dan **16.056 (2026)** (rasio `Ubah`/`Buat` naik dari 32,5% ke **69,1%**). Tindakan `Hapus` melonjak menjadi **922 pada 2025** (dominan `Pembayaran Pembelian`: 582) dan **340 pada 2026** (dominan `Penerimaan Penjualan`: 119 dan `Jurnal Umum`: 72) `[TERVERIFIKASI]` *(metadata)* *(Sumber: `03_Analisis_Log_Aktifitas_2022-2026.md`, Bagian 1.1–1.2)*.  
+    Aktivitas `Ubah` meningkat dari **8.393 (2024)** menjadi **11.523 (2025)** dan **16.056 (2026)** (rasio `Ubah`/`Buat` naik dari 32,5% ke **69,1%**). Tindakan `Hapus` melonjak menjadi **922 pada 2025** (dominan `Pembayaran Pembelian`: 582) dan **340 pada 2026** (dominan `Penerimaan Penjualan`: 119 dan `Jurnal Umum`: 72) `[TERVERIFIKASI]` *(metadata)* *(Sumber: `03_Analisis_Log_Aktifitas_2020-2026.md`, Bagian 1.1–1.2)*.  
     - **Pertanyaan:** Apa penyebab operasional atau akuntansi di balik lonjakan perubahan dan penghapusan transaksi pada 2025–2026? Siapa yang memerintahkan penghapusan `Penerimaan Penjualan` dan `Jurnal Umum` di 2026? `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
-    - *Dokumen pembanding:* `Log_Hapus_Prioritas_2022-2026.csv` & riwayat perubahan Accurate Web.
+    - *Dokumen pembanding:* `Log_Hapus_Prioritas_2020-2026.csv` & riwayat perubahan Accurate Web.
 
-17. **Pola `Hapus` Diikuti `Buat` Ulang (178 *Record* / 29,3%):**  
-    Dari 608 tindakan `Hapus` prioritas, **178 *record*** memiliki nomor referensi yang muncul kembali sebagai `Buat` pada hari yang sama (+0 hari) atau ≤ 60 hari `[TERVERIFIKASI]` *(metadata)* *(Sumber: `03_Analisis_Log_Aktifitas_2022-2026.md`, Bagian 2.1)*.  
+17. **Pola `Hapus` Diikuti `Buat` Ulang (244 *Record* / 34,8%):**  
+    Dari 701 tindakan `Hapus` prioritas (2020–2026), **244 *record*** memiliki nomor referensi yang muncul kembali sebagai `Buat` pada hari yang sama (+0 hari) atau ≤ 60 hari `[TERVERIFIKASI]` *(metadata)* *(Sumber: `03_Analisis_Log_Aktifitas_2020-2026.md`, Bagian 2.1)*.  
     - **Pertanyaan:** Mengapa transaksi seperti `INV-Mksr/01/2022/00004`, `INV-Mksr/01/2022/00006`, `102001.2022.12.00171`, `102001.2023.12.00197`, serta sejumlah `Jurnal Umum` dihapus lalu dibuat ulang pada hari yang sama? Data apa yang diubah dibandingkan dokumen sebelum dihapus? `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
     - *Dokumen pembanding:* Cetakan *invoice*/bukti penerimaan lama vs baru dan *audit trail* Accurate Web.
 
 18. **Gelombang *Late Edit*, *Backdate*, dan Penghapusan Transaksi Lama (2020–2023) pada Sep–Okt 2026:**  
-    Dari **4.046 *record*** dengan jeda > 90 hari (atau lintas tahun > 30 hari), puncak tertinggi terjadi pada **Oktober 2026 (643 *record*)** dan **September 2026 (526 *record*)** `[TERVERIFIKASI]` *(metadata)* *(Sumber: `03_Analisis_Log_Aktifitas_2022-2026.md`, Bagian 2.3 & 3.2)*.  
+    Dari **4.301 *record*** dengan jeda > 90 hari (atau lintas tahun > 30 hari), puncak tertinggi terjadi pada **Oktober 2026 (674 *record*)** dan **September 2026 (554 *record*)** `[TERVERIFIKASI]` *(metadata)* *(Sumber: `03_Analisis_Log_Aktifitas_2020-2026.md`, Bagian 2.3 & 3.2)*.  
     - **Pertanyaan:**  
       a. Kegiatan/instruksi apa yang menyebabkan ratusan transaksi historis diubah dan dihapus secara masif pada September–Oktober 2026?  
       b. Apakah ada persetujuan tertulis manajemen untuk membuka dan mengubah transaksi tahun-tahun buku yang sudah lewat (2020–2023)? `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
-    - *Dokumen pembanding:* `Log_Late_Edit_Backdate_90Hari_2022-2026.csv`, instruksi tertulis/email/memo internal Sep–Okt 2026.
+    - *Dokumen pembanding:* `Log_Late_Edit_Backdate_90Hari_2020-2026.csv`, instruksi tertulis/email/memo internal Sep–Okt 2026.
 
 #### Fase 3 — Klarifikasi Nomor Referensi Spesifik *(Calon Konfrontasi Bukti setelah Accurate Web Dibuka)*
 
@@ -178,7 +178,7 @@
     - `JV/01/2026/00677` (**nomor seri 2026**, namun Tgl Trx **28 Feb 2021** → Hapus 02 Okt 2026, **2.042 hari**) oleh `Accounting`
     - `102001.2021.07.00343` (14 Jul 2021 → Hapus 02 Okt 2026, **1.906 hari**) oleh `finance`
     - `100001.2021.08.00097` (23 Agt 2021 → Hapus 09 Okt 2026, **1.873 hari**) oleh `Lastri Accounting`  
-    `[TERVERIFIKASI]` *(metadata)* *(Sumber: `03_Analisis_Log_Aktifitas_2022-2026.md`, Bagian 2.3 & 7)*  
+    `[TERVERIFIKASI]` *(metadata)* *(Sumber: `03_Analisis_Log_Aktifitas_2020-2026.md`, Bagian 2.3 & 7)*  
     - **Pertanyaan:** Apa isi dan nominal masing-masing transaksi tersebut, mengapa dihapus ~5–6 tahun setelah tanggal transaksi, dan mengapa `JV/01/2026/00677` memiliki nomor seri 2026 tetapi bertanggal transaksi 2021? `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
     - *Dokumen pembanding:* Riwayat Accurate Web & arsip jurnal/penerimaan 2020–2021.
 
@@ -188,15 +188,15 @@
     - Kelompok `102001.2025.07.00020` (**18x**), `00063` (**14x**), `00016`, `00065`, `00030`, `00135` — seluruhnya **nomor seri bulan 07/2025**, namun bertanggal transaksi **01 Nov 2025**, lalu kembali diedit massal hingga **Sep–Nov 2026**
     - `102001.2024.01.00338` (**17x**, jeda **987 hari** s/d 10 Okt 2026)
     - `INV/06/2023/00334` (**18x**), `INV/06/2023/00062` (**17x**), `INV/10/2023/00139` (**16x**, jeda **1.087 hari** s/d 30 Sep 2026)  
-    `[TERVERIFIKASI]` *(metadata)* *(Sumber: `03_Analisis_Log_Aktifitas_2022-2026.md`, Bagian 4 & 7)*  
+    `[TERVERIFIKASI]` *(metadata)* *(Sumber: `03_Analisis_Log_Aktifitas_2020-2026.md`, Bagian 4 & 7)*  
     - **Pertanyaan:** Apa yang diubah berulang kali pada transaksi tersebut (nominal, diskon, metode bayar, rekening bank, atau tanggal transaksi)? Mengapa kelompok `Penerimaan Penjualan` seri Juli 2025 bergeser tanggal transaksinya ke **01 Nov 2025**? `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
-    - *Dokumen pembanding:* `Log_Edit_Berulang_2022-2026.csv`, tab *Riwayat* Accurate Web, dan mutasi rekening koran bank terkait.
+    - *Dokumen pembanding:* `Log_Edit_Berulang_2020-2026.csv`, tab *Riwayat* Accurate Web, dan mutasi rekening koran bank terkait.
 
 21. **Korelasi Langsung dengan Anomali Laba/Rugi (`KKP-TAHAP1-01`):**  
     - **Apr–Mei 2022:** `Accounting` melakukan `Ubah` massal pada **≥ 15 `Jurnal Umum` seri 2020–2021** bertanggal transaksi `30 Apr 2022`, termasuk `JV/10/2021/01953` (`Ubah` **17x**).
     - **Agt 2022 (`Inventory Adjustment` Rp-84,88 jt):** Tercatat 11 *record* (`DFT.00379`, `IA/08/2022/00001`–`00004`, `IA-Mksr/08/2022/00001`), hampir seluruhnya oleh `Garnadi Tandjo` (1–4 Agt 2022) dan 1x `Ubah` oleh `Lastri Accounting` (5 Agt 2022).
     - **Penghapusan `Retur Penjualan`:** 8 retur `SRT/11/2022/00014`–`00021` (Tgl Trx 01 Des 2022) dihapus massal oleh `Admin` pada 01 Feb 2023; serta `SRT/02/2023/00006` (10 Feb 2023) dihapus `Admin` pada 07 Mar 2023, bertepatan dengan pembuatan & 2x `Ubah` `SRT/02/2023/00012` (10 Feb 2023) oleh `Desyana Ayu Wulandari`.  
-    `[TERVERIFIKASI]` *(metadata)* *(Sumber: `03_Analisis_Log_Aktifitas_2022-2026.md`, Bagian 2.2, 6 & 7)*  
+    `[TERVERIFIKASI]` *(metadata)* *(Sumber: `03_Analisis_Log_Aktifitas_2020-2026.md`, Bagian 2.2, 6 & 7)*  
     - **Pertanyaan:** Apa alasan bisnis dan dokumen pendukung atas ketiga rangkaian transaksi tersebut (khususnya penghapusan massal 8 retur oleh `Admin` dan penggantian `SRT/02/2023/00006` pada hari yang sama dengan `SRT/02/2023/00012`)? `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
     - *Dokumen pembanding:* Rincian jurnal/retur di Accurate Web, BBMG, dan BA *stock opname* Agt 2022.
 
@@ -205,7 +205,7 @@
 ### C. Target Narasumber: Gudang/Logistik (`Wati`) & Tim Sales (`Sales Dept` / `Sales Operator`)
 
 22. **Hak Akses Diskon & Perubahan Tanggal Transaksi (Melampaui Fungsi):**  
-    Berdasarkan cetak *Daftar Akses Grup* (22 Des 2026), grup **`Sales Dept` & `Sales Operator`** memiliki hak `Buat/Ubah/Hapus` atas `Penyesuaian Harga/Diskon` dan `Mengubah Diskon Jual/Faktur = YA`. Sementara grup **`Warehouse and Delivery` (`Wati`)** juga memiliki hak yang sama **ditambah** `Dapat Mengubah Tanggal Faktur/Penerimaan/Retur Penjualan = YA` `[TERVERIFIKASI]` *(Sumber: `03_Analisis_Log_Aktifitas_2022-2026.md`, Bagian 5.3)*.  
+    Berdasarkan cetak *Daftar Akses Grup* (22 Des 2026), grup **`Sales Dept` & `Sales Operator`** memiliki hak `Buat/Ubah/Hapus` atas `Penyesuaian Harga/Diskon` dan `Mengubah Diskon Jual/Faktur = YA`. Sementara grup **`Warehouse and Delivery` (`Wati`)** juga memiliki hak yang sama **ditambah** `Dapat Mengubah Tanggal Faktur/Penerimaan/Retur Penjualan = YA` `[TERVERIFIKASI]` *(Sumber: `03_Analisis_Log_Aktifitas_2020-2026.md`, Bagian 5.3)*.  
     - **Pertanyaan:** Apakah Anda pernah menggunakan hak akses untuk membuat/mengubah penyesuaian harga/diskon atau mengubah tanggal faktur/penerimaan/retur penjualan? Jika pernah, atas dasar persetujuan tertulis siapa? `[PERLU KONFIRMASI]`
     - *Dokumen pembanding:* Log aktivitas per pengguna & bukti persetujuan diskon/perubahan tanggal.
 

@@ -1,0 +1,702 @@
+﻿TahunLog,TipeTransaksi,NoReferensi,TglTransaksi,TglHapus,JedaHari,Pengguna,Email,AlamatIP,BuatUlang0_60Hari
+2020,Faktur Penjualan,INV/12/2020/00115,14 Des 2020,16 Des 2020,2,Admin,admin@aprindo.co.id,,
+2020,Retur Penjualan,SRT/12/2020/00002,14 Des 2020,16 Des 2020,2,Admin,admin@aprindo.co.id,,16 Des 2020 [Desyana Ayu Wulandari] (+0 h)
+2020,Penerimaan,102001.2020.12.00035,14 Des 2020,28 Des 2020,14,Lastri Accounting,yenyen@aprindo.co.id,,28 Des 2020 [Lastri Accounting] (+0 h)
+2020,Penerimaan Penjualan,102001.2020.12.00034,14 Des 2020,28 Des 2020,14,Lastri Accounting,yenyen@aprindo.co.id,,28 Des 2020 [Lastri Accounting] (+0 h)
+2020,Penerimaan,102001.2020.12.00033,14 Des 2020,28 Des 2020,14,Lastri Accounting,yenyen@aprindo.co.id,,28 Des 2020 [Lastri Accounting] (+0 h)
+2020,Penerimaan Penjualan,102001.2020.12.00032,14 Des 2020,28 Des 2020,14,Lastri Accounting,yenyen@aprindo.co.id,,28 Des 2020 [Lastri Accounting] (+0 h)
+2020,Penerimaan,102001.2020.12.00031,14 Des 2020,28 Des 2020,14,Lastri Accounting,yenyen@aprindo.co.id,,28 Des 2020 [Lastri Accounting] (+0 h)
+2021,Pembayaran,100001.2020.12.00076,22 Des 2020,07 Jan 2021,16,Lastri Accounting,yenyen@aprindo.co.id,,07 Jan 2021 [Lastri Accounting] (+0 h)
+2021,Penyesuaian Harga/Diskon,SPA/01/2021/00001,01 Jan 2021,07 Jan 2021,6,Admin,admin@aprindo.co.id,,07 Jan 2021 [Admin] (+0 h)
+2021,Penyesuaian Harga/Diskon,SPA/01/2021/00002,01 Jan 2021,07 Jan 2021,6,Admin,admin@aprindo.co.id,,07 Jan 2021 [Admin] (+0 h)
+2021,Penyesuaian Harga/Diskon,SPA/01/2021/00003,01 Jan 2021,07 Jan 2021,6,Admin,admin@aprindo.co.id,,07 Jan 2021 [Admin] (+0 h)
+2021,Penyesuaian Harga/Diskon,SPA/01/2021/00004,01 Jan 2021,07 Jan 2021,6,Admin,admin@aprindo.co.id,,07 Jan 2021 [Admin] (+0 h)
+2021,Pengiriman Pesanan,DO/12/2020/00121,14 Des 2020,12 Jan 2021,29,Admin,admin@aprindo.co.id,,
+2021,Pengiriman Pesanan,DO-Mksr/01/2021/00007,21 Jan 2021,25 Jan 2021,4,Admin,admin@aprindo.co.id,,
+2021,Faktur Penjualan,INV-Mksr/01/2021/00009,21 Jan 2021,25 Jan 2021,4,Admin,admin@aprindo.co.id,,
+2021,Penerimaan,102001.2021.02.00075,05 Feb 2021,08 Feb 2021,3,Lastri Accounting,yenyen@aprindo.co.id,,08 Feb 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.02.00108,02 Feb 2021,11 Feb 2021,9,Lastri Accounting,yenyen@aprindo.co.id,,11 Feb 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.02.00110,02 Feb 2021,15 Feb 2021,13,Lastri Accounting,yenyen@aprindo.co.id,,
+2021,Penerimaan Penjualan,102001.2021.02.00185,18 Feb 2021,18 Feb 2021,0,Lastri Accounting,yenyen@aprindo.co.id,,18 Feb 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan Penjualan,102002.2021.03.00001,01 Mar 2021,02 Mar 2021,1,Accounting,makasar@aprindo.co.id,,02 Mar 2021 [Accounting] (+0 h)
+2021,Penerimaan Penjualan,102001.2021.03.00138,10 Mar 2021,12 Mar 2021,2,Lastri Accounting,yenyen@aprindo.co.id,,
+2021,Penerimaan,102001.2021.03.00321,22 Mar 2021,24 Mar 2021,2,Lastri Accounting,yenyen@aprindo.co.id,,24 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.03.00319,22 Mar 2021,24 Mar 2021,2,Lastri Accounting,yenyen@aprindo.co.id,,
+2021,Penerimaan,102001.2021.03.00454,30 Mar 2021,30 Mar 2021,0,Lastri Accounting,yenyen@aprindo.co.id,,30 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.03.00450,26 Mar 2021,30 Mar 2021,4,Lastri Accounting,yenyen@aprindo.co.id,,30 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.03.00451,30 Mar 2021,30 Mar 2021,0,Lastri Accounting,yenyen@aprindo.co.id,,30 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan Penjualan,102001.2021.03.00448,30 Mar 2021,30 Mar 2021,0,Lastri Accounting,yenyen@aprindo.co.id,,30 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.03.00447,30 Mar 2021,30 Mar 2021,0,Lastri Accounting,yenyen@aprindo.co.id,,30 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.03.00446,26 Mar 2021,30 Mar 2021,4,Lastri Accounting,yenyen@aprindo.co.id,,30 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.03.00449,30 Mar 2021,30 Mar 2021,0,Lastri Accounting,yenyen@aprindo.co.id,,30 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.03.00438,26 Mar 2021,30 Mar 2021,4,Lastri Accounting,yenyen@aprindo.co.id,,30 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.03.00445,30 Mar 2021,30 Mar 2021,0,Lastri Accounting,yenyen@aprindo.co.id,,30 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan Penjualan,102001.2021.03.00442,26 Mar 2021,30 Mar 2021,4,Lastri Accounting,yenyen@aprindo.co.id,,30 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan Penjualan,102001.2021.03.00444,30 Mar 2021,30 Mar 2021,0,Lastri Accounting,yenyen@aprindo.co.id,,30 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.03.00443,30 Mar 2021,30 Mar 2021,0,Lastri Accounting,yenyen@aprindo.co.id,,30 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.03.00440,30 Mar 2021,30 Mar 2021,0,Lastri Accounting,yenyen@aprindo.co.id,,30 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.03.00441,26 Mar 2021,30 Mar 2021,4,Lastri Accounting,yenyen@aprindo.co.id,,30 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan Penjualan,102001.2021.03.00439,26 Mar 2021,30 Mar 2021,4,Lastri Accounting,yenyen@aprindo.co.id,,30 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.03.00433,30 Mar 2021,30 Mar 2021,0,Lastri Accounting,yenyen@aprindo.co.id,,30 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.03.00437,26 Mar 2021,30 Mar 2021,4,Lastri Accounting,yenyen@aprindo.co.id,,30 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan Penjualan,102001.2021.03.00435,30 Mar 2021,30 Mar 2021,0,Lastri Accounting,yenyen@aprindo.co.id,,30 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.03.00436,26 Mar 2021,30 Mar 2021,4,Lastri Accounting,yenyen@aprindo.co.id,,30 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.03.00401,26 Mar 2021,30 Mar 2021,4,Lastri Accounting,yenyen@aprindo.co.id,,
+2021,Penerimaan Penjualan,102001.2021.03.00402,26 Mar 2021,30 Mar 2021,4,Lastri Accounting,yenyen@aprindo.co.id,,
+2021,Penerimaan Penjualan,102001.2021.03.00434,30 Mar 2021,30 Mar 2021,0,Lastri Accounting,yenyen@aprindo.co.id,,30 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.03.00470,30 Mar 2021,31 Mar 2021,1,Lastri Accounting,yenyen@aprindo.co.id,,31 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.03.00469,30 Mar 2021,31 Mar 2021,1,Lastri Accounting,yenyen@aprindo.co.id,,31 Mar 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan Penjualan,102001.2021.04.00309,26 Apr 2021,27 Apr 2021,1,Lastri Accounting,yenyen@aprindo.co.id,,
+2021,Pengiriman Pesanan,DO/05/2021/00017,04 Mei 2021,03 Mei 2021,-1,Desyana Ayu Wulandari,lastri@aprindo.co.id,,03 Mei 2021 [Desyana Ayu Wulandari] (+0 h)
+2021,Faktur Penjualan,INV/05/2021/00017,04 Mei 2021,03 Mei 2021,-1,Desyana Ayu Wulandari,lastri@aprindo.co.id,,03 Mei 2021 [Desyana Ayu Wulandari] (+0 h)
+2021,Pengiriman Pesanan,DO-Mksr/05/2021/00010,20 Mei 2021,20 Mei 2021,0,Accounting,makasar@aprindo.co.id,,20 Mei 2021 [Accounting] (+0 h)
+2021,Faktur Penjualan,INV/06/2021/00139,02 Jun 2021,09 Jun 2021,7,Desyana Ayu Wulandari,lastri@aprindo.co.id,,09 Jun 2021 [Desyana Ayu Wulandari] (+0 h)
+2021,Faktur Penjualan,INV/06/2021/00140,04 Jun 2021,09 Jun 2021,5,Desyana Ayu Wulandari,lastri@aprindo.co.id,,09 Jun 2021 [Desyana Ayu Wulandari] (+0 h)
+2021,Faktur Penjualan,INV-Mksr/06/2021/00009,09 Jun 2021,10 Jun 2021,1,Accounting,makasar@aprindo.co.id,,
+2021,Faktur Penjualan,INV-Mksr/06/2021/00014,11 Jun 2021,11 Jun 2021,0,Accounting,makasar@aprindo.co.id,,11 Jun 2021 [Accounting] (+0 h)
+2021,Penerimaan Penjualan,102001.2021.06.00273,23 Jun 2021,23 Jun 2021,0,Lastri Accounting,yenyen@aprindo.co.id,,23 Jun 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan Penjualan,102001.2021.06.00327,25 Jun 2021,28 Jun 2021,3,Lastri Accounting,yenyen@aprindo.co.id,,28 Jun 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.06.00326,25 Jun 2021,28 Jun 2021,3,Lastri Accounting,yenyen@aprindo.co.id,,28 Jun 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan,102001.2021.07.00071,08 Jul 2021,09 Jul 2021,1,Lastri Accounting,yenyen@aprindo.co.id,,09 Jul 2021 [Lastri Accounting] (+0 h)
+2021,Penerimaan Penjualan,102001.2021.07.00072,08 Jul 2021,09 Jul 2021,1,Lastri Accounting,yenyen@aprindo.co.id,,09 Jul 2021 [Lastri Accounting] (+0 h)
+2021,Pengiriman Pesanan,DO/07/2021/00102,09 Jul 2021,09 Jul 2021,0,Wati,wati@aprindo.co.id,,09 Jul 2021 [Wati] (+0 h)
+2021,Pengiriman Pesanan,DO/07/2021/00101,09 Jul 2021,09 Jul 2021,0,Wati,wati@aprindo.co.id,,09 Jul 2021 [Wati] (+0 h)
+2021,Pembayaran,100001.2021.07.00021,09 Jul 2021,26 Jul 2021,17,Desyana Ayu Wulandari,lastri@aprindo.co.id,,26 Jul 2021 [Desyana Ayu Wulandari] (+0 h)
+2021,Pembayaran,100001.2021.07.00033,10 Jul 2021,26 Jul 2021,16,Desyana Ayu Wulandari,lastri@aprindo.co.id,,26 Jul 2021 [Desyana Ayu Wulandari] (+0 h)
+2021,Penerimaan,102001.2021.07.00214,26 Jul 2021,27 Jul 2021,1,Lastri Accounting,yenyen@aprindo.co.id,,
+2021,Penerimaan Penjualan,102001.2021.07.00215,26 Jul 2021,27 Jul 2021,1,Lastri Accounting,yenyen@aprindo.co.id,,
+2021,Pengiriman Pesanan,DO-Mksr/08/2021/00005,05 Agt 2021,05 Agt 2021,0,Accounting,makasar@aprindo.co.id,,05 Agt 2021 [Accounting] (+0 h)
+2021,Penerimaan,102001.2021.08.00021,02 Agt 2021,10 Agt 2021,8,Lastri Accounting,yenyen@aprindo.co.id,,
+2021,Penerimaan,102001.2021.08.00022,02 Agt 2021,10 Agt 2021,8,Lastri Accounting,yenyen@aprindo.co.id,,
+2021,Faktur Penjualan,INV/08/2021/00477,31 Agt 2021,30 Agt 2021,-1,Desyana Ayu Wulandari,lastri@aprindo.co.id,,30 Agt 2021 [Desyana Ayu Wulandari] (+0 h)
+2021,Retur Penjualan,SRT/08/2021/00011,27 Agt 2021,30 Agt 2021,3,Desyana Ayu Wulandari,lastri@aprindo.co.id,,
+2021,Penerimaan Penjualan,102001.2021.08.00290,24 Agt 2021,30 Agt 2021,6,Lastri Accounting,yenyen@aprindo.co.id,,
+2021,Faktur Penjualan,INV/01/2016/00001,19 Jan 2016,11 Sep 2021,2062,Garnadi Tandjo,gtandjo@aprindo.co.id,,
+2021,Penerimaan Penjualan,102001.2021.09.00099,08 Sep 2021,13 Sep 2021,5,Lastri Accounting,yenyen@aprindo.co.id,,
+2021,Pembayaran,100001.2021.09.00070,17 Sep 2021,20 Sep 2021,3,Desyana Ayu Wulandari,lastri@aprindo.co.id,,20 Sep 2021 [Desyana Ayu Wulandari] (+0 h)
+2021,Pembayaran,100001.2021.09.00096,27 Sep 2021,05 Okt 2021,8,Desyana Ayu Wulandari,lastri@aprindo.co.id,,
+2021,Faktur Penjualan,INV/01/2016/00002,19 Jan 2016,12 Okt 2021,2093,Garnadi Tandjo,gtandjo@aprindo.co.id,,
+2021,Pembayaran,102001.2021.02.00291,09 Feb 2021,14 Okt 2021,247,finance,finance@aprindo.co.id,,
+2021,Pembayaran,102001.2021.01.00163,26 Jan 2021,14 Okt 2021,261,finance,finance@aprindo.co.id,,
+2021,Penerimaan Penjualan,102001.2021.10.00154,12 Okt 2021,14 Okt 2021,2,Desyana Ayu Wulandari,lastri@aprindo.co.id,,14 Okt 2021 [Desyana Ayu Wulandari] (+0 h)
+2021,Penerimaan Penjualan,102001.2021.10.00152,12 Okt 2021,14 Okt 2021,2,Desyana Ayu Wulandari,lastri@aprindo.co.id,,14 Okt 2021 [Desyana Ayu Wulandari] (+0 h)
+2021,Pembayaran,102001.2020.12.00119,23 Des 2020,15 Okt 2021,296,finance,finance@aprindo.co.id,,
+2021,Retur Penjualan,SRT/10/2021/00014,14 Okt 2021,15 Okt 2021,1,Desyana Ayu Wulandari,lastri@aprindo.co.id,,
+2021,Retur Penjualan,SRT/10/2021/00011,12 Okt 2021,15 Okt 2021,3,Desyana Ayu Wulandari,lastri@aprindo.co.id,,
+2021,Faktur Penjualan,INV/09/2021/00695,03 Sep 2021,18 Okt 2021,45,Desyana Ayu Wulandari,lastri@aprindo.co.id,,18 Okt 2021 [Desyana Ayu Wulandari] (+0 h)
+2021,Penerimaan Penjualan,102001.2021.09.00393,03 Sep 2021,26 Okt 2021,53,finance,finance@aprindo.co.id,,26 Okt 2021 [finance] (+0 h)
+2021,Penyesuaian Persediaan,DFT.00204,25 Sep 2021,28 Okt 2021,33,Garnadi Tandjo,gtandjo@aprindo.co.id,,
+2021,Penyesuaian Persediaan,DFT.00214,16 Okt 2021,03 Nov 2021,18,Garnadi Tandjo,gtandjo@aprindo.co.id,,03 Nov 2021 [Garnadi Tandjo] (+0 h)
+2021,Penyesuaian Persediaan,DFT.00254,24 Nov 2021,24 Nov 2021,0,Garnadi Tandjo,gtandjo@aprindo.co.id,,24 Nov 2021 [Garnadi Tandjo] (+0 h)
+2021,Penerimaan,102001.2021.07.00344,14 Jul 2021,30 Des 2021,169,finance,finance@aprindo.co.id,,30 Des 2021 [finance] (+0 h)
+2021,Penerimaan Penjualan,102001.2021.08.00420,27 Agt 2021,30 Des 2021,125,finance,finance@aprindo.co.id,,30 Des 2021 [finance] (+0 h)
+2021,Penerimaan Penjualan,102001.2021.08.00419,20 Agt 2021,30 Des 2021,132,finance,finance@aprindo.co.id,,30 Des 2021 [finance] (+0 h)
+2021,Penerimaan Penjualan,102001.2021.07.00341,14 Jul 2021,30 Des 2021,169,finance,finance@aprindo.co.id,,30 Des 2021 [finance] (+0 h)
+2022,Pengiriman Pesanan,DO-Mksr/01/2022/00004,21 Jan 2022,21 Jan 2022,0,Accounting,makasar@aprindo.co.id,,21 Jan 2022 [Accounting] (+0 h)
+2022,Faktur Penjualan,INV-Mksr/01/2022/00004,21 Jan 2022,21 Jan 2022,0,Accounting,makasar@aprindo.co.id,,21 Jan 2022 [Accounting] (+0 h)
+2022,Pengiriman Pesanan,DO-Mksr/01/2022/00006,27 Jan 2022,27 Jan 2022,0,Accounting,makasar@aprindo.co.id,,27 Jan 2022 [Accounting] (+0 h)
+2022,Faktur Penjualan,INV-Mksr/01/2022/00006,27 Jan 2022,27 Jan 2022,0,Accounting,makasar@aprindo.co.id,,27 Jan 2022 [Accounting] (+0 h)
+2022,Pengiriman Pesanan,DO/02/2022/00128,10 Feb 2022,10 Feb 2022,0,Lastri Accounting,yenyen@aprindo.co.id,,10 Feb 2022 [Lastri Accounting] (+0 h)
+2022,Pengiriman Pesanan,DO/01/2022/00590,21 Jan 2022,14 Feb 2022,24,Accounting,makasar@aprindo.co.id,,
+2022,Penyesuaian Harga/Diskon,SPA/02/2022/00001,14 Feb 2022,16 Feb 2022,2,Garnadi Tandjo,gtandjo@aprindo.co.id,,
+2022,Penyesuaian Harga/Diskon,SPA/02/2022/00002,14 Feb 2022,18 Feb 2022,4,Garnadi Tandjo,gtandjo@aprindo.co.id,,
+2022,Penerimaan,102001.2021.04.00051,06 Apr 2021,21 Mar 2022,349,Lastri Accounting,yenyen@aprindo.co.id,,
+2022,Retur Penjualan,DFT.00339,18 Mar 2022,06 Apr 2022,19,Garnadi Tandjo,gtandjo@aprindo.co.id,,
+2022,Pembayaran,102001.2022.06.00188,06 Jun 2022,22 Jun 2022,16,Accounting,makasar@aprindo.co.id,,22 Jun 2022 [Lastri Accounting] (+0 h)
+2022,Penerimaan Penjualan,102001.2022.04.00054,04 Apr 2022,25 Jun 2022,82,Lastri Accounting,yenyen@aprindo.co.id,,
+2022,Jurnal Umum,JV/04/2021/01495,31 Mar 2021,29 Jun 2022,455,Accounting,makasar@aprindo.co.id,,29 Jun 2022 [Accounting] (+0 h)
+2022,Penerimaan Penjualan,102001.2022.06.00252,24 Jun 2022,30 Jun 2022,6,Accounting,makasar@aprindo.co.id,,30 Jun 2022 [Accounting] (+0 h)
+2022,Penerimaan Penjualan,102001.2022.06.00132,13 Apr 2022,06 Jul 2022,84,Accounting,makasar@aprindo.co.id,,
+2022,Pembayaran,102001.2022.07.00304,22 Jul 2022,25 Jul 2022,3,Accounting,makasar@aprindo.co.id,,25 Jul 2022 [Accounting] (+0 h)
+2022,Penerimaan,100001.2022.07.00064,15 Jul 2022,25 Jul 2022,10,Accounting,makasar@aprindo.co.id,,25 Jul 2022 [Lastri Accounting] (+0 h)
+2022,Penerimaan,102001.2022.07.00325,25 Jul 2022,01 Agt 2022,7,Accounting,makasar@aprindo.co.id,,
+2022,Penerimaan Penjualan,102001.2022.07.00348,28 Jul 2022,01 Agt 2022,4,Lastri Accounting,yenyen@aprindo.co.id,,
+2022,Penerimaan,102001.2022.07.00346,26 Jul 2022,01 Agt 2022,6,Accounting,makasar@aprindo.co.id,,
+2022,Transfer Bank,BT/04/2022/00004,05 Apr 2022,08 Agt 2022,125,Accounting,makasar@aprindo.co.id,,
+2022,Penerimaan Penjualan,102001.2022.09.00229,12 Sep 2022,19 Sep 2022,7,Accounting,makasar@aprindo.co.id,,19 Sep 2022 [Accounting] (+0 h)
+2022,Penerimaan Penjualan,100001.2022.08.00097,26 Agt 2022,19 Sep 2022,24,Accounting,makasar@aprindo.co.id,,
+2022,Penerimaan,102001.2022.03.00458,25 Mar 2022,23 Sep 2022,182,Accounting,makasar@aprindo.co.id,,
+2022,Penerimaan,102001.2022.03.00486,25 Mar 2022,23 Sep 2022,182,Accounting,makasar@aprindo.co.id,,
+2022,Penerimaan Penjualan,102001.2021.08.00439,23 Agt 2021,23 Sep 2022,396,Accounting,makasar@aprindo.co.id,,
+2022,Penerimaan Penjualan,102001.2022.09.00423,28 Sep 2022,03 Okt 2022,5,Accounting,makasar@aprindo.co.id,,03 Okt 2022 [Accounting] (+0 h)
+2022,Penerimaan Penjualan,102001.2022.09.00382,26 Sep 2022,03 Okt 2022,7,Accounting,makasar@aprindo.co.id,,
+2022,Jurnal Umum,JV/09/2022/01847,30 Sep 2022,11 Okt 2022,11,Accounting,makasar@aprindo.co.id,,
+2022,Penerimaan,102001.2022.10.00043,04 Okt 2022,13 Okt 2022,9,Accounting,makasar@aprindo.co.id,,
+2022,Penerimaan,102001.2022.10.00045,04 Okt 2022,13 Okt 2022,9,Accounting,makasar@aprindo.co.id,,
+2022,Penerimaan Penjualan,102001.2022.06.00110,13 Jun 2022,18 Okt 2022,127,Accounting,makasar@aprindo.co.id,,
+2022,Penerimaan,102001.2022.06.00055,02 Jun 2022,18 Okt 2022,138,Accounting,makasar@aprindo.co.id,,
+2022,Pembayaran,102001.2022.05.00262,25 Mei 2022,18 Okt 2022,146,Accounting,makasar@aprindo.co.id,,18 Okt 2022 [Accounting] (+0 h)
+2022,Penerimaan,102001.2022.10.00311,21 Okt 2022,25 Okt 2022,4,Accounting,makasar@aprindo.co.id,,
+2022,Jurnal Umum,JV/03/2022/01705,18 Mar 2022,25 Okt 2022,221,Accounting,makasar@aprindo.co.id,,25 Okt 2022 [Accounting] (+0 h)
+2022,Penerimaan,102001.2022.11.00094,04 Nov 2022,11 Nov 2022,7,Accounting,makasar@aprindo.co.id,,
+2022,Penerimaan,102001.2022.11.00117,07 Nov 2022,11 Nov 2022,4,Accounting,makasar@aprindo.co.id,,
+2022,Penerimaan Penjualan,102001.2022.11.00304,22 Nov 2022,26 Nov 2022,4,Accounting,makasar@aprindo.co.id,,
+2022,Penerimaan Penjualan,102001.2022.12.00171,12 Des 2022,14 Des 2022,2,Accounting,makasar@aprindo.co.id,,14 Des 2022 [Accounting] (+0 h)
+2022,Pembayaran,102001.2022.06.00342,06 Jun 2022,28 Des 2022,205,Accounting,makasar@aprindo.co.id,,
+2022,Pembayaran,102001.2022.05.00263,30 Mei 2022,28 Des 2022,212,Accounting,makasar@aprindo.co.id,,
+2022,Pembayaran,102001.2022.05.00261,24 Mei 2022,28 Des 2022,218,Accounting,makasar@aprindo.co.id,,
+2022,Pembayaran,102001.2022.05.00260,23 Mei 2022,28 Des 2022,219,Accounting,makasar@aprindo.co.id,,
+2022,Pembayaran,102001.2022.05.00265,20 Mei 2022,28 Des 2022,222,Accounting,makasar@aprindo.co.id,,
+2022,Pembayaran,102001.2022.05.00259,20 Mei 2022,28 Des 2022,222,Accounting,makasar@aprindo.co.id,,
+2022,Pembayaran,102001.2022.05.00258,17 Mei 2022,28 Des 2022,225,Accounting,makasar@aprindo.co.id,,
+2022,Pembayaran,102001.2022.05.00256,10 Mei 2022,28 Des 2022,232,Accounting,makasar@aprindo.co.id,,
+2022,Pembayaran,102001.2022.05.00255,10 Mei 2022,28 Des 2022,232,Accounting,makasar@aprindo.co.id,,
+2022,Pembayaran,102001.2022.04.00375,22 Apr 2022,28 Des 2022,250,Accounting,makasar@aprindo.co.id,,
+2022,Pembayaran,102001.2022.04.00374,18 Apr 2022,28 Des 2022,254,Accounting,makasar@aprindo.co.id,,
+2022,Pembayaran,102001.2022.04.00372,18 Apr 2022,28 Des 2022,254,Accounting,makasar@aprindo.co.id,,
+2022,Pembayaran,102001.2022.04.00371,18 Apr 2022,28 Des 2022,254,Accounting,makasar@aprindo.co.id,,
+2022,Pembayaran,102001.2022.04.00370,14 Apr 2022,28 Des 2022,258,Accounting,makasar@aprindo.co.id,,
+2022,Pembayaran,102001.2022.04.00369,07 Apr 2022,28 Des 2022,265,Accounting,makasar@aprindo.co.id,,
+2022,Pembayaran,102001.2022.01.00436,21 Jan 2022,28 Des 2022,341,Accounting,makasar@aprindo.co.id,,
+2023,Penerimaan,102001.2023.01.00254,19 Jan 2023,26 Jan 2023,7,Accounting,makasar@aprindo.co.id,,26 Jan 2023 [Accounting] (+0 h)
+2023,Retur Penjualan,SRT/11/2022/00021,01 Des 2022,01 Feb 2023,62,Admin,admin@aprindo.co.id,,
+2023,Retur Penjualan,SRT/11/2022/00020,01 Des 2022,01 Feb 2023,62,Admin,admin@aprindo.co.id,,
+2023,Retur Penjualan,SRT/11/2022/00019,01 Des 2022,01 Feb 2023,62,Admin,admin@aprindo.co.id,,
+2023,Retur Penjualan,SRT/11/2022/00018,01 Des 2022,01 Feb 2023,62,Admin,admin@aprindo.co.id,,
+2023,Retur Penjualan,SRT/11/2022/00017,01 Des 2022,01 Feb 2023,62,Admin,admin@aprindo.co.id,,
+2023,Retur Penjualan,SRT/11/2022/00016,01 Des 2022,01 Feb 2023,62,Admin,admin@aprindo.co.id,,
+2023,Retur Penjualan,SRT/11/2022/00015,01 Des 2022,01 Feb 2023,62,Admin,admin@aprindo.co.id,,
+2023,Retur Penjualan,SRT/11/2022/00014,01 Des 2022,01 Feb 2023,62,Admin,admin@aprindo.co.id,,
+2023,Pembayaran,100001.2023.02.00018,07 Feb 2023,06 Mar 2023,27,Accounting,makasar@aprindo.co.id,,
+2023,Retur Penjualan,SRT/02/2023/00006,10 Feb 2023,07 Mar 2023,25,Admin,admin@aprindo.co.id,,
+2023,Penerimaan Penjualan,102001.2023.03.00191,17 Mar 2023,17 Mar 2023,0,Accounting,makasar@aprindo.co.id,,17 Mar 2023 [Accounting] (+0 h)
+2023,Penerimaan,102001.2023.03.00344,31 Mar 2023,06 Apr 2023,6,Accounting,makasar@aprindo.co.id,,
+2023,Penerimaan Penjualan,102001.2023.04.00003,01 Apr 2023,06 Apr 2023,5,Accounting,makasar@aprindo.co.id,,
+2023,Penerimaan,102001.2023.04.00206,19 Apr 2023,04 Mei 2023,15,Accounting,makasar@aprindo.co.id,,04 Mei 2023 [Accounting] (+0 h)
+2023,Jurnal Umum,JV/04/2023/00457,30 Apr 2023,10 Mei 2023,10,Accounting,makasar@aprindo.co.id,,10 Mei 2023 [Accounting] (+0 h)
+2023,Jurnal Umum,JV/04/2023/00458,30 Apr 2023,10 Mei 2023,10,Accounting,makasar@aprindo.co.id,,10 Mei 2023 [Accounting] (+0 h)
+2023,Jurnal Umum,JV/01/2021/01354,01 Jan 2021,31 Mei 2023,880,Accounting,makasar@aprindo.co.id,,31 Mei 2023 [Accounting] (+0 h)
+2023,Penerimaan,102001.2023.04.00211,30 Apr 2023,07 Jun 2023,38,Accounting,makasar@aprindo.co.id,,07 Jun 2023 [Accounting] (+0 h)
+2023,Jurnal Umum,JV/12/2022/01492,21 Des 2022,15 Jun 2023,176,Accounting,makasar@aprindo.co.id,,
+2023,Jurnal Umum,JV/11/2022/01570,22 Nov 2022,15 Jun 2023,205,Accounting,makasar@aprindo.co.id,,
+2023,Penerimaan,102001.2023.07.00057,07 Jul 2023,13 Jul 2023,6,Accounting,makasar@aprindo.co.id,,
+2023,Jurnal Umum,JV/10/2022/01686,30 Okt 2022,18 Jul 2023,261,Accounting,makasar@aprindo.co.id,,18 Jul 2023 [Accounting] (+0 h)
+2023,Jurnal Umum,JV/06/2022/01480,30 Jun 2022,18 Jul 2023,383,Accounting,makasar@aprindo.co.id,,18 Jul 2023 [Accounting] (+0 h)
+2023,Penerimaan Penjualan,102001.2023.07.00008,03 Jul 2023,22 Jul 2023,19,Accounting,makasar@aprindo.co.id,,
+2023,Penerimaan,102001.2023.08.00004,28 Agt 2023,04 Agt 2023,-24,Accounting,makasar@aprindo.co.id,,
+2023,Penerimaan,102001.2023.07.00344,30 Jul 2023,04 Agt 2023,5,Accounting,makasar@aprindo.co.id,,
+2023,Jurnal Umum,JV/07/2023/01590,31 Jul 2023,05 Agt 2023,5,Accounting,makasar@aprindo.co.id,,05 Agt 2023 [Accounting] (+0 h)
+2023,Penerimaan,102001.2023.08.00333,21 Agt 2023,04 Sep 2023,14,Accounting,makasar@aprindo.co.id,118.99.81.147,
+2023,Pembayaran,100001.2023.08.00026,10 Agt 2023,06 Sep 2023,27,Accounting,makasar@aprindo.co.id,118.99.81.147,
+2023,Penerimaan,102001.2023.09.00262,15 Sep 2023,30 Sep 2023,15,Accounting,makasar@aprindo.co.id,118.99.81.145,30 Sep 2023 [Accounting] (+0 h)
+2023,Penerimaan Penjualan,102001.2023.09.00020,25 Sep 2023,04 Okt 2023,9,Lastri Accounting,yenyen@aprindo.co.id,118.99.81.145,
+2023,Pembayaran,102001.2023.10.00074,04 Okt 2023,14 Okt 2023,10,Accounting,makasar@aprindo.co.id,182.253.251.209,
+2023,Penerimaan Penjualan,102001.2023.10.00116,11 Okt 2023,18 Okt 2023,7,Accounting,makasar@aprindo.co.id,182.253.14.191,18 Okt 2023 [Accounting] (+0 h)
+2023,Penerimaan Penjualan,102001.2023.10.00344,31 Okt 2023,02 Nov 2023,2,Accounting,makasar@aprindo.co.id,182.253.251.11,
+2023,Penerimaan,102002.2023.10.00001,30 Okt 2023,03 Nov 2023,4,Accounting,makasar@aprindo.co.id,182.253.251.11,
+2023,Jurnal Umum,JV/10/2023/01456,30 Okt 2023,03 Nov 2023,4,Lastri Accounting,yenyen@aprindo.co.id,182.253.251.11,03 Nov 2023 [Lastri Accounting] (+0 h)
+2023,Penerimaan Penjualan,102001.2023.10.00277,21 Okt 2023,03 Nov 2023,13,Accounting,makasar@aprindo.co.id,182.253.251.11,
+2023,Jurnal Umum,JV/10/2023/01372,31 Okt 2023,03 Nov 2023,3,Accounting,makasar@aprindo.co.id,182.253.251.11,
+2023,Pembayaran,100001.2023.01.00123,06 Jan 2023,04 Nov 2023,302,Accounting,makasar@aprindo.co.id,182.253.251.11,
+2023,Pembayaran,100001.2021.10.00101,02 Okt 2021,04 Nov 2023,763,Accounting,makasar@aprindo.co.id,182.253.251.11,
+2023,Jurnal Umum,JV/10/2023/01496,06 Okt 2023,06 Nov 2023,31,Accounting,makasar@aprindo.co.id,182.253.251.11,06 Nov 2023 [Accounting] (+0 h)
+2023,Jurnal Umum,JV/10/2021/02006,26 Okt 2021,11 Des 2023,776,Lastri Accounting,yenyen@aprindo.co.id,118.99.106.29,
+2023,Jurnal Umum,JV/11/2023/01379,30 Nov 2023,11 Des 2023,11,Accounting,makasar@aprindo.co.id,118.99.106.29,11 Des 2023 [Accounting] (+0 h)
+2023,Jurnal Umum,JV/12/2023/00326,30 Nov 2023,12 Des 2023,12,Accounting,makasar@aprindo.co.id,182.253.14.182,12 Des 2023 [Accounting] (+0 h)
+2023,Jurnal Umum,JV/12/2023/00325,30 Nov 2023,12 Des 2023,12,Accounting,makasar@aprindo.co.id,182.253.14.182,12 Des 2023 [Accounting] (+0 h)
+2023,Jurnal Umum,JV/12/2023/00324,01 Des 2023,12 Des 2023,11,Accounting,makasar@aprindo.co.id,182.253.14.182,12 Des 2023 [Accounting] (+0 h)
+2023,Jurnal Umum,JV/12/2023/01027,26 Nov 2023,28 Des 2023,32,Accounting,makasar@aprindo.co.id,182.253.14.184,28 Des 2023 [Accounting] (+0 h)
+2023,Penerimaan,102001.2023.11.00386,26 Nov 2023,28 Des 2023,32,Accounting,makasar@aprindo.co.id,182.253.14.184,28 Des 2023 [Accounting] (+0 h)
+2023,Penerimaan Penjualan,102001.2023.12.00197,22 Des 2023,28 Des 2023,6,Accounting,makasar@aprindo.co.id,182.253.14.184,28 Des 2023 [Accounting] (+0 h)
+2023,Penerimaan Penjualan,102001.2023.12.00144,15 Des 2023,28 Des 2023,13,Accounting,makasar@aprindo.co.id,182.253.14.184,
+2024,Penerimaan,102003.2023.12.00005,11 Des 2023,08 Jan 2024,28,Accounting,makasar@aprindo.co.id,182.253.14.184,08 Jan 2024 [Accounting] (+0 h)
+2024,Penerimaan,102003.2023.12.00004,11 Des 2023,08 Jan 2024,28,Accounting,makasar@aprindo.co.id,182.253.14.184,08 Jan 2024 [Accounting] (+0 h)
+2024,Penerimaan,102003.2023.12.00003,11 Des 2023,08 Jan 2024,28,Accounting,makasar@aprindo.co.id,182.253.14.184,08 Jan 2024 [Accounting] (+0 h)
+2024,Penerimaan,102003.2023.12.00002,11 Des 2023,08 Jan 2024,28,Accounting,makasar@aprindo.co.id,182.253.14.184,08 Jan 2024 [Accounting] (+0 h)
+2024,Penerimaan,102003.2023.12.00006,11 Des 2023,08 Jan 2024,28,Accounting,makasar@aprindo.co.id,182.253.14.184,08 Jan 2024 [Accounting] (+0 h)
+2024,Penerimaan,102003.2023.12.00007,11 Des 2023,08 Jan 2024,28,Accounting,makasar@aprindo.co.id,182.253.14.184,08 Jan 2024 [Accounting] (+0 h)
+2024,Penerimaan,102003.2023.12.00008,11 Des 2023,08 Jan 2024,28,Accounting,makasar@aprindo.co.id,182.253.14.184,08 Jan 2024 [Accounting] (+0 h)
+2024,Pembayaran,102001.2023.12.00277,11 Des 2023,08 Jan 2024,28,Accounting,makasar@aprindo.co.id,182.253.14.184,
+2024,Pembayaran,102001.2023.12.00278,11 Des 2023,08 Jan 2024,28,Accounting,makasar@aprindo.co.id,182.253.14.184,
+2024,Pembayaran,102001.2023.12.00279,11 Des 2023,08 Jan 2024,28,Accounting,makasar@aprindo.co.id,182.253.14.184,
+2024,Pembayaran,102001.2023.12.00280,11 Des 2023,08 Jan 2024,28,Accounting,makasar@aprindo.co.id,182.253.14.184,
+2024,Pembayaran,102001.2023.12.00281,11 Des 2023,08 Jan 2024,28,Accounting,makasar@aprindo.co.id,182.253.14.184,
+2024,Pembayaran,102001.2023.12.00282,11 Des 2023,08 Jan 2024,28,Accounting,makasar@aprindo.co.id,182.253.14.184,
+2024,Pembayaran,102001.2023.12.00283,11 Des 2023,08 Jan 2024,28,Accounting,makasar@aprindo.co.id,182.253.14.184,
+2024,Pembayaran,102001.2023.12.00284,11 Des 2023,08 Jan 2024,28,Accounting,makasar@aprindo.co.id,182.253.14.184,
+2024,Penerimaan,102003.2023.12.00001,11 Des 2023,09 Jan 2024,29,Accounting,makasar@aprindo.co.id,182.253.14.184,
+2024,Jurnal Umum,JV/12/2023/00327,30 Nov 2023,11 Jan 2024,42,Accounting,makasar@aprindo.co.id,182.253.14.161,
+2024,Jurnal Umum,JV/12/2023/01196,31 Des 2023,11 Jan 2024,11,Accounting,makasar@aprindo.co.id,182.253.14.161,11 Jan 2024 [Accounting] (+0 h)
+2024,Pembayaran,102001.2023.12.00316,31 Des 2023,11 Jan 2024,11,Accounting,makasar@aprindo.co.id,182.253.14.161,11 Jan 2024 [Accounting] (+0 h)
+2024,Pembayaran,102001.2023.12.00315,31 Des 2023,11 Jan 2024,11,Accounting,makasar@aprindo.co.id,182.253.14.161,
+2024,Jurnal Umum,JV/12/2023/01194,31 Des 2023,11 Jan 2024,11,Accounting,makasar@aprindo.co.id,182.253.14.161,11 Jan 2024 [Accounting] (+0 h)
+2024,Pembayaran,102001.2024.01.00014,02 Jan 2024,11 Jan 2024,9,Accounting,makasar@aprindo.co.id,182.253.14.161,
+2024,Jurnal Umum,JV/12/2023/01189,31 Des 2023,11 Jan 2024,11,Accounting,makasar@aprindo.co.id,182.253.14.161,
+2024,Pembayaran,102001.2023.11.00387,20 Nov 2023,02 Feb 2024,74,Accounting,makasar@aprindo.co.id,182.253.245.27,02 Feb 2024 [Accounting] (+0 h)
+2024,Pembayaran,100001.2023.12.00007,01 Des 2023,07 Feb 2024,68,Accounting,makasar@aprindo.co.id,182.253.245.31,
+2024,Jurnal Umum,JV/01/2024/01340,31 Jan 2024,12 Feb 2024,12,Accounting,makasar@aprindo.co.id,182.253.245.31,12 Feb 2024 [Accounting] (+0 h)
+2024,Penerimaan,102001.2024.01.00328,15 Jan 2024,12 Feb 2024,28,Accounting,makasar@aprindo.co.id,182.253.245.31,12 Feb 2024 [Accounting] (+0 h)
+2024,Pembayaran,102001.2024.01.00343,31 Jan 2024,13 Feb 2024,13,Accounting,makasar@aprindo.co.id,182.253.245.31,13 Feb 2024 [Accounting] (+0 h)
+2024,Pembayaran,100001.2024.02.00001,01 Feb 2024,05 Mar 2024,33,Accounting,makasar@aprindo.co.id,182.253.245.1,
+2024,Penerimaan,102001.2024.03.00286,28 Mar 2024,01 Apr 2024,4,Accounting,makasar@aprindo.co.id,182.253.245.11,01 Apr 2024 [Accounting] (+0 h)
+2024,Pembayaran,102001.2023.09.00263,12 Mar 2024,04 Apr 2024,23,Accounting,makasar@aprindo.co.id,182.253.245.25,
+2024,Pembayaran,102001.2023.01.00055,02 Jan 2023,15 Apr 2024,469,Accounting,makasar@aprindo.co.id,182.253.245.12,
+2024,Pembayaran,102001.2024.04.00086,04 Apr 2024,16 Apr 2024,12,Accounting,makasar@aprindo.co.id,182.253.245.12,
+2024,Jurnal Umum,JV/02/2024/01262,29 Feb 2024,24 Apr 2024,55,Accounting,makasar@aprindo.co.id,182.253.245.6,24 Apr 2024 [Accounting] (+0 h)
+2024,Jurnal Umum,JV/10/2023/01369,31 Okt 2023,24 Apr 2024,176,Accounting,makasar@aprindo.co.id,182.253.245.6,
+2024,Pembayaran,102001.2023.12.00203,19 Des 2023,29 Apr 2024,132,Accounting,makasar@aprindo.co.id,182.253.245.6,
+2024,Jurnal Umum,JV/11/2023/01386,30 Nov 2023,29 Apr 2024,151,Accounting,makasar@aprindo.co.id,182.253.245.6,
+2024,Penerimaan Penjualan,102001.2024.05.00057,02 Mei 2024,10 Mei 2024,8,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.14,13 Mei 2024 [Lastri Accounting] (+3 h)
+2024,Penerimaan Penjualan,102001.2024.04.00059,02 Mei 2024,10 Mei 2024,8,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.14,
+2024,Penerimaan Penjualan,102001.2024.05.00065,03 Mei 2024,10 Mei 2024,7,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.14,15 Mei 2024 [Lastri Accounting] (+5 h)
+2024,Penerimaan Penjualan,102001.2024.05.00050,02 Mei 2024,10 Mei 2024,8,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.14,13 Mei 2024 [Lastri Accounting] (+3 h)
+2024,Penerimaan Penjualan,102001.2024.05.00058,01 Mei 2024,10 Mei 2024,9,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.14,13 Mei 2024 [Lastri Accounting] (+3 h)
+2024,Pembayaran,102001.2024.04.00098,04 Apr 2024,13 Mei 2024,39,Accounting,makasar@aprindo.co.id,182.0.231.178,
+2024,Pembayaran,102001.2024.04.00099,04 Apr 2024,13 Mei 2024,39,Accounting,makasar@aprindo.co.id,182.0.231.178,
+2024,Pembayaran,102001.2024.04.00002,02 Apr 2024,13 Mei 2024,41,Accounting,makasar@aprindo.co.id,182.0.231.178,
+2024,Pembayaran,100001.2024.05.00018,07 Mei 2024,19 Jun 2024,43,Accounting,makasar@aprindo.co.id,182.253.245.11,
+2024,Pembayaran,102001.2024.06.00189,24 Jun 2024,02 Jul 2024,8,Accounting,makasar@aprindo.co.id,182.253.245.24,
+2024,Pembayaran,102001.2024.06.00188,24 Jun 2024,02 Jul 2024,8,Accounting,makasar@aprindo.co.id,182.253.245.24,
+2024,Pembayaran,102001.2024.06.00002,07 Jun 2024,10 Jul 2024,33,Accounting,makasar@aprindo.co.id,182.253.245.5,
+2024,Penerimaan Penjualan,102001.2024.07.00346,30 Jul 2024,30 Jul 2024,0,Accounting,makasar@aprindo.co.id,180.243.11.135,30 Jul 2024 [Accounting] (+0 h)
+2024,Penerimaan Penjualan,102001.2024.08.00034,05 Agt 2024,10 Agt 2024,5,Accounting,makasar@aprindo.co.id,182.253.245.19,
+2024,Pembayaran,102003.2024.07.00020,22 Jul 2024,12 Agt 2024,21,Accounting,makasar@aprindo.co.id,180.243.10.55,12 Agt 2024 [Accounting] (+0 h)
+2024,Pembayaran,102003.2024.07.00019,22 Jul 2024,12 Agt 2024,21,Accounting,makasar@aprindo.co.id,180.243.10.55,12 Agt 2024 [Accounting] (+0 h)
+2024,Pembayaran,102003.2024.07.00025,22 Jul 2024,12 Agt 2024,21,Accounting,makasar@aprindo.co.id,180.243.10.55,12 Agt 2024 [Accounting] (+0 h)
+2024,Pembayaran,102003.2024.07.00017,22 Jul 2024,12 Agt 2024,21,Accounting,makasar@aprindo.co.id,180.243.10.55,12 Agt 2024 [Accounting] (+0 h)
+2024,Pembayaran,102003.2024.07.00023,22 Jul 2024,12 Agt 2024,21,Accounting,makasar@aprindo.co.id,180.243.10.55,12 Agt 2024 [Accounting] (+0 h)
+2024,Pembayaran,102003.2024.07.00021,22 Jul 2024,12 Agt 2024,21,Accounting,makasar@aprindo.co.id,180.243.10.55,12 Agt 2024 [Accounting] (+0 h)
+2024,Pembayaran,102003.2024.07.00018,22 Jul 2024,12 Agt 2024,21,Accounting,makasar@aprindo.co.id,180.243.10.55,12 Agt 2024 [Accounting] (+0 h)
+2024,Pembayaran,102003.2024.07.00024,22 Jul 2024,12 Agt 2024,21,Accounting,makasar@aprindo.co.id,180.243.10.55,12 Agt 2024 [Accounting] (+0 h)
+2024,Pembayaran,102003.2024.07.00022,22 Jul 2024,12 Agt 2024,21,Accounting,makasar@aprindo.co.id,180.243.10.55,12 Agt 2024 [Accounting] (+0 h)
+2024,Pembayaran,102003.2024.07.00015,22 Jul 2024,12 Agt 2024,21,Accounting,makasar@aprindo.co.id,180.243.10.55,12 Agt 2024 [Accounting] (+0 h)
+2024,Pembayaran,102003.2024.07.00016,22 Jul 2024,12 Agt 2024,21,Accounting,makasar@aprindo.co.id,180.243.10.55,12 Agt 2024 [Accounting] (+0 h)
+2024,Pembayaran,102003.2024.07.00014,22 Jul 2024,12 Agt 2024,21,Accounting,makasar@aprindo.co.id,180.243.10.55,12 Agt 2024 [Accounting] (+0 h)
+2024,Pembayaran,102003.2024.07.00013,22 Jul 2024,12 Agt 2024,21,Accounting,makasar@aprindo.co.id,180.243.10.55,12 Agt 2024 [Accounting] (+0 h)
+2024,Penerimaan Penjualan,102001.2024.08.00272,22 Agt 2024,30 Agt 2024,8,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.21,
+2024,Transfer Bank,BT/08/2024/00006,02 Agt 2024,10 Sep 2024,39,Accounting,makasar@aprindo.co.id,182.253.245.4,
+2024,Transfer Bank,BT/08/2024/00003,13 Agt 2024,10 Sep 2024,28,Accounting,makasar@aprindo.co.id,182.253.245.4,
+2024,Transfer Bank,BT/08/2024/00013,13 Agt 2024,10 Sep 2024,28,Accounting,makasar@aprindo.co.id,182.253.245.4,
+2024,Transfer Bank,BT/08/2024/00004,14 Agt 2024,10 Sep 2024,27,Accounting,makasar@aprindo.co.id,182.253.245.4,
+2024,Pembayaran,102001.2024.08.00149,16 Agt 2024,10 Sep 2024,25,Accounting,makasar@aprindo.co.id,182.253.245.4,
+2024,Pembayaran,102003.2024.08.00032,09 Agt 2024,10 Sep 2024,32,Accounting,makasar@aprindo.co.id,182.253.245.4,10 Sep 2024 [Accounting] (+0 h)
+2024,Pembayaran,102003.2024.08.00020,09 Agt 2024,10 Sep 2024,32,Accounting,makasar@aprindo.co.id,182.253.245.4,
+2024,Transfer Bank,BT/08/2024/00018,14 Agt 2024,10 Sep 2024,27,Accounting,makasar@aprindo.co.id,182.253.245.4,
+2024,Transfer Bank,BT/08/2024/00024,23 Agt 2024,11 Sep 2024,19,Accounting,makasar@aprindo.co.id,182.253.245.4,
+2024,Pembayaran,102004.2024.08.00004,16 Agt 2024,11 Sep 2024,26,Accounting,makasar@aprindo.co.id,182.253.245.4,
+2024,Transfer Bank,BT/08/2024/00023,19 Agt 2024,11 Sep 2024,23,Accounting,makasar@aprindo.co.id,182.253.245.4,
+2024,Penerimaan Penjualan,102001.2024.09.00238,01 Sep 2024,27 Sep 2024,26,Accounting,makasar@aprindo.co.id,182.253.245.23,27 Sep 2024 [Accounting] (+0 h)
+2024,Retur Penjualan,SRT/09/2024/00012,20 Sep 2024,03 Okt 2024,13,Admin,admin@aprindo.co.id,180.243.8.180,
+2024,Transfer Bank,BT/09/2024/00020,20 Sep 2024,07 Okt 2024,17,Accounting,makasar@aprindo.co.id,182.253.245.18,
+2024,Penerimaan Penjualan,100001.2024.09.00007,20 Sep 2024,07 Okt 2024,17,Accounting,makasar@aprindo.co.id,182.253.245.18,07 Okt 2024 [Accounting] (+0 h)
+2024,Pembayaran,100001.2024.09.00001,01 Sep 2024,09 Okt 2024,38,Accounting,makasar@aprindo.co.id,182.253.245.18,
+2024,Pembayaran,102001.2024.10.00290,24 Okt 2024,11 Nov 2024,18,Accounting,makasar@aprindo.co.id,180.243.3.206,
+2024,Penerimaan,102001.2024.10.00375,31 Okt 2024,11 Nov 2024,11,Accounting,makasar@aprindo.co.id,180.243.3.206,11 Nov 2024 [Accounting] (+0 h)
+2024,Pembayaran,102001.2024.10.00374,31 Okt 2024,11 Nov 2024,11,Accounting,makasar@aprindo.co.id,180.243.3.206,11 Nov 2024 [Accounting] (+0 h)
+2024,Transfer Bank,BT/10/2024/00009,24 Okt 2024,11 Nov 2024,18,Accounting,makasar@aprindo.co.id,180.243.3.206,
+2024,Pengiriman Pesanan,DO/11/2024/00171,15 Nov 2024,18 Nov 2024,3,Wati,wati@aprindo.co.id,36.70.137.188,
+2024,Pengiriman Pesanan,DO/12/2024/00037,04 Des 2024,03 Des 2024,-1,Wati,wati@aprindo.co.id,180.243.4.231,03 Des 2024 [Wati] (+0 h)
+2024,Pengiriman Pesanan,DO/12/2024/00036,04 Des 2024,03 Des 2024,-1,Wati,wati@aprindo.co.id,180.243.4.231,03 Des 2024 [Wati] (+0 h)
+2024,Transfer Bank,BT/11/2024/00004,09 Nov 2024,11 Des 2024,32,Accounting,makasar@aprindo.co.id,180.244.10.59,
+2024,Pembayaran,102004.2024.11.00005,20 Nov 2024,13 Des 2024,23,Accounting,makasar@aprindo.co.id,180.243.51.127,
+2024,Pembayaran,102003.2024.11.00043,04 Nov 2024,13 Des 2024,39,Accounting,makasar@aprindo.co.id,180.243.51.127,13 Des 2024 [Accounting] (+0 h)
+2024,Transfer Bank,BT/11/2024/00015,08 Nov 2024,13 Des 2024,35,Accounting,makasar@aprindo.co.id,180.243.51.127,
+2024,Penerimaan,102001.2024.12.00118,11 Des 2024,19 Des 2024,8,Accounting,makasar@aprindo.co.id,180.243.2.46,19 Des 2024 [Accounting] (+0 h)
+2024,Penerimaan Penjualan,102001.2024.12.00173,18 Des 2024,24 Des 2024,6,Accounting,makasar@aprindo.co.id,180.243.0.80,24 Des 2024 [Accounting] (+0 h)
+2025,Penerimaan Penjualan,102001.2024.12.00116,14 Des 2024,02 Jan 2025,19,Accounting,makasar@aprindo.co.id,36.70.79.154,
+2025,Penerimaan,102001.2024.12.00030,20 Des 2024,16 Jan 2025,27,Accounting,makasar@aprindo.co.id,180.243.11.214,
+2025,Pembayaran,102001.2024.12.00307,31 Des 2024,16 Jan 2025,16,Accounting,makasar@aprindo.co.id,180.243.11.214,16 Jan 2025 [Accounting] (+0 h)
+2025,Jurnal Umum,JV/12/2024/01153,30 Des 2024,17 Jan 2025,18,Accounting,makasar@aprindo.co.id,180.243.13.248,17 Jan 2025 [Lastri Accounting] (+0 h)
+2025,Penerimaan,102003.2024.12.00038,30 Des 2024,17 Jan 2025,18,Accounting,makasar@aprindo.co.id,180.243.13.248,17 Jan 2025 [Lastri Accounting] (+0 h)
+2025,Pembayaran,102004.2024.12.00010,03 Des 2024,17 Jan 2025,45,Accounting,makasar@aprindo.co.id,180.243.13.248,
+2025,Pembayaran,102003.2024.12.00003,08 Des 2024,17 Jan 2025,40,Accounting,makasar@aprindo.co.id,180.243.13.248,
+2025,Pembayaran,102003.2025.01.00002,03 Jan 2025,17 Jan 2025,14,Accounting,makasar@aprindo.co.id,180.243.13.248,17 Jan 2025 [Accounting] (+0 h)
+2025,Penerimaan Penjualan,102001.2025.01.00086,09 Jan 2025,20 Jan 2025,11,Accounting,makasar@aprindo.co.id,180.243.15.11,20 Jan 2025 [Accounting] (+0 h)
+2025,Jurnal Umum,JV/01/2025/01070,09 Jan 2025,06 Feb 2025,28,Accounting,makasar@aprindo.co.id,180.243.7.5,
+2025,Penerimaan Penjualan,102001.2025.01.00235,24 Jan 2025,11 Feb 2025,18,Accounting,makasar@aprindo.co.id,36.70.64.127,11 Feb 2025 [Accounting] (+0 h)
+2025,Penerimaan,102001.2025.01.00270,31 Jan 2025,13 Feb 2025,13,Accounting,makasar@aprindo.co.id,180.243.14.9,13 Feb 2025 [Accounting] (+0 h)
+2025,Jurnal Umum,JV/01/2025/01193,31 Jan 2025,13 Feb 2025,13,Accounting,makasar@aprindo.co.id,180.243.14.9,13 Feb 2025 [Accounting] (+0 h)
+2025,Penerimaan,102001.2025.01.00269,31 Jan 2025,13 Feb 2025,13,Accounting,makasar@aprindo.co.id,180.243.14.9,13 Feb 2025 [Accounting] (+0 h)
+2025,Jurnal Umum,JV/01/2025/01165,31 Jan 2025,13 Feb 2025,13,Accounting,makasar@aprindo.co.id,180.243.14.9,
+2025,Pembayaran,102001.2024.07.00428,08 Jul 2024,14 Feb 2025,221,Accounting,makasar@aprindo.co.id,180.243.3.54,
+2025,Pembayaran,102001.2024.07.00433,22 Jul 2024,14 Feb 2025,207,Accounting,makasar@aprindo.co.id,180.243.3.54,
+2025,Pembayaran,102001.2024.07.00432,22 Jul 2024,14 Feb 2025,207,Accounting,makasar@aprindo.co.id,180.243.3.54,
+2025,Pengiriman Pesanan,DO/02/2025/00210,19 Feb 2025,18 Feb 2025,-1,Wati,wati@aprindo.co.id,36.69.90.140,18 Feb 2025 [Wati] (+0 h)
+2025,Pengiriman Pesanan,DO/02/2025/00105,11 Feb 2025,18 Feb 2025,7,Wati,wati@aprindo.co.id,36.69.90.140,
+2025,Pengiriman Pesanan,DO/02/2025/00032,03 Feb 2025,18 Feb 2025,15,Wati,wati@aprindo.co.id,36.69.90.140,
+2025,Pembayaran,100001.2025.02.00002,25 Feb 2025,25 Feb 2025,0,Accounting,makasar@aprindo.co.id,61.5.28.185,25 Feb 2025 [Accounting] (+0 h)
+2025,Pembayaran,102001.2025.02.00076,25 Feb 2025,25 Feb 2025,0,Accounting,makasar@aprindo.co.id,61.5.28.185,25 Feb 2025 [Accounting] (+0 h)
+2025,Penerimaan Penjualan,102001.2025.02.00123,10 Feb 2025,28 Feb 2025,18,Accounting,makasar@aprindo.co.id,180.243.13.228,28 Feb 2025 [Accounting] (+0 h)
+2025,Penerimaan Penjualan,102001.2025.02.00107,07 Feb 2025,28 Feb 2025,21,Accounting,makasar@aprindo.co.id,180.243.13.228,28 Feb 2025 [Accounting] (+0 h)
+2025,Penerimaan Penjualan,102001.2025.02.00106,07 Feb 2025,28 Feb 2025,21,Accounting,makasar@aprindo.co.id,180.243.13.228,28 Feb 2025 [Accounting] (+0 h)
+2025,Pembayaran,100001.2025.02.00026,07 Feb 2025,07 Mar 2025,28,Accounting,makasar@aprindo.co.id,180.243.0.95,
+2025,Jurnal Umum,JV/12/2022/01507,01 Des 2022,13 Mar 2025,833,Lastri Accounting,yenyen@aprindo.co.id,180.243.12.59,13 Mar 2025 [Lastri Accounting] (+0 h)
+2025,Penerimaan Penjualan,102001.2023.10.00217,11 Okt 2023,13 Mar 2025,519,Lastri Accounting,yenyen@aprindo.co.id,180.243.12.59,
+2025,Pembayaran,102003.2204.12.00001,09 Des 2204,17 Mar 2025,-65645,Accounting,makasar@aprindo.co.id,125.160.142.153,
+2025,Pembayaran,102001.2025.02.00021,03 Feb 2025,19 Mar 2025,44,Accounting,makasar@aprindo.co.id,180.243.15.115,
+2025,Pembayaran,102001.2025.02.00022,03 Feb 2025,19 Mar 2025,44,Accounting,makasar@aprindo.co.id,180.243.15.115,
+2025,Penerimaan Penjualan,102001.2025.02.00024,01 Feb 2025,19 Mar 2025,46,Lastri Accounting,yenyen@aprindo.co.id,180.243.15.115,
+2025,Penerimaan Penjualan,102001.2025.02.00008,01 Feb 2025,19 Mar 2025,46,Lastri Accounting,yenyen@aprindo.co.id,180.243.15.115,
+2025,Penerimaan Penjualan,102001.2025.02.00010,01 Feb 2025,19 Mar 2025,46,Lastri Accounting,yenyen@aprindo.co.id,180.243.15.115,
+2025,Penerimaan Penjualan,102001.2025.02.00021,01 Feb 2025,19 Mar 2025,46,Lastri Accounting,yenyen@aprindo.co.id,180.243.15.115,
+2025,Penerimaan Penjualan,102001.2025.02.00011,01 Feb 2025,19 Mar 2025,46,Lastri Accounting,yenyen@aprindo.co.id,180.243.15.115,
+2025,Penerimaan Penjualan,102001.2025.02.00012,01 Feb 2025,19 Mar 2025,46,Lastri Accounting,yenyen@aprindo.co.id,180.243.15.115,
+2025,Penerimaan Penjualan,102001.2025.02.00014,01 Feb 2025,19 Mar 2025,46,Lastri Accounting,yenyen@aprindo.co.id,180.243.15.115,
+2025,Penerimaan Penjualan,102001.2025.02.00013,01 Feb 2025,19 Mar 2025,46,Lastri Accounting,yenyen@aprindo.co.id,180.243.15.115,
+2025,Penerimaan Penjualan,102001.2025.02.00015,01 Feb 2025,19 Mar 2025,46,Lastri Accounting,yenyen@aprindo.co.id,180.243.15.115,
+2025,Penerimaan Penjualan,102001.2025.02.00016,01 Feb 2025,19 Mar 2025,46,Lastri Accounting,yenyen@aprindo.co.id,180.243.15.115,
+2025,Penerimaan Penjualan,102001.2025.02.00017,01 Feb 2025,19 Mar 2025,46,Lastri Accounting,yenyen@aprindo.co.id,180.243.15.115,
+2025,Penerimaan Penjualan,102001.2025.02.00018,01 Feb 2025,19 Mar 2025,46,Lastri Accounting,yenyen@aprindo.co.id,180.243.15.115,
+2025,Penerimaan Penjualan,102001.2025.02.00019,01 Feb 2025,19 Mar 2025,46,Lastri Accounting,yenyen@aprindo.co.id,180.243.15.115,
+2025,Penerimaan Penjualan,102001.2025.03.00037,01 Mar 2025,21 Mar 2025,20,Lastri Accounting,yenyen@aprindo.co.id,180.243.15.201,
+2025,Penerimaan Penjualan,102001.2025.03.00061,01 Feb 2025,24 Mar 2025,51,Lastri Accounting,yenyen@aprindo.co.id,125.161.204.33,24 Mar 2025 [Lastri Accounting] (+0 h)
+2025,Pembayaran,100001.2025.03.00068,07 Mar 2025,12 Apr 2025,36,Accounting,makasar@aprindo.co.id,180.243.0.199,
+2025,Penerimaan,102001.2025.03.00142,14 Mar 2025,19 Apr 2025,36,Accounting,makasar@aprindo.co.id,125.161.248.71,
+2025,Penerimaan,102001.2025.03.00239,13 Mar 2025,19 Apr 2025,37,Accounting,makasar@aprindo.co.id,125.161.248.71,19 Apr 2025 [Accounting] (+0 h)
+2025,Pembayaran,100001.2025.04.00061,11 Apr 2025,14 Mei 2025,33,Accounting,makasar@aprindo.co.id,180.243.0.82,
+2025,Penerimaan,102001.2025.04.00005,07 Apr 2025,17 Mei 2025,40,Accounting,makasar@aprindo.co.id,180.243.4.3,
+2025,Pembayaran,102001.2025.04.00227,10 Apr 2025,17 Mei 2025,37,Accounting,makasar@aprindo.co.id,180.243.4.3,17 Mei 2025 [Accounting] (+0 h)
+2025,Penerimaan Penjualan,102001.2025.04.00046,21 Apr 2025,17 Mei 2025,26,Lastri Accounting,yenyen@aprindo.co.id,112.215.152.154,
+2025,Penerimaan Penjualan,102001.2025.04.00127,08 Apr 2025,17 Mei 2025,39,Lastri Accounting,yenyen@aprindo.co.id,112.215.152.154,
+2025,Penerimaan Penjualan,102001.2025.04.00039,09 Apr 2025,17 Mei 2025,38,Lastri Accounting,yenyen@aprindo.co.id,112.215.152.154,
+2025,Pembayaran,102001.2025.04.00208,29 Apr 2025,20 Mei 2025,21,Accounting,makasar@aprindo.co.id,110.136.45.173,
+2025,Pembayaran,102001.2025.04.00216,29 Apr 2025,20 Mei 2025,21,Accounting,makasar@aprindo.co.id,110.136.45.173,
+2025,Penerimaan,102003.2025.05.00027,30 Mei 2025,17 Jun 2025,18,Accounting,makasar@aprindo.co.id,180.243.8.171,17 Jun 2025 [Accounting] (+0 h)
+2025,Penerimaan,102001.2025.05.00244,19 Mei 2025,18 Jun 2025,30,Accounting,makasar@aprindo.co.id,180.243.2.85,
+2025,Jurnal Umum,JV/07/2024/11159,01 Jul 2024,20 Jun 2025,354,Lastri Accounting,yenyen@aprindo.co.id,180.243.10.248,
+2025,Jurnal Umum,JV/12/2024/01158,31 Des 2024,20 Jun 2025,171,Lastri Accounting,yenyen@aprindo.co.id,180.243.10.248,20 Jun 2025 [Lastri Accounting] (+0 h)
+2025,Penerimaan Penjualan,102001.2024.10.00268,16 Okt 2024,04 Jul 2025,261,Lastri Accounting,yenyen@aprindo.co.id,180.243.12.91,
+2025,Jurnal Umum,JV/07/2025/00183,01 Jul 2025,04 Jul 2025,3,Lastri Accounting,yenyen@aprindo.co.id,180.243.12.91,04 Jul 2025 [Lastri Accounting] (+0 h)
+2025,Transfer Bank,BT/06/2025/00010,30 Jun 2025,05 Jul 2025,5,Accounting,makasar@aprindo.co.id,180.243.11.85,05 Jul 2025 [Accounting] (+0 h)
+2025,Jurnal Umum,JV/06/2025/01188,17 Jun 2025,18 Jul 2025,31,Accounting,makasar@aprindo.co.id,110.139.38.242,18 Jul 2025 [Accounting] (+0 h)
+2025,Jurnal Umum,JV/06/2025/01186,17 Jun 2025,18 Jul 2025,31,Accounting,makasar@aprindo.co.id,110.139.38.242,
+2025,Penerimaan Penjualan,102001.2025.07.00225,21 Jul 2025,29 Jul 2025,8,Accounting,makasar@aprindo.co.id,180.243.0.216,29 Jul 2025 [Accounting] (+0 h)
+2025,Transfer Bank,BT/07/2025/00008,22 Jul 2025,13 Agt 2025,22,Accounting,makasar@aprindo.co.id,180.243.0.6,13 Agt 2025 [Accounting] (+0 h)
+2025,Penerimaan,102001.2025.07.00412,30 Jul 2025,19 Agt 2025,20,Accounting,makasar@aprindo.co.id,180.243.0.126,
+2025,Pengiriman Pesanan,DO/08/2025/00451,25 Agt 2025,25 Agt 2025,0,Wati,wati@aprindo.co.id,110.137.157.18,25 Agt 2025 [Lastri Accounting] (+0 h)
+2025,Pengiriman Pesanan,DO/08/2025/00450,25 Agt 2025,25 Agt 2025,0,Wati,wati@aprindo.co.id,110.137.157.18,25 Agt 2025 [Lastri Accounting] (+0 h)
+2025,Pembayaran,102001.2022.03.00475,15 Mar 2022,04 Sep 2025,1269,Accounting,makasar@aprindo.co.id,180.243.14.219,
+2025,Pembayaran,102001.2022.05.00276,20 Mei 2022,04 Sep 2025,1203,Accounting,makasar@aprindo.co.id,180.243.14.219,
+2025,Pembayaran,102001.2022.05.00275,10 Mei 2022,04 Sep 2025,1213,Accounting,makasar@aprindo.co.id,180.243.14.219,
+2025,Pembayaran,102001.2022.05.00274,10 Mei 2022,04 Sep 2025,1213,Accounting,makasar@aprindo.co.id,180.243.14.219,
+2025,Pembayaran,102001.2022.04.00385,18 Apr 2022,04 Sep 2025,1235,Accounting,makasar@aprindo.co.id,180.243.14.219,
+2025,Pembayaran,102001.2022.04.00384,18 Apr 2022,04 Sep 2025,1235,Accounting,makasar@aprindo.co.id,180.243.14.219,
+2025,Pembayaran,102001.2022.04.00383,18 Apr 2022,04 Sep 2025,1235,Accounting,makasar@aprindo.co.id,180.243.14.219,
+2025,Penerimaan,102001.2022.03.00464,15 Mar 2022,04 Sep 2025,1269,Accounting,makasar@aprindo.co.id,180.243.14.219,
+2025,Pembayaran,102001.2021.11.00520,18 Nov 2021,04 Sep 2025,1386,Accounting,makasar@aprindo.co.id,180.243.14.219,
+2025,Penerimaan Penjualan,102001.2021.10.00414,26 Okt 2021,04 Sep 2025,1409,Accounting,makasar@aprindo.co.id,180.243.14.219,
+2025,Penerimaan Penjualan,102001.2021.10.00415,26 Okt 2021,04 Sep 2025,1409,finance,finance@aprindo.co.id,180.243.14.219,
+2025,Penerimaan Penjualan,102001.2025.08.00058,06 Agt 2025,10 Sep 2025,35,Lastri Accounting,yenyen@aprindo.co.id,180.243.10.8,
+2025,Jurnal Umum,JV/10/2024/01662,16 Okt 2024,19 Sep 2025,338,Lastri Accounting,yenyen@aprindo.co.id,110.136.40.122,
+2025,Jurnal Umum,JV/08/2024/01980,14 Feb 2025,19 Sep 2025,217,Lastri Accounting,yenyen@aprindo.co.id,110.136.40.122,
+2025,Jurnal Umum,JV/07/2025/01773,11 Jul 2025,23 Sep 2025,74,Accounting,makasar@aprindo.co.id,180.243.1.162,
+2025,Pembayaran,102001.2025.08.00224,31 Agt 2025,23 Sep 2025,23,Accounting,makasar@aprindo.co.id,180.243.1.162,
+2025,Penerimaan,102001.2025.08.00225,31 Agt 2025,23 Sep 2025,23,Accounting,makasar@aprindo.co.id,180.243.1.162,
+2025,Jurnal Umum,JV/02/2025/00990,14 Feb 2025,23 Sep 2025,221,Lastri Accounting,yenyen@aprindo.co.id,180.243.1.162,
+2025,Penerimaan Penjualan,102001.2023.10.00270,28 Okt 2023,02 Okt 2025,705,finance,finance@aprindo.co.id,180.243.9.52,
+2025,Penerimaan,102001.2021.07.00350,28 Jul 2021,02 Okt 2025,1527,finance,finance@aprindo.co.id,180.243.9.52,
+2025,Pengiriman Pesanan,DO/10/2025/00031,02 Okt 2025,02 Okt 2025,0,Admin,admin@aprindo.co.id,125.160.143.12,02 Okt 2025 [Admin] (+0 h)
+2025,Pembayaran,102001.2022.01.00442,21 Jan 2022,02 Okt 2025,1350,finance,finance@aprindo.co.id,180.243.9.52,
+2025,Jurnal Umum,JV/10/2023/01238,28 Okt 2023,02 Okt 2025,705,finance,finance@aprindo.co.id,180.243.9.52,
+2025,Jurnal Umum,JV/03/2021/02157,02 Mar 2021,02 Okt 2025,1675,Lastri Accounting,yenyen@aprindo.co.id,180.243.9.52,02 Okt 2025 [finance] (+0 h)
+2025,Jurnal Umum,JV/02/2021/01724,28 Feb 2021,06 Okt 2025,1681,Lastri Accounting,yenyen@aprindo.co.id,180.243.11.116,
+2025,Jurnal Umum,JV/02/2021/01722,28 Feb 2021,06 Okt 2025,1681,Lastri Accounting,yenyen@aprindo.co.id,180.243.11.116,
+2025,Jurnal Umum,JV/02/2021/01721,28 Feb 2021,06 Okt 2025,1681,Lastri Accounting,yenyen@aprindo.co.id,180.243.11.116,
+2025,Pembayaran,102001.2021.07.00383,28 Jul 2021,13 Okt 2025,1538,Accounting,makasar@aprindo.co.id,125.160.137.114,13 Okt 2025 [Accounting] (+0 h)
+2025,Pembayaran,100001.2028.07.00001,24 Jul 2028,22 Okt 2025,-1006,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.08.00358,31 Agt 2025,22 Okt 2025,52,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.08.00357,31 Agt 2025,22 Okt 2025,52,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.08.00356,31 Agt 2025,22 Okt 2025,52,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00017,31 Agt 2025,22 Okt 2025,52,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00018,31 Agt 2025,22 Okt 2025,52,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00019,31 Agt 2025,22 Okt 2025,52,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00020,31 Agt 2025,22 Okt 2025,52,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00021,31 Agt 2025,22 Okt 2025,52,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00022,31 Agt 2025,22 Okt 2025,52,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00023,31 Agt 2025,22 Okt 2025,52,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00024,31 Agt 2025,22 Okt 2025,52,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00026,31 Agt 2025,22 Okt 2025,52,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00025,12 Sep 2025,22 Okt 2025,40,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00027,19 Sep 2025,22 Okt 2025,33,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00028,20 Sep 2025,22 Okt 2025,32,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00029,21 Sep 2025,22 Okt 2025,31,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00030,21 Sep 2025,22 Okt 2025,31,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00031,21 Sep 2025,22 Okt 2025,31,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00032,22 Sep 2025,22 Okt 2025,30,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00038,22 Sep 2025,22 Okt 2025,30,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00033,25 Sep 2025,22 Okt 2025,27,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00034,27 Sep 2025,22 Okt 2025,25,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00035,28 Sep 2025,22 Okt 2025,24,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00036,28 Sep 2025,22 Okt 2025,24,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,102001.2025.09.00037,28 Sep 2025,22 Okt 2025,24,Accounting,makasar@aprindo.co.id,180.243.14.214,
+2025,Pembayaran,100001.2025.09.00110,10 Sep 2025,25 Okt 2025,45,Accounting,makasar@aprindo.co.id,180.243.15.159,
+2025,Pembayaran,100001.2025.09.00029,15 Sep 2025,29 Okt 2025,44,Accounting,makasar@aprindo.co.id,180.243.6.94,
+2025,Transfer Bank,BT/09/2025/00003,30 Sep 2025,29 Okt 2025,29,Accounting,makasar@aprindo.co.id,180.243.6.94,
+2025,Penerimaan Penjualan,102001.2025.10.00021,14 Okt 2025,31 Okt 2025,17,Lastri Accounting,yenyen@aprindo.co.id,180.243.12.51,
+2025,Pembayaran,102001.2024.10.00069,02 Okt 2024,04 Nov 2025,398,Accounting,makasar@aprindo.co.id,180.243.4.106,
+2025,Penerimaan,102001.2021.02.00252,22 Feb 2021,05 Nov 2025,1717,Accounting,makasar@aprindo.co.id,180.243.2.31,
+2025,Penerimaan,102001.2021.02.00111,02 Feb 2021,05 Nov 2025,1737,Accounting,makasar@aprindo.co.id,180.243.2.31,
+2025,Penerimaan,102001.2021.02.00104,02 Feb 2021,05 Nov 2025,1737,Accounting,makasar@aprindo.co.id,180.243.2.31,
+2025,Penerimaan Penjualan,102001.2025.10.00212,22 Okt 2025,24 Nov 2025,33,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.18,24 Nov 2025 [Lastri Accounting] (+0 h)
+2025,Transfer Bank,BT/06/2025/00005,20 Jun 2025,25 Nov 2025,158,Accounting,makasar@aprindo.co.id,182.253.245.18,
+2025,Pembayaran,102003.2024.11.00008,04 Nov 2024,25 Nov 2025,386,Accounting,makasar@aprindo.co.id,182.253.245.18,
+2025,Penerimaan,102001.2025.09.00325,29 Sep 2025,26 Nov 2025,58,Accounting,makasar@aprindo.co.id,182.253.245.18,26 Nov 2025 [Accounting] (+0 h)
+2025,Penerimaan,102001.2025.09.00324,29 Sep 2025,26 Nov 2025,58,Accounting,makasar@aprindo.co.id,182.253.245.18,26 Nov 2025 [Accounting] (+0 h)
+2025,Penerimaan Penjualan,102001.2025.11.00104,12 Nov 2025,04 Des 2025,22,Accounting,makasar@aprindo.co.id,182.253.245.18,04 Des 2025 [Accounting] (+0 h)
+2025,Penerimaan Penjualan,102001.2025.11.00013,04 Nov 2025,05 Des 2025,31,Accounting,makasar@aprindo.co.id,182.253.245.18,
+2025,Jurnal Umum,JV/12/2020/00898,31 Des 2020,19 Des 2025,1814,Accounting,makasar@aprindo.co.id,182.253.245.14,19 Des 2025 [Accounting] (+0 h)
+2025,Penerimaan,102001.2021.07.00351,28 Jul 2021,22 Des 2025,1608,Accounting,makasar@aprindo.co.id,182.253.245.6,
+2025,Jurnal Umum,JV/12/2020/00902,31 Des 2020,22 Des 2025,1817,Accounting,makasar@aprindo.co.id,182.253.245.6,22 Des 2025 [Accounting] (+0 h)
+2025,Jurnal Umum,JV/12/2020/00904,31 Des 2020,22 Des 2025,1817,Accounting,makasar@aprindo.co.id,182.253.245.6,22 Des 2025 [Accounting] (+0 h)
+2025,Jurnal Umum,JV/12/2020/00903,31 Des 2020,22 Des 2025,1817,Accounting,makasar@aprindo.co.id,182.253.245.6,22 Des 2025 [Accounting] (+0 h)
+2025,Penerimaan Penjualan,102001.2025.12.00030,01 Des 2025,22 Des 2025,21,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.6,22 Des 2025 [Lastri Accounting] (+0 h)
+2025,Jurnal Umum,JV/12/2020/00908,31 Des 2020,23 Des 2025,1818,Accounting,makasar@aprindo.co.id,182.253.245.12,
+2025,Jurnal Umum,JV/12/2021/01784,31 Des 2021,23 Des 2025,1453,Accounting,makasar@aprindo.co.id,182.253.245.12,23 Des 2025 [Accounting] (+0 h)
+2025,Penerimaan,102001.2021.08.00441,16 Agt 2021,23 Des 2025,1590,Accounting,makasar@aprindo.co.id,182.253.245.12,
+2025,Penerimaan,102001.2021.08.00440,09 Agt 2021,23 Des 2025,1597,Accounting,makasar@aprindo.co.id,182.253.245.12,
+2025,Jurnal Umum,JV/12/2020/00907,31 Des 2020,26 Des 2025,1821,Accounting,makasar@aprindo.co.id,182.253.245.12,
+2025,Jurnal Umum,JV/11/2020/00061,30 Nov 2020,26 Des 2025,1852,Accounting,makasar@aprindo.co.id,182.253.245.12,
+2025,Jurnal Umum,JV/11/2020/00061,30 Nov 2020,26 Des 2025,1852,finance,finance@aprindo.co.id,180.243.5.56,
+2025,Jurnal Umum,JV/12/2021/01788,31 Des 2021,26 Des 2025,1456,Accounting,makasar@aprindo.co.id,182.253.245.12,26 Des 2025 [Accounting] (+0 h)
+2025,Jurnal Umum,JV/12/2020/00909,31 Des 2020,26 Des 2025,1821,Accounting,makasar@aprindo.co.id,182.253.245.12,
+2025,Pembayaran,102001.2021.07.00297,02 Jul 2021,31 Des 2025,1643,Accounting,makasar@aprindo.co.id,182.253.245.15,
+2025,Pembayaran,GL/SAL/202103,31 Mar 2021,31 Des 2025,1736,Accounting,makasar@aprindo.co.id,182.253.245.15,
+2026,Jurnal Umum,JV/12/2021/01783,31 Des 2021,05 Jan 2026,1466,Accounting,makasar@aprindo.co.id,182.253.245.10,
+2026,Pembayaran,102001.2021.03.00497,31 Mar 2021,06 Jan 2026,1742,Accounting,makasar@aprindo.co.id,182.253.245.10,
+2026,Pengiriman Pesanan,DO/01/2026/00047,07 Jan 2026,07 Jan 2026,0,Wati,wati@aprindo.co.id,182.253.245.10,07 Jan 2026 [Wati] (+0 h)
+2026,Penerimaan Penjualan,102001.2025.12.00008,30 Des 2025,08 Jan 2026,9,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.10,
+2026,Pengiriman Pesanan,DO/01/2026/00119,13 Jan 2026,13 Jan 2026,0,Wati,wati@aprindo.co.id,182.253.245.0,13 Jan 2026 [Wati] (+0 h)
+2026,Pembayaran,102001.2022.01.00367,03 Jan 2022,21 Jan 2026,1479,Accounting,makasar@aprindo.co.id,182.253.245.6,
+2026,Jurnal Umum,JV/11/2022/00093,02 Nov 2022,23 Jan 2026,1178,Accounting,makasar@aprindo.co.id,103.172.71.171,
+2026,Pembayaran,100001.2025.12.00071,11 Des 2025,27 Jan 2026,47,Accounting,makasar@aprindo.co.id,182.253.245.16,
+2026,Pembayaran,100001.2025.12.00074,09 Des 2025,27 Jan 2026,49,Accounting,makasar@aprindo.co.id,182.253.245.16,
+2026,Pembayaran,100001.2025.12.00080,03 Des 2025,27 Jan 2026,55,Accounting,makasar@aprindo.co.id,182.253.245.16,
+2026,Jurnal Umum,JV/12/2020/00905,31 Des 2020,30 Jan 2026,1856,Accounting,makasar@aprindo.co.id,182.253.245.3,
+2026,Jurnal Umum,JV/12/2020/00912,31 Des 2020,30 Jan 2026,1856,Accounting,makasar@aprindo.co.id,182.253.245.3,30 Jan 2026 [Accounting] (+0 h)
+2026,Jurnal Umum,JV/12/2020/00899,31 Des 2020,30 Jan 2026,1856,Accounting,makasar@aprindo.co.id,182.253.245.3,
+2026,Jurnal Umum,JV/12/2020/00897,31 Des 2020,30 Jan 2026,1856,Accounting,makasar@aprindo.co.id,182.253.245.3,
+2026,Pengiriman Pesanan,DO/02/2026/00006,02 Feb 2026,02 Feb 2026,0,Wati,wati@aprindo.co.id,182.253.245.8,02 Feb 2026 [Wati] (+0 h)
+2026,Transfer Bank,BT/06/2025/00012,20 Jun 2025,04 Feb 2026,229,Accounting,makasar@aprindo.co.id,182.253.245.28,04 Feb 2026 [Accounting] (+0 h)
+2026,Penerimaan Penjualan,102001.2025.10.00022,01 Nov 2025,18 Feb 2026,109,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.25,
+2026,Penerimaan Penjualan,102001.2025.10.00023,01 Nov 2025,18 Feb 2026,109,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.25,
+2026,Penerimaan Penjualan,102001.2025.10.00018,01 Nov 2025,18 Feb 2026,109,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.25,
+2026,Penerimaan Penjualan,102001.2025.11.00129,30 Nov 2025,18 Feb 2026,80,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.25,
+2026,Penerimaan Penjualan,102001.2025.11.00227,17 Nov 2025,18 Feb 2026,93,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.25,
+2026,Penerimaan Penjualan,102001.2025.11.00228,05 Nov 2025,18 Feb 2026,105,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.25,
+2026,Penerimaan Penjualan,102001.2025.11.00014,04 Nov 2025,18 Feb 2026,106,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.25,
+2026,Penerimaan Penjualan,102001.2025.10.00128,13 Okt 2025,18 Feb 2026,128,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.25,
+2026,Penerimaan Penjualan,102001.2026.01.00045,05 Jan 2026,18 Feb 2026,44,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.25,
+2026,Penerimaan Penjualan,102001.2025.12.00022,05 Des 2025,18 Feb 2026,75,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.25,
+2026,Penerimaan Penjualan,102001.2025.10.00232,24 Okt 2025,19 Feb 2026,118,Accounting,makasar@aprindo.co.id,182.253.245.21,
+2026,Pembayaran,102001.2025.11.00257,07 Nov 2025,20 Feb 2026,105,Accounting,makasar@aprindo.co.id,182.253.245.7,
+2026,Pembayaran,102001.2025.11.00260,17 Nov 2025,20 Feb 2026,95,Accounting,makasar@aprindo.co.id,182.253.245.7,
+2026,Penerimaan Penjualan,102001.2026.02.00009,29 Des 2025,24 Feb 2026,57,Accounting,makasar@aprindo.co.id,182.253.245.9,24 Feb 2026 [Accounting] (+0 h)
+2026,Penerimaan Penjualan,102001.2025.12.00197,29 Des 2025,24 Feb 2026,57,Accounting,makasar@aprindo.co.id,182.253.245.9,
+2026,Jurnal Umum,JV/06/2025/01184,30 Jun 2025,24 Feb 2026,239,Accounting,makasar@aprindo.co.id,182.253.245.9,
+2026,Pembayaran,100001.2026.01.00063,24 Jan 2026,25 Feb 2026,32,Accounting,makasar@aprindo.co.id,182.253.245.9,25 Feb 2026 [Accounting] (+0 h)
+2026,Penerimaan Penjualan,102001.2026.01.00020,05 Jan 2026,26 Feb 2026,52,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.2,
+2026,Penerimaan Penjualan,102001.2022.02.00319,25 Feb 2022,26 Feb 2026,1462,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.2,
+2026,Jurnal Umum,JV/09/2025/01511,30 Sep 2025,27 Feb 2026,150,Accounting,makasar@aprindo.co.id,182.253.245.2,27 Feb 2026 [Accounting] (+0 h)
+2026,Penerimaan,102001.2025.05.00243,09 Mei 2025,10 Mar 2026,305,Accounting,makasar@aprindo.co.id,182.253.245.2,
+2026,Penerimaan Penjualan,102001.2025.08.00324,01 Agt 2025,10 Mar 2026,221,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.2,
+2026,Penyesuaian Harga/Diskon,DFT.01628,09 Mar 2026,12 Mar 2026,3,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.2,12 Mar 2026 [Lastri Accounting] (+0 h)
+2026,Jurnal Umum,JV/04/2025/00965,30 Apr 2025,14 Mar 2026,318,Accounting,makasar@aprindo.co.id,182.253.245.2,14 Mar 2026 [Accounting] (+0 h)
+2026,Pembayaran,100001.2026.02.00089,24 Feb 2026,18 Mar 2026,22,Accounting,makasar@aprindo.co.id,182.253.245.22,18 Mar 2026 [Accounting] (+0 h)
+2026,Pembayaran,100001.2026.02.00086,23 Feb 2026,18 Mar 2026,23,Accounting,makasar@aprindo.co.id,182.253.245.22,18 Mar 2026 [Accounting] (+0 h)
+2026,Pembayaran,100001.2026.02.00071,18 Feb 2026,18 Mar 2026,28,Accounting,makasar@aprindo.co.id,182.253.245.22,18 Mar 2026 [Accounting] (+0 h)
+2026,Pembayaran,100001.2026.02.00017,07 Feb 2026,18 Mar 2026,39,Accounting,makasar@aprindo.co.id,182.253.245.22,18 Mar 2026 [Accounting] (+0 h)
+2026,Pembayaran,100001.2026.02.00015,07 Feb 2026,18 Mar 2026,39,Accounting,makasar@aprindo.co.id,182.253.245.22,18 Mar 2026 [Accounting] (+0 h)
+2026,Pembayaran,100001.2026.02.00022,02 Feb 2026,18 Mar 2026,44,Accounting,makasar@aprindo.co.id,182.253.245.22,18 Mar 2026 [Accounting] (+0 h)
+2026,Pengiriman Pesanan,DO/03/2026/00180,30 Mar 2026,02 Apr 2026,3,Wati,wati@aprindo.co.id,182.253.245.1,
+2026,Pengiriman Pesanan,DO/04/2026/00050,06 Apr 2026,04 Apr 2026,-2,Wati,wati@aprindo.co.id,182.253.245.1,04 Apr 2026 [Wati] (+0 h)
+2026,Jurnal Umum,JV/09/2025/01439,30 Sep 2025,07 Apr 2026,189,Accounting,makasar@aprindo.co.id,182.253.245.1,
+2026,Jurnal Umum,JV/08/2025/01759,31 Agt 2025,07 Apr 2026,219,Accounting,makasar@aprindo.co.id,182.253.245.1,
+2026,Jurnal Umum,JV/07/2025/02026,31 Jul 2025,07 Apr 2026,250,Accounting,makasar@aprindo.co.id,182.253.245.1,
+2026,Jurnal Umum,JV/06/2025/00934,30 Jun 2025,07 Apr 2026,281,Accounting,makasar@aprindo.co.id,182.253.245.1,
+2026,Jurnal Umum,JV/12/2025/01214,31 Des 2025,07 Apr 2026,97,Accounting,makasar@aprindo.co.id,182.253.245.1,
+2026,Jurnal Umum,JV/11/2025/01360,30 Nov 2025,07 Apr 2026,128,Accounting,makasar@aprindo.co.id,182.253.245.1,
+2026,Jurnal Umum,JV/10/2025/01480,31 Okt 2025,07 Apr 2026,158,Accounting,makasar@aprindo.co.id,182.253.245.1,
+2026,Pengiriman Pesanan,DO/04/2026/00154,11 Apr 2026,11 Apr 2026,0,Wati,wati@aprindo.co.id,182.253.245.28,11 Apr 2026 [Wati] (+0 h)
+2026,Pengiriman Pesanan,DO/04/2026/00255,17 Apr 2026,17 Apr 2026,0,Wati,wati@aprindo.co.id,182.253.245.28,17 Apr 2026 [Wati] (+0 h)
+2026,Penerimaan Penjualan,102001.2026.03.00167,31 Mar 2026,23 Apr 2026,23,Lastri Accounting,yenyen@aprindo.co.id,180.243.8.101,23 Apr 2026 [Lastri Accounting] (+0 h)
+2026,Penerimaan Penjualan,102001.2026.01.00271,09 Jan 2026,23 Apr 2026,104,Lastri Accounting,yenyen@aprindo.co.id,180.243.8.101,23 Apr 2026 [Lastri Accounting] (+0 h)
+2026,Penerimaan Penjualan,102001.2026.01.00019,01 Apr 2026,28 Apr 2026,27,Lastri Accounting,yenyen@aprindo.co.id,180.243.10.181,
+2026,Penerimaan Penjualan,102001.2026.02.00170,17 Feb 2026,28 Apr 2026,70,Lastri Accounting,yenyen@aprindo.co.id,180.243.10.181,28 Apr 2026 [Lastri Accounting] (+0 h)
+2026,Penerimaan Penjualan,102001.2026.04.00024,08 Apr 2026,04 Mei 2026,26,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.156,04 Mei 2026 [Lastri Accounting] (+0 h)
+2026,Penerimaan Penjualan,102001.2026.03.00168,31 Mar 2026,20 Mei 2026,50,Lastri Accounting,yenyen@aprindo.co.id,182.253.245.0,
+2026,Transfer Bank,BT/02/2026/00001,01 Feb 2026,30 Mei 2026,118,Accounting,makasar@aprindo.co.id,182.253.135.78,
+2026,Penerimaan Penjualan,102001.2026.03.00047,05 Mar 2026,08 Jun 2026,95,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.77,
+2026,Penerimaan Penjualan,102001.2026.04.00017,06 Apr 2026,08 Jun 2026,63,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.77,
+2026,Penerimaan Penjualan,102001.2026.03.00013,01 Mei 2026,11 Jun 2026,41,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.76,
+2026,Penerimaan Penjualan,102001.2026.02.00041,04 Feb 2026,11 Jun 2026,127,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.76,
+2026,Penerimaan,102001.2026.03.00184,03 Mar 2026,11 Jun 2026,100,Accounting,makasar@aprindo.co.id,182.253.135.76,11 Jun 2026 [Lastri Accounting] (+0 h)
+2026,Penerimaan,102001.2026.03.00185,03 Mar 2026,11 Jun 2026,100,Accounting,makasar@aprindo.co.id,182.253.135.76,11 Jun 2026 [Lastri Accounting] (+0 h)
+2026,Penerimaan,102001.2026.06.00007,03 Mar 2026,11 Jun 2026,100,Accounting,makasar@aprindo.co.id,182.253.135.76,11 Jun 2026 [Lastri Accounting] (+0 h)
+2026,Penerimaan Penjualan,102001.2026.06.00014,01 Jun 2026,12 Jun 2026,11,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.76,12 Jun 2026 [Lastri Accounting] (+0 h)
+2026,Penerimaan Penjualan,102001.2026.01.00172,12 Feb 2026,12 Jun 2026,120,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.76,
+2026,Penerimaan Penjualan,102001.2026.02.00114,22 Feb 2026,12 Jun 2026,110,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.76,
+2026,Penerimaan Penjualan,102001.2026.04.00101,06 Apr 2026,12 Jun 2026,67,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.76,
+2026,Penerimaan Penjualan,102001.2026.02.00109,01 Jun 2026,30 Jun 2026,29,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.79,
+2026,Pengiriman Pesanan,DO/07/2026/00146,10 Jul 2026,10 Jul 2026,0,Wati,wati@aprindo.co.id,182.253.135.79,10 Jul 2026 [Wati] (+0 h)
+2026,Jurnal Umum,JV/12/2022/01506,31 Des 2022,17 Jul 2026,1294,Accounting,makasar@aprindo.co.id,182.253.135.78,
+2026,Jurnal Umum,JV/12/2023/01216,31 Des 2023,17 Jul 2026,929,Accounting,makasar@aprindo.co.id,182.253.135.78,
+2026,Jurnal Umum,JV/04/2023/00483,30 Apr 2023,17 Jul 2026,1174,Accounting,makasar@aprindo.co.id,182.253.135.78,
+2026,Jurnal Umum,JV/11/2022/01574,07 Nov 2022,17 Jul 2026,1348,Accounting,makasar@aprindo.co.id,182.253.135.78,
+2026,Jurnal Umum,JV/11/2022/01576,30 Nov 2022,17 Jul 2026,1325,Accounting,makasar@aprindo.co.id,182.253.135.78,
+2026,Pembayaran,102001.2022.04.00341,28 Apr 2022,18 Jul 2026,1542,Accounting,makasar@aprindo.co.id,182.253.135.78,
+2026,Jurnal Umum,JV/08/2022/01898,31 Agt 2022,21 Jul 2026,1420,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Penerimaan Penjualan,102001.2025.12.00018,01 Jun 2026,21 Jul 2026,50,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.76,
+2026,Jurnal Umum,JV/12/2020/00914,31 Des 2020,27 Jul 2026,2034,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Jurnal Umum,JV/12/2023/01219,31 Des 2023,27 Jul 2026,939,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Jurnal Umum,JV/04/2024/00496,25 Apr 2024,28 Jul 2026,824,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Jurnal Umum,JV/12/2023/01199,31 Des 2023,28 Jul 2026,940,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Jurnal Umum,JV/11/2023/01387,30 Nov 2023,28 Jul 2026,971,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Jurnal Umum,JV/11/2023/01266,30 Nov 2023,28 Jul 2026,971,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Jurnal Umum,JV/10/2023/01509,31 Okt 2023,28 Jul 2026,1001,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Jurnal Umum,JV/10/2023/01367,31 Okt 2023,28 Jul 2026,1001,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Jurnal Umum,JV/09/2023/01460,30 Sep 2023,28 Jul 2026,1032,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Jurnal Umum,JV/09/2023/01459,30 Sep 2023,28 Jul 2026,1032,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Jurnal Umum,JV/08/2023/01556,31 Agt 2023,28 Jul 2026,1062,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Jurnal Umum,JV/06/2023/01219,30 Jun 2023,28 Jul 2026,1124,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Jurnal Umum,JV/07/2023/01508,31 Jul 2023,28 Jul 2026,1093,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Jurnal Umum,JV/06/2023/01218,30 Jun 2023,28 Jul 2026,1124,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Jurnal Umum,JV/05/2023/01267,31 Mei 2023,28 Jul 2026,1154,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Jurnal Umum,JV/04/2023/00453,30 Apr 2023,28 Jul 2026,1185,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Jurnal Umum,JV/03/2023/00906,31 Mar 2023,28 Jul 2026,1215,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Penerimaan,100001.2023.12.00088,01 Nov 2023,31 Jul 2026,1003,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Penerimaan,100001.2025.09.00007,01 Des 2023,31 Jul 2026,973,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Penerimaan Penjualan,102001.2026.02.00092,02 Agt 2026,03 Agt 2026,1,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.76,
+2026,Penerimaan Penjualan,102001.2026.03.00175,13 Mar 2026,03 Agt 2026,143,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.76,
+2026,Penerimaan Penjualan,102001.2026.03.00177,06 Mar 2026,03 Agt 2026,150,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.76,
+2026,Pembayaran,102003.2026.08.00001,14 Agt 2026,14 Agt 2026,0,Accounting,makasar@aprindo.co.id,182.253.135.76,14 Agt 2026 [Accounting] (+0 h)
+2026,Jurnal Umum,JV/02/2022/01532,28 Feb 2022,15 Agt 2026,1629,Accounting,makasar@aprindo.co.id,182.253.135.76,15 Agt 2026 [Accounting] (+0 h)
+2026,Penerimaan Penjualan,102001.2026.05.00223,30 Mei 2026,24 Agt 2026,86,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.76,24 Agt 2026 [Lastri Accounting] (+0 h)
+2026,Penerimaan Penjualan,102001.2026.04.00105,07 Apr 2026,24 Agt 2026,139,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.76,
+2026,Penerimaan Penjualan,102001.2026.05.00172,25 Mei 2026,24 Agt 2026,91,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.76,
+2026,Penerimaan Penjualan,102001.2026.05.00176,30 Mei 2026,24 Agt 2026,86,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.76,
+2026,Jurnal Umum,JV/04/2025/00967,30 Apr 2025,31 Agt 2026,488,Accounting,makasar@aprindo.co.id,182.253.135.76,31 Agt 2026 [Accounting] (+0 h)
+2026,Jurnal Umum,JV/08/2025/01827,29 Agt 2025,02 Sep 2026,369,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Jurnal Umum,JV/01/2025/01239,31 Jan 2025,02 Sep 2026,579,Accounting,makasar@aprindo.co.id,182.253.135.76,02 Sep 2026 [Accounting] (+0 h)
+2026,Penerimaan Penjualan,102001.2026.08.00140,19 Agt 2026,03 Sep 2026,15,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.76,
+2026,Pembayaran,100001.2024.05.00062,30 Mei 2024,11 Sep 2026,834,Accounting,makasar@aprindo.co.id,182.253.135.76,11 Sep 2026 [Accounting] (+0 h)
+2026,Pembayaran,100001.2024.08.00069,26 Agt 2024,15 Sep 2026,750,Accounting,makasar@aprindo.co.id,180.243.10.136,15 Sep 2026 [Accounting] (+0 h)
+2026,Pembayaran,100001.2024.06.00074,07 Jun 2024,15 Sep 2026,830,Accounting,makasar@aprindo.co.id,180.243.10.136,
+2026,Pembayaran,100001.2024.11.00009,30 Nov 2024,16 Sep 2026,655,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Pembayaran,100001.2024.01.00010,15 Jan 2024,16 Sep 2026,975,Accounting,makasar@aprindo.co.id,182.253.135.76,
+2026,Jurnal Umum,JV/10/2021/02008,05 Okt 2021,16 Sep 2026,1807,Accounting,makasar@aprindo.co.id,182.253.135.76,16 Sep 2026 [Accounting] (+0 h)
+2026,Penerimaan Penjualan,102001.2025.10.00026,02 Agt 2026,19 Sep 2026,48,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.79,
+2026,Penerimaan Penjualan,102001.2025.11.00174,02 Agt 2026,19 Sep 2026,48,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.79,
+2026,Penerimaan Penjualan,102001.2026.01.00017,25 Agt 2026,19 Sep 2026,25,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.79,
+2026,Penerimaan Penjualan,102001.2026.03.00011,01 Jul 2026,19 Sep 2026,80,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.79,
+2026,Penerimaan Penjualan,102001.2026.02.00112,25 Agt 2026,19 Sep 2026,25,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.79,
+2026,Penerimaan Penjualan,102001.2025.07.00034,02 Agt 2026,19 Sep 2026,48,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.79,
+2026,Pengiriman Pesanan,DO/09/2026/00317,21 Sep 2026,21 Sep 2026,0,Wati,wati@aprindo.co.id,182.253.135.79,21 Sep 2026 [Wati] (+0 h)
+2026,Pembayaran,100001.2025.08.00102,07 Agt 2025,22 Sep 2026,411,Accounting,makasar@aprindo.co.id,180.243.8.243,22 Sep 2026 [Accounting] (+0 h)
+2026,Pembayaran,102001.2025.08.00359,31 Agt 2025,22 Sep 2026,387,Accounting,makasar@aprindo.co.id,180.243.8.243,
+2026,Pembayaran,100001.2025.02.00001,23 Feb 2025,23 Sep 2026,577,Accounting,makasar@aprindo.co.id,182.253.135.73,
+2026,Penerimaan,102001.2026.02.00006,24 Des 2025,25 Sep 2026,275,finance,finance@aprindo.co.id,180.243.15.76,
+2026,Penerimaan Penjualan,102001.2026.01.00009,02 Agt 2026,28 Sep 2026,57,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.73,
+2026,Penerimaan Penjualan,102001.2026.02.00087,02 Agt 2026,28 Sep 2026,57,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.73,
+2026,Penerimaan Penjualan,102001.2025.12.00017,02 Agt 2026,28 Sep 2026,57,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.73,
+2026,Penerimaan Penjualan,102001.2026.02.00093,02 Agt 2026,28 Sep 2026,57,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.73,
+2026,Penerimaan Penjualan,102001.2026.02.00095,02 Agt 2026,28 Sep 2026,57,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.73,
+2026,Penerimaan Penjualan,102001.2026.06.00010,02 Agt 2026,28 Sep 2026,57,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.73,
+2026,Penerimaan Penjualan,102001.2026.02.00107,02 Agt 2026,28 Sep 2026,57,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.73,
+2026,Penerimaan Penjualan,102001.2026.01.00021,02 Agt 2026,28 Sep 2026,57,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.73,
+2026,Penerimaan Penjualan,102001.2025.09.00213,02 Agt 2026,28 Sep 2026,57,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.73,
+2026,Penerimaan Penjualan,102001.2025.07.00028,02 Agt 2026,28 Sep 2026,57,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.73,
+2026,Jurnal Umum,JV/01/2025/01231,01 Jan 2025,28 Sep 2026,635,Accounting,makasar@aprindo.co.id,180.243.15.96,
+2026,Penerimaan Penjualan,102001.2025.11.00140,02 Agt 2026,28 Sep 2026,57,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.73,
+2026,Penerimaan Penjualan,102001.2026.06.00018,02 Agt 2026,28 Sep 2026,57,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.73,
+2026,Penerimaan Penjualan,102001.2026.01.00339,15 Jan 2026,28 Sep 2026,256,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.73,
+2026,Penerimaan Penjualan,102001.2025.09.00010,02 Sep 2025,29 Sep 2026,392,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2025.09.00242,24 Sep 2025,29 Sep 2026,370,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2025.11.00002,02 Agt 2026,29 Sep 2026,58,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2024.01.00171,18 Jan 2024,29 Sep 2026,985,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2023.12.00132,15 Des 2023,29 Sep 2026,1019,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2024.02.00072,06 Feb 2024,29 Sep 2026,966,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2024.01.00169,18 Jan 2024,29 Sep 2026,985,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2024.01.00152,16 Jan 2024,29 Sep 2026,987,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2025.07.00021,02 Agt 2026,29 Sep 2026,58,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2025.12.00015,02 Agt 2026,29 Sep 2026,58,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2026.02.00103,25 Agt 2026,29 Sep 2026,35,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2025.05.00139,16 Mei 2025,29 Sep 2026,501,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2026.05.00001,02 Agt 2026,29 Sep 2026,58,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2026.06.00011,02 Agt 2026,29 Sep 2026,58,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2026.03.00091,02 Agt 2026,29 Sep 2026,58,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2025.09.00106,12 Sep 2025,29 Sep 2026,382,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.73,
+2026,Jurnal Umum,JV/02/2022/01529,03 Feb 2022,29 Sep 2026,1699,Accounting,makasar@aprindo.co.id,182.253.135.73,
+2026,Jurnal Umum,JV/05/2022/01171,31 Mei 2022,29 Sep 2026,1582,Accounting,makasar@aprindo.co.id,182.253.135.73,29 Sep 2026 [Accounting] (+0 h)
+2026,Jurnal Umum,JV/04/2022/01195,30 Apr 2022,29 Sep 2026,1613,Accounting,makasar@aprindo.co.id,182.253.135.73,29 Sep 2026 [Accounting] (+0 h)
+2026,Penerimaan Penjualan,102001.2025.07.00010,02 Agt 2026,29 Sep 2026,58,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.73,
+2026,Pembayaran,102001.2022.02.00232,03 Feb 2022,29 Sep 2026,1699,Accounting,makasar@aprindo.co.id,182.253.135.73,
+2026,Jurnal Umum,JV/09/2021/01944,30 Sep 2021,30 Sep 2026,1826,finance,finance@aprindo.co.id,187.15.103.98,
+2026,Jurnal Umum,JV/08/2021/01634,31 Agt 2021,30 Sep 2026,1856,finance,finance@aprindo.co.id,187.15.103.98,
+2026,Jurnal Umum,JV/07/2021/01181,30 Jul 2021,30 Sep 2026,1888,finance,finance@aprindo.co.id,187.15.103.98,
+2026,Pembayaran,100002.2021.05.00012,30 Mei 2021,30 Sep 2026,1949,finance,finance@aprindo.co.id,187.15.103.98,30 Sep 2026 [finance] (+0 h)
+2026,Jurnal Umum,JV/06/2021/01546,30 Jun 2021,30 Sep 2026,1918,finance,finance@aprindo.co.id,187.15.103.98,
+2026,Jurnal Umum,JV/04/2021/01378,30 Apr 2021,30 Sep 2026,1979,finance,finance@aprindo.co.id,187.15.103.98,
+2026,Jurnal Umum,JV/05/2021/00838,31 Mei 2021,30 Sep 2026,1948,finance,finance@aprindo.co.id,187.15.103.98,
+2026,Jurnal Umum,JV/03/2021/02026,31 Mar 2021,30 Sep 2026,2009,finance,finance@aprindo.co.id,187.15.103.98,
+2026,Jurnal Umum,JV/12/2025/01250,31 Des 2025,30 Sep 2026,273,Accounting,makasar@aprindo.co.id,182.253.135.69,30 Sep 2026 [Accounting] (+0 h)
+2026,Transfer Bank,BT/09/2021/00006,24 Sep 2021,30 Sep 2026,1832,finance,finance@aprindo.co.id,187.15.103.98,
+2026,Pembayaran,100002.2021.02.00015,19 Feb 2026,30 Sep 2026,223,finance,finance@aprindo.co.id,187.15.103.98,
+2026,Pembayaran,102001.2021.02.00281,25 Feb 2021,30 Sep 2026,2043,finance,finance@aprindo.co.id,187.15.103.98,
+2026,Jurnal Umum,JV/08/2023/00788,31 Agt 2023,30 Sep 2026,1126,Accounting,makasar@aprindo.co.id,182.253.135.69,
+2026,Penerimaan Penjualan,102001.2025.07.00032,02 Agt 2026,30 Sep 2026,59,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.69,
+2026,Penerimaan Penjualan,102001.2024.02.00238,12 Feb 2024,30 Sep 2026,961,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.69,
+2026,Penerimaan Penjualan,102001.2025.07.00065,29 Sep 2026,30 Sep 2026,1,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.69,
+2026,Penerimaan Penjualan,100001.2025.07.00078,02 Agt 2026,30 Sep 2026,59,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.69,
+2026,Penerimaan Penjualan,102001.2026.08.00032,06 Agt 2026,30 Sep 2026,55,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2025.07.00016,02 Agt 2026,30 Sep 2026,59,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,100001.2025.07.00077,02 Agt 2026,30 Sep 2026,59,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2024.01.00022,03 Jan 2024,30 Sep 2026,1001,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2025.07.00284,02 Agt 2026,30 Sep 2026,59,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2025.07.00062,02 Agt 2026,30 Sep 2026,59,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2025.08.00020,02 Agt 2026,30 Sep 2026,59,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.67,
+2026,Penerimaan Penjualan,102001.2024.01.00008,02 Jan 2024,01 Okt 2026,1003,Lastri Accounting,yenyen@aprindo.co.id,140.213.0.221,
+2026,Jurnal Umum,JV/12/2025/01254,02 Des 2025,02 Okt 2026,304,Accounting,makasar@aprindo.co.id,182.253.135.79,02 Okt 2026 [Accounting] (+0 h)
+2026,Penerimaan Penjualan,102001.2021.07.00343,14 Jul 2021,02 Okt 2026,1906,finance,finance@aprindo.co.id,187.15.103.31,
+2026,Jurnal Umum,JV/08/2025/01854,31 Agt 2025,02 Okt 2026,397,finance,finance@aprindo.co.id,187.15.103.31,02 Okt 2026 [finance] (+0 h)
+2026,Penerimaan,100001.2026.10.00002,02 Okt 2026,02 Okt 2026,0,finance,finance@aprindo.co.id,187.15.103.31,02 Okt 2026 [finance] (+0 h)
+2026,Jurnal Umum,JV/07/2021/01373,31 Jul 2021,02 Okt 2026,1889,Accounting,makasar@aprindo.co.id,182.253.135.79,
+2026,Jurnal Umum,JV/06/2021/01680,30 Jun 2021,02 Okt 2026,1920,Accounting,makasar@aprindo.co.id,182.253.135.79,
+2026,Jurnal Umum,JV/05/2021/00914,31 Mei 2021,02 Okt 2026,1950,Accounting,makasar@aprindo.co.id,182.253.135.79,
+2026,Jurnal Umum,JV/04/2021/01498,30 Apr 2021,02 Okt 2026,1981,Accounting,makasar@aprindo.co.id,182.253.135.79,
+2026,Jurnal Umum,JV/03/2021/02161,31 Mar 2021,02 Okt 2026,2011,Accounting,makasar@aprindo.co.id,182.253.135.79,
+2026,Jurnal Umum,JV/01/2026/00677,28 Feb 2021,02 Okt 2026,2042,Accounting,makasar@aprindo.co.id,182.253.135.79,
+2026,Jurnal Umum,JV/01/2021/01360,31 Jan 2021,02 Okt 2026,2070,Accounting,makasar@aprindo.co.id,182.253.135.79,
+2026,Jurnal Umum,JV/12/2020/00911,31 Des 2020,02 Okt 2026,2101,Accounting,makasar@aprindo.co.id,182.253.135.79,
+2026,Jurnal Umum,JV/11/2020/00065,30 Nov 2020,02 Okt 2026,2132,Accounting,makasar@aprindo.co.id,182.253.135.79,
+2026,Jurnal Umum,JV/12/2025/01241,31 Des 2025,02 Okt 2026,275,Accounting,makasar@aprindo.co.id,182.253.135.79,
+2026,Penerimaan Penjualan,102001.2026.09.00089,02 Sep 2025,02 Okt 2026,395,Lastri Accounting,yenyen@aprindo.co.id,112.215.171.31,
+2026,Penerimaan Penjualan,102001.2025.07.00031,02 Agt 2026,02 Okt 2026,61,Lastri Accounting,yenyen@aprindo.co.id,112.215.171.31,
+2026,Penerimaan Penjualan,102001.2025.07.00064,02 Agt 2026,02 Okt 2026,61,Lastri Accounting,yenyen@aprindo.co.id,112.215.171.31,
+2026,Penerimaan Penjualan,102001.2023.09.00228,22 Sep 2023,02 Okt 2026,1106,Lastri Accounting,yenyen@aprindo.co.id,140.213.0.221,
+2026,Penerimaan Penjualan,102001.2024.08.00342,30 Agt 2024,02 Okt 2026,763,Lastri Accounting,yenyen@aprindo.co.id,140.213.0.221,
+2026,Penerimaan Penjualan,102001.2025.06.00151,28 Jun 2025,02 Okt 2026,461,Lastri Accounting,yenyen@aprindo.co.id,140.213.0.221,
+2026,Penerimaan Penjualan,102001.2025.08.00228,29 Agt 2025,02 Okt 2026,399,Lastri Accounting,yenyen@aprindo.co.id,140.213.0.221,
+2026,Penerimaan Penjualan,102001.2025.12.00073,05 Des 2025,02 Okt 2026,301,Lastri Accounting,yenyen@aprindo.co.id,140.213.0.221,
+2026,Penerimaan Penjualan,102001.2024.12.00204,20 Des 2024,02 Okt 2026,651,Lastri Accounting,yenyen@aprindo.co.id,140.213.0.221,
+2026,Penerimaan Penjualan,102001.2024.08.00090,09 Agt 2024,02 Okt 2026,784,Lastri Accounting,yenyen@aprindo.co.id,140.213.0.221,
+2026,Penerimaan Penjualan,102001.2025.06.00191,26 Jun 2025,02 Okt 2026,463,Lastri Accounting,yenyen@aprindo.co.id,140.213.0.221,
+2026,Pembayaran,100001.2023.03.00061,24 Mar 2023,08 Okt 2026,1294,Accounting,makasar@aprindo.co.id,182.253.135.79,
+2026,Pembayaran,100001.2023.03.00049,18 Mar 2023,08 Okt 2026,1300,Accounting,makasar@aprindo.co.id,182.253.135.79,
+2026,Penerimaan Penjualan,102001.2026.09.00090,15 Sep 2026,08 Okt 2026,23,Lastri Accounting,yenyen@aprindo.co.id,140.213.2.243,
+2026,Penerimaan Penjualan,100001.2021.08.00097,23 Agt 2021,09 Okt 2026,1873,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.79,
+2026,Jurnal Umum,JV/01/2021/01363,21 Jan 2021,09 Okt 2026,2087,Accounting,makasar@aprindo.co.id,182.253.135.79,
+2026,Jurnal Umum,JV/12/2020/00900,31 Des 2020,10 Okt 2026,2109,Accounting,makasar@aprindo.co.id,182.253.135.65,
+2026,Pengiriman Pesanan,DO/10/2026/00147,12 Okt 2026,12 Okt 2026,0,Wati,wati@aprindo.co.id,182.253.135.70,12 Okt 2026 [Wati] (+0 h)
+2026,Penerimaan Penjualan,102001.2026.01.00029,05 Jan 2026,19 Okt 2026,287,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.64,
+2026,Penerimaan Penjualan,102001.2025.07.00063,10 Feb 2026,19 Okt 2026,251,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.64,
+2026,Penerimaan Penjualan,102001.2025.07.00020,31 Jan 2026,19 Okt 2026,261,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.64,
+2026,Penerimaan Penjualan,102001.2025.07.00018,01 Jun 2026,19 Okt 2026,140,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.64,
+2026,Penerimaan Penjualan,102001.2026.10.00010,20 Okt 2026,20 Okt 2026,0,Accounting,makasar@aprindo.co.id,182.253.135.64,20 Okt 2026 [Accounting] (+0 h)
+2026,Penerimaan Penjualan,102001.2026.10.00009,20 Okt 2026,20 Okt 2026,0,Accounting,makasar@aprindo.co.id,182.253.135.64,20 Okt 2026 [Accounting] (+0 h)
+2026,Penerimaan Penjualan,102001.2026.10.00007,20 Okt 2026,20 Okt 2026,0,Accounting,makasar@aprindo.co.id,182.253.135.64,20 Okt 2026 [Accounting] (+0 h)
+2026,Penerimaan Penjualan,102001.2026.10.00006,20 Okt 2026,20 Okt 2026,0,Accounting,makasar@aprindo.co.id,182.253.135.64,20 Okt 2026 [Accounting] (+0 h)
+2026,Penerimaan Penjualan,102001.2026.10.00005,20 Okt 2026,20 Okt 2026,0,Accounting,makasar@aprindo.co.id,182.253.135.64,20 Okt 2026 [Accounting] (+0 h)
+2026,Penerimaan Penjualan,102001.2025.08.00017,02 Agt 2026,20 Okt 2026,79,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.64,
+2026,Penerimaan Penjualan,102001.2025.07.00012,13 Jan 2026,20 Okt 2026,280,Lastri Accounting,yenyen@aprindo.co.id,182.253.135.64,
+2026,Pembayaran,100001.2026.08.00048,06 Agt 2026,24 Okt 2026,79,Accounting,makasar@aprindo.co.id,110.138.6.154,24 Okt 2026 [Accounting] (+0 h)
+2026,Pembayaran,100001.2026.08.00032,12 Agt 2026,24 Okt 2026,73,Accounting,makasar@aprindo.co.id,110.138.6.154,24 Okt 2026 [Accounting] (+0 h)
+2026,Pembayaran,100001.2026.08.00036,22 Agt 2026,24 Okt 2026,63,Accounting,makasar@aprindo.co.id,110.138.6.154,24 Okt 2026 [Accounting] (+0 h)
+2026,Pembayaran,100001.2026.07.00094,21 Jul 2026,24 Okt 2026,95,Accounting,makasar@aprindo.co.id,182.253.135.78,24 Okt 2026 [Accounting] (+0 h)
+2026,Pembayaran,100001.2026.07.00040,25 Jul 2026,24 Okt 2026,91,Accounting,makasar@aprindo.co.id,182.253.135.78,
+2026,Penerimaan Penjualan,DFT.02355,20 Okt 2026,27 Okt 2026,7,Accounting,makasar@aprindo.co.id,182.253.135.78,
+2026,Penerimaan Penjualan,DFT.02359,20 Okt 2026,27 Okt 2026,7,Accounting,makasar@aprindo.co.id,182.253.135.78,
+2026,Penerimaan Penjualan,DFT.02409,21 Okt 2026,27 Okt 2026,6,Accounting,makasar@aprindo.co.id,182.253.135.78,
+2026,Pengiriman Pesanan,DO/11/2026/00165,12 Nov 2026,12 Nov 2026,0,Wati,wati@aprindo.co.id,180.243.15.228,12 Nov 2026 [Wati] (+0 h)
+2026,Jurnal Umum,JV/10/2026/00778,10 Okt 2026,16 Nov 2026,37,Accounting,makasar@aprindo.co.id,36.70.65.57,
+2026,Penerimaan Penjualan,DFT.02839,13 Nov 2026,17 Nov 2026,4,Accounting,makasar@aprindo.co.id,180.243.1.35,
+2026,Penerimaan Penjualan,DFT.02869,28 Sep 2026,12 Des 2026,75,Accounting,makasar@aprindo.co.id,182.253.135.64,
