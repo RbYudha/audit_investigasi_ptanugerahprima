@@ -656,7 +656,7 @@ Top 5 faktur:
 ## Tahun 2021
 
 - **Sumber Data:** 3 file CSV flat di `data accurate/faktur_penjualan/csv/` (`rincian_faktur_penjualan_ptanugerahprima_2021_1.csv`, `..._2021_2.csv`, & `..._2021_3.csv`; total 20.735 baris item unik setelah melewati **9.371 baris *overlap*** antar file)
-- **Kaitan dengan `KKP-TAHAP1-01`:** Laporan Laba/Rugi 2021 **belum tersedia** di workspace, sehingga data faktur ini menjadi satu-satunya acuan awal penjualan tahun 2021.
+- **Kaitan dengan `KKP-TAHAP1-01`:** Laporan Laba/Rugi 2021 telah tersedia pada `KKP-TAHAP1-01` (`laba_atau_rugi_multi_periode_ptanugerahprima_2021.csv`; Pendapatan Neto **`Rp 29.244.878.224`**, GPM `7,55%`, `Retur - Penjualan KIP` **`Rp -423.835.481`**, `Retur Penjualan (Umum)` **`Rp -115.290.000`**).
 - **Status Dokumen:** `[TERVERIFIKASI]` *(rekonsiliasi internal CSV bersih: `ItemSum vs SubTotal > Rp 1 = 0` faktur)* | `[INDIKASI/HIPOTESIS]` & `[PERLU KONFIRMASI]` *(penyebab Gap pelunasan dan ketidaksesuaian inklusif/eksklusif PPN)*
 
 ### 1. Ringkasan Eksekutif & Rekapitulasi Total (`[TERVERIFIKASI]`)
@@ -716,7 +716,7 @@ Top 5 faktur:
 ### 4. Temuan Prioritas & Anomali Tahun 2021
 
 #### A. Gap `Total − Pembayaran` = **Rp 892.209.486,20** (232 faktur — 100% `Lunas`) `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
-Top 10 faktur terbesar *(karena L/R 2021 belum tersedia, seluruh item ini perlu diuji silang ke `Rincian Retur Penjualan` & `Rincian Penerimaan Penjualan` 2021)*:
+Top 10 faktur terbesar *(seluruh item ini perlu diuji silang ke `Rincian Retur Penjualan`, `Rincian Penerimaan Penjualan`, dan rekening koran 2021; sebagai acuan L/R 2021 pada `KKP-TAHAP1-01` tercatat total `Retur - Penjualan KIP` `Rp -423,84 jt` & `Retur Penjualan (Umum)` `Rp -115,29 jt`)*:
 
 | No. Faktur | Tanggal | Pelanggan | Sales | Total (Rp) | Pembayaran (Rp) | Selisih (Rp) |
 | :--- | :---: | :--- | :--- | ---: | ---: | ---: |
@@ -792,4 +792,4 @@ Top 10 faktur terbesar *(karena L/R 2021 belum tersedia, seluruh item ini perlu 
 1. **Pengurang Tingkat Faktur (`SubTotal − Total`) baru dimulai April 2023:** 2020 (Rp 0), 2021 (tidak ada diskon header reguler; selisih negatif adalah PPN eksklusif KIP), Jan–Okt 2022 (Rp 0), Jan–Mar 2023 (Rp 0), lalu melonjak menjadi **Rp 429,15 jt (Apr–Okt 2023)**, **Rp 1,26 M (2024)**, **Rp 1,32 M (2025)**, dan **Rp 1,15 M (2026)**. `[TERVERIFIKASI]`
 2. **Gap `Total − (Pembayaran + Piutang)` kumulatif 2020–2026 = Rp 2.818.307.542,90 (725 faktur):** Sebesar Rp 714,95 jt telah teridentifikasi cocok secara DPP dengan retur besar KIP di Mei 2022 (`Rp 244,20 jt`) & Feb 2023 (`Rp 470,75 jt`). Sisa **± Rp 2,10 Miliar** (termasuk **Rp 515,26 jt** pada 2024–2026 dan anomali berulang pada `SEDERHANA DAGANG HUTAMA PT` / `Sales 3` serta `Megah Jaya Global` / `Sales 1`) wajib diuji silang ke **`Rincian Penerimaan Penjualan`** dan **`Rincian Retur Penjualan`**. `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
 3. **Piutang Lewat Jatuh Tempo per 23 Des 2026 = Rp 9.812.504.305,96 (1.179 faktur):** Dominan pada 2026 (**Rp 9,56 M**) dan 2025 (**Rp 246,61 jt**, di mana `KALAWATU PRIMA` / `Sales 1` menunggak 311–397 hari sebesar Rp 175,93 jt — atau total Rp 792,75 jt gabungan 2025–2026). `[PERLU KONFIRMASI]`
-4. **Cakupan Data yang Perlu Dilengkapi:** Ekspor faktur penjualan **Nov–Des 2022** dan **Nov–Des 2023** belum tersedia, serta **Laporan Laba/Rugi 2021** belum tersedia. `[PERLU KONFIRMASI]`
+4. **Cakupan Data yang Perlu Dilengkapi:** Ekspor faktur penjualan **Nov–Des 2022** dan **Nov–Des 2023**, serta **Laporan Laba/Rugi Desember 2026** belum tersedia. *(Laporan Laba/Rugi 2021 sudah tersedia di `KKP-TAHAP1-01`.)* `[PERLU KONFIRMASI]`

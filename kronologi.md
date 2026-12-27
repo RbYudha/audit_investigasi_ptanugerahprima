@@ -1,7 +1,7 @@
 # Kronologi Audit Investigasi — PT Anugerah Prima Indojaya
 
 > **Status Dokumen:** Dokumen Hidup (*Living Document*) — akan terus diperbarui seiring pengumpulan bukti, rekonsiliasi data, konfirmasi pihak eksternal, dan wawancara klarifikasi.  
-> **Terakhir Diperbarui:** 17 Desember 2026
+> **Terakhir Diperbarui:** 27 Desember 2026
 
 ---
 
@@ -21,6 +21,7 @@ Berdasarkan informasi awal yang disampaikan dalam penugasan ini, terdapat indika
 | :-: | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | *[Periode transaksi belum dirinci]* / Dilaporkan 17 Des 2026 | Ditemukan indikasi awal penyimpangan oleh internal perusahaan berupa ketidaksesuaian antara nilai *invoice* penjualan dengan dana pendapatan yang masuk ke rekening bank perusahaan. | Penjualan, *Sales*, Keuangan/Kas-Bank | ± Rp400.000.000 *(berpotensi lebih besar)* | `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]` | Keterangan Awal / Temuan Internal Klien (17 Des 2026) |
 | 2 | 2020, Okt–Des 2022, Okt–Des 2023, 2024, 2025, Jan–Nov 2026 | Penelaahan Laporan Laba/Rugi Multi-Periode Accurate: Tahun 2025 mencatat Rugi Operasional Rp -165.722.318 (akun Penjualan non-KIP turun dari Rp 11,19 M di 2024 menjadi Rp 0 di 2025), Margin Laba Kotor 2026 (Jan–Nov) turun menjadi 4,90%, serta akun `Sales Diskon (Pembayaran)` tercatat Rp 429,43 jt (2024), Rp 455,35 jt (2025), dan Rp 328,54 jt (Jan–Nov 2026). | Siklus Penjualan, Diskon Pembayaran, Retur, Keuangan | Angka L/R `[TERVERIFIKASI]`; kaitan dengan selisih kas/bank `[PERLU KONFIRMASI]` | `[TERVERIFIKASI]` *(saldo L/R)* / `[INDIKASI/HIPOTESIS]` *(anomali)* | `Kertas Kerja/01_Penelaahan_Laba_Rugi_2020-2026.md` & 6 file `.xlsx` di `laba rugi accurate/` |
+| 3 | 27 Des 2026 | **RAHASIA (Internal Tim Audit):** Pencatatan informasi awal eksekutif mengenai penugasan **Dian** (*finance* pendamping tim Sunusi), fokus kecurigaan sementara pada **Lastri** (tidak mengetahui adanya audit investigasi; hanya mengetahui audit biasa), serta peran Lastri pada kelengkapan data fisik, kasir/kas fisik, dan penagihan pelanggan. Ditegaskan prinsip **anti-bias**, praduga tak bersalah, dan pengujian menyeluruh lintas akun/fungsi. | Keuangan/Kasir, Penagihan (AR), Pengarsipan Dokumen Fisik | Risiko SoD & kelengkapan bukti *(belum dikuantifikasi)* | `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]` | `Kertas Kerja/10_Catatan_Kertas_Kerja.md` (`KKP-CATATAN-01`) |
 
 *(Baris tambahan akan ditambahkan secara kronologis seiring ditemukannya tanggal transaksi spesifik, dokumen bukti primer, hasil konfirmasi pelanggan, dan hasil klarifikasi).*
 
