@@ -1,10 +1,10 @@
 # Daftar Pertanyaan Wawancara Klarifikasi — Sisi Audit Keuangan
 
-- **Kode Dokumen:** KKP-TAHAP5-WWC-KEU (`KEU-01` s.d. `KEU-24`)
+- **Kode Dokumen:** KKP-TAHAP5-WWC-KEU (`KEU-01` s.d. `KEU-25`)
 - **Objek Pemeriksaan:** PT Anugerah Prima Indojaya
 - **Cakupan Periode:** 2020–2026 *(dipisahkan antara **Prioritas Utama** dan **Klarifikasi Sekunder/Teknis**)*
 - **Status Dokumen:** `[PERLU KONFIRMASI]` — *Draft persiapan wawancara klarifikasi Tahap 5. Belum digunakan untuk konfrontasi sebelum seluruh bukti dokumen primer terkunci (rekening koran asli, Rincian Penerimaan Penjualan, Nota Retur & BBMG, PO/DO/Surat Jalan, SOP tertulis, dan balasan konfirmasi pelanggan).*
-- **Dokumen Pasangan (Sistem Accurate):** [09_Pertanyaan_Sistem_Accurate.md](file:///c:/Users/RB%20WAHYU%20W/Documents/Audit%20Investigasi/PT%20ANUGERAH%20PRIMA%20INDOJAYA%20INVESTIGASI/Kertas%20Kerja/09_Pertanyaan_Sistem_Accurate.md) (`ACC-01` s.d. `ACC-20`)
+- **Dokumen Pasangan (Sistem Accurate):** [09_Pertanyaan_Sistem_Accurate.md](file:///c:/Users/RB%20WAHYU%20W/Documents/Audit%20Investigasi/PT%20ANUGERAH%20PRIMA%20INDOJAYA%20INVESTIGASI/Kertas%20Kerja/09_Pertanyaan_Sistem_Accurate.md) (`ACC-01` s.d. `ACC-22`)
 - **Dokumen Terkait (Posisi GM):** [08B_Pertanyaan_Wawancara_GM.md](file:///c:/Users/RB%20WAHYU%20W/Documents/Audit%20Investigasi/PT%20ANUGERAH%20PRIMA%20INDOJAYA%20INVESTIGASI/Kertas%20Kerja/08B_Pertanyaan_Wawancara_GM.md) (`GM-01` s.d. `GM-44`)
 - **Acuan Pedoman:**
   - `Dokumen Pendukung/Wawancara investigatif dilakukan pada tahap akhir setelah seluruh bukti dokumen.docx`
@@ -15,7 +15,7 @@
 
 ## Catatan Gate Kontrol & Panduan Pelaksanaan
 
-1. **Syarat Pelaksanaan:** Wawancara klarifikasi **hanya dilakukan pada tahap akhir** setelah bukti dokumen primer terkumpul dan terkunci.
+1. **Posisi & Syarat Pelaksanaan:** Wawancara klarifikasi bukan tahap akhir, melainkan **tahap validasi** menuju tahap akhir (**Laporan Audit PT. Anugerah Prima** di folder `Hasil/`). Wawancara dilakukan setelah bukti dokumen primer yang relevan terkumpul dan terkunci, serta **dapat dilakukan beberapa kali** apabila diperlukan pendalaman atau verifikasi tambahan.
 2. **Pemisahan Sesi & Dua Pewawancara:** Wawancara dilaksanakan terpisah per personel pada hari yang sama tanpa jeda panjang; 1 auditor memimpin tanya-jawab dan 1 auditor mencatat serta menyiapkan dokumen pembanding.
 3. **Berita Acara:** Hasil klarifikasi dituangkan ke dalam Berita Acara Wawancara (BAW) yang diparaf/ditandatangani terperiksa di setiap lembar.
 4. **Prinsip Objektivitas:** Seluruh pertanyaan menggunakan diksi objektif berbasis bukti (*indikasi penyimpangan*, *ketidaksesuaian SOP*, *selisih yang belum dapat dijelaskan*, *potensi nilai kerugian perusahaan*).
@@ -33,10 +33,11 @@
 | **KKP-TAHAP2-FP-GAP** | `05_Daftar_Faktur_Gap_2021-2026.md` | Rincian 721 faktur gap 2021–2026 (`KEU-17`, `KEU-18`) |
 | **KKP-TAHAP2-07** | `07_Rincian_Anomali_Faktur_Penjualan_2026.md` | Anomali A1 (5 pasang faktur ganda), B (25 pasang 1–7 hari), C (84 kelompok baris ganda), G (gap 2026), H (diskon header 2026) (`KEU-06`, `KEU-07`, `KEU-14` s.d. `KEU-16`) |
 | **KKP-CATATAN-01** *(RAHASIA)* | [10_Catatan_Kertas_Kerja.md](file:///c:/Users/RB%20WAHYU%20W/Documents/Audit%20Investigasi/PT%20ANUGERAH%20PRIMA%20INDOJAYA%20INVESTIGASI/Kertas%20Kerja/10_Catatan_Kertas_Kerja.md) | Catatan internal eksekutif (peran Dian & Lastri), indikasi risiko SoD kasir/penagihan/data fisik, protokol OPSEC, dan prinsip anti-bias lintas personel (`KEU-12`, `KEU-13`, `KEU-17`, `KEU-19`, `KEU-23`) |
+| **KKP-TAHAP2-11** | [11_Validasi_Memo_Temuan_Internal.md](file:///c:/Users/RB%20WAHYU%20W/Documents/Audit%20Investigasi/PT%20ANUGERAH%20PRIMA%20INDOJAYA%20INVESTIGASI/Kertas%20Kerja/11_Validasi_Memo_Temuan_Internal.md) | Validasi silang *Memo Temuan Awal* (4 Des 2026) vs raw Log Accurate & `KKP 04/05`: kejanggalan `INV/05/2021/00238` vs `INV/06/2021/00491` (`Rp 124,15 jt`) dan korelasi 7 pelanggan prioritas (`KEU-18`, `KEU-25`) |
 
 ---
 
-## Ringkasan Indeks Pertanyaan (`KEU-01` s.d. `KEU-24`)
+## Ringkasan Indeks Pertanyaan (`KEU-01` s.d. `KEU-25`)
 
 | ID | Prioritas | Target Narasumber | Fase | Topik Inti | *Cross-Ref* Accurate |
 | :--- | :--- | :--- | :---: | :--- | :---: |
@@ -64,6 +65,7 @@
 | `KEU-22` | Prioritas Utama | Tim Sales & Kepala Penjualan | 1 | Identitas resmi `Sales 1` s.d. `Sales 5` & faktur `(Kosong)` | — |
 | `KEU-23` | Prioritas Utama | Tim Sales & Kepala Penjualan | 2–3 | Penerimaan pembayaran via sales & status riil piutang *overdue* | — |
 | `KEU-24` | Prioritas Utama | Tim Sales & Kepala Penjualan | 3 | Janji potongan besar, klaim retur & duplikasi faktur pelanggan | `ACC-18` |
+| `KEU-25` | Prioritas Utama | Manajemen / Kepala Accounting & Finance | 3 | Kejanggalan `INV/05/2021/00238` (`Median Toko`) vs `INV/06/2021/00491` (`PT Mediagram Mitra Solusi`, `Rp 124,15 jt`) | `ACC-22` |
 
 ---
 
@@ -294,3 +296,15 @@
   2. Untuk pasangan faktur ganda Anomali A1 (`CV KAKA`, `Toko Salam`, `Inti Jaya`, `PT.BAZIC BANGKIT INDONESIA`) dan duplikasi baris bernilai besar (`INV/10/2026/00163` `KALAWATU PRIMA`, `INV/03/2026/00136` `TOKO RAHMI`), berapa jumlah unit yang sesungguhnya dipesan pelanggan? `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
 - **Dokumen Pembanding:** Korespondensi resmi/WA pemesanan, PO pelanggan, dan balasan konfirmasi pelanggan.
 - ***Cross-Ref* Accurate:** `ACC-18` (penggunaan hak akses diskon di Accurate oleh grup Sales).
+
+---
+
+## Bagian D — Tambahan Validasi Silang *Memo Temuan Awal* (`KKP-TAHAP2-11`)
+
+#### `KEU-25` [Prioritas Utama] — Kejanggalan Substansi `INV/05/2021/00238` vs `INV/06/2021/00491` (`Rp 124.146.000,00`)
+- **Fakta & Sitasi:** *Memo Temuan Awal* (4 Des 2026, Bag. 9.1.a) menyatakan faktur terbesar yang tidak muncul dalam laporan penjualan pemasaran adalah **`INV/06/2021/00491`** atas nama **PT Mediagram Mitra Solusi** sebesar **`Rp 124.146.000`**. Sementara itu, pemeriksaan faktur penjualan independen (`KKP 04` Tahun 2021 & `KKP 05` baris 542) menemukan nominal **persis sama `Rp 124.146.000,00`** (`Status: Lunas`, `Pembayaran: Rp 0,00`, Gap penuh) pada **`INV/05/2021/00238`** atas nama **`Median Toko`** tanggal **`2021-05-28`**. Kedua nomor faktur tercatat ada di Log Aktivitas Accurate 2021 *(Sumber: `11_Validasi_Memo_Temuan_Internal.md`, Bagian 5.1)*. `[TERVERIFIKASI]` *(keberadaan & nominal `00238`)* / `[PERLU KONFIRMASI]` *(substansi `00491`)*
+- **Pertanyaan:**
+  1. Apakah `INV/05/2021/00238` (`Median Toko`) dan `INV/06/2021/00491` (`PT Mediagram Mitra Solusi`) adalah **dua transaksi penjualan terpisah**, salah satunya merupakan **penggantian faktur / retur**, atau terdapat salah tulis referensi pada *Memo Temuan Awal* internal?
+  2. Apabila benar berstatus `Lunas` dengan `Pembayaran = Rp 0,00`, bagaimana penyelesaian keuangan/retur atas nilai `Rp 124.146.000,00` tersebut dan di mana bukti setor bank atau Nota Retur/BBMG-nya? `[PERLU KONFIRMASI]`
+- **Dokumen Pembanding:** Cetakan kedua faktur asli, e-Faktur PPN, Surat Jalan, Nota Retur (jika ada), rekening koran bank 2021, dan konfirmasi pelanggan terkait.
+- ***Cross-Ref* Accurate:** `ACC-22`.

@@ -1,10 +1,10 @@
 # Daftar Pertanyaan Wawancara Klarifikasi — Sisi Sistem Accurate
 
-- **Kode Dokumen:** KKP-TAHAP5-WWC-ACC (`ACC-01` s.d. `ACC-20`)
+- **Kode Dokumen:** KKP-TAHAP5-WWC-ACC (`ACC-01` s.d. `ACC-22`)
 - **Objek Pemeriksaan:** PT Anugerah Prima Indojaya
 - **Cakupan Periode:** 2020–2026 *(dipisahkan antara **Prioritas Utama** dan **Klarifikasi Sekunder/Teknis**)*
 - **Status Dokumen:** `[PERLU KONFIRMASI]` — *Draft persiapan wawancara klarifikasi Tahap 5. Laporan `Daftar Log Aktifitas` Accurate hanya memuat metadata (nomor referensi, tanggal, tindakan, pengguna, email, IP) tanpa nilai nominal maupun perubahan before vs after. Seluruh pertanyaan konfrontasi wajib disandingkan dengan tab **Riwayat / Audit Trail** detail di Accurate Web sebelum sesi dilaksanakan.*
-- **Dokumen Pasangan (Audit Keuangan):** [08_Pertanyaan_Audit_Keuangan.md](file:///c:/Users/RB%20WAHYU%20W/Documents/Audit%20Investigasi/PT%20ANUGERAH%20PRIMA%20INDOJAYA%20INVESTIGASI/Kertas%20Kerja/08_Pertanyaan_Audit_Keuangan.md) (`KEU-01` s.d. `KEU-24`)
+- **Dokumen Pasangan (Audit Keuangan):** [08_Pertanyaan_Audit_Keuangan.md](file:///c:/Users/RB%20WAHYU%20W/Documents/Audit%20Investigasi/PT%20ANUGERAH%20PRIMA%20INDOJAYA%20INVESTIGASI/Kertas%20Kerja/08_Pertanyaan_Audit_Keuangan.md) (`KEU-01` s.d. `KEU-25`)
 - **Acuan Pedoman:**
   - `Dokumen Pendukung/Wawancara investigatif dilakukan pada tahap akhir setelah seluruh bukti dokumen.docx`
   - `audit_flow.md` (*Gate Kontrol* Tahap 4 ke Tahap 5)
@@ -21,10 +21,11 @@
 | **KKP-TAHAP2-FP** | `04_Pemeriksaan_Faktur_Penjualan_Tahunan.md` | Mekanisme status `Lunas` tanpa pembayaran, parsing formula diskon item, PPN inklusif/eksklusif (`ACC-10`, `ACC-16`, `ACC-17`) |
 | **KKP-TAHAP2-07** | `07_Rincian_Anomali_Faktur_Penjualan_2026.md` | Peringatan duplikasi faktur/baris, *post-dated* `CV KAKA`, `INV/11/2026/00057` lintas bulan, inkonsistensi master nama pelanggan (20 faktur), 341 faktur Sabtu (`ACC-03`, `ACC-13` s.d. `ACC-17`) |
 | **KKP-CATATAN-01** *(RAHASIA)* | [10_Catatan_Kertas_Kerja.md](file:///c:/Users/RB%20WAHYU%20W/Documents/Audit%20Investigasi/PT%20ANUGERAH%20PRIMA%20INDOJAYA%20INVESTIGASI/Kertas%20Kerja/10_Catatan_Kertas_Kerja.md) | Catatan internal eksekutif (peran Dian & Lastri — **RAHASIA, jangan diungkap saat wawancara**), keharusan verifikasi kepemilikan riil akun `lastri@`/`yenyen@` & status akun **Dian** (belum muncul di log KKP 03), serta prinsip anti-bias (`ACC-02`, `ACC-04`, `ACC-13`) |
+| **KKP-TAHAP2-11** | [11_Validasi_Memo_Temuan_Internal.md](file:///c:/Users/RB%20WAHYU%20W/Documents/Audit%20Investigasi/PT%20ANUGERAH%20PRIMA%20INDOJAYA%20INVESTIGASI/Kertas%20Kerja/11_Validasi_Memo_Temuan_Internal.md) | Validasi silang *Memo Temuan Awal* (4 Des 2026) vs raw Log Accurate 2020–2026: klaster *backdate* `102001.2024.01.00345–00351`, perubahan non-`Penerimaan Penjualan` Sep–Okt 2026, input pasca 10 Nov 2026, dan kejanggalan `INV/05/2021/00238` vs `INV/06/2021/00491` (`ACC-21`, `ACC-22`) |
 
 ---
 
-## Ringkasan Indeks Pertanyaan (`ACC-01` s.d. `ACC-20`)
+## Ringkasan Indeks Pertanyaan (`ACC-01` s.d. `ACC-22`)
 
 | ID | Prioritas | Target Narasumber | Fase | Topik Inti | *Cross-Ref* Keuangan |
 | :--- | :--- | :--- | :---: | :--- | :---: |
@@ -48,6 +49,8 @@
 | `ACC-18` | Prioritas Utama | Gudang (`Wati`) & Tim Sales | 2 | Penggunaan hak akses diskon & ubah tanggal transaksi | `KEU-24` |
 | `ACC-19` | Prioritas Utama | Tim Sales | 2 | Keamanan kredensial, IP dinamis & aktivitas akhir pekan sales | — |
 | `ACC-20` | Sekunder / Teknis | Admin IT / Vendor Accurate | 3 | Ekspor *audit trail* detail & pengerasan kontrol sistem | — |
+| `ACC-21` | Prioritas Utama | Kepala Accounting / Finance | 3 | Klaster *backdate* `102001.2024.01.00345–00351`, perubahan non-PP Sep–Okt 2026 & lonjakan pasca 10 Nov 2026 | — |
+| `ACC-22` | Prioritas Utama | Kepala Accounting / Admin Faktur | 3 | Konfirmasi silang `INV/05/2021/00238` vs `INV/06/2021/00491` (nominal `Rp 124,15 jt`) | `KEU-25` |
 
 ---
 
@@ -227,3 +230,32 @@
   1. Apakah Accurate Web memungkinkan ekspor otomatis *audit trail* detail (*before vs after* termasuk nominal & field yang berubah) secara massal untuk daftar nomor referensi prioritas pada `ACC-12` dan `ACC-13`?
   2. Apa kendala teknis untuk segera menerapkan: **(a)** akun individual per karyawan (menghapus akun generik `Accounting`/`finance`/`Admin`), **(b)** penguncian periode buku bulanan, **(c)** pencabutan hak ubah/hapus transaksi ber-e-Faktur, **(d)** pencabutan hak diskon & ubah tanggal dari `Gudang`/`Sales`, serta **(e)** peringatan duplikasi kode barang/faktur pada hari sama dan validasi format input diskon? `[PERLU KONFIRMASI]`
 - **Dokumen Pembanding:** Dokumentasi fitur Accurate Web & rencana aksi perbaikan *internal control* (untuk Bab V LHAI).
+
+---
+
+## Bagian E — Tambahan Validasi Silang *Memo Temuan Awal* (`KKP-TAHAP2-11`)
+
+#### `ACC-21` [Prioritas Utama] — Klaster *Backdate* `102001.2024.01.00345–00351`, Modul Non-PP Sep–Okt 2026, & Input Pasca 10 Nov 2026
+- **Fakta & Sitasi:** Validasi silang *Memo Temuan Awal* (4 Des 2026) terhadap raw Log Aktivitas Accurate 2020–2026 mengungkap hal berikut `[TERVERIFIKASI]` *(metadata)* *(Sumber: `11_Validasi_Memo_Temuan_Internal.md`, Bagian 2–4)*:
+  1. **Klaster `102001.2024.01.00345` s.d. `00351`** (seluruhnya `Lastri Accounting` / `yenyen@aprindo.co.id`, *backdate* ke Jan 2024 pada `29 Sep – 10 Okt 2026`):
+     - `00345` (`Buat` `29 Sep 2026`, `Penerimaan`, Tgl Trx `18 Jan 2024`, IP `140.213.2.67` — **identik tanggal & IP** dengan penghapusan `102001.2024.01.00169`)
+     - **`00346`** (`Buat` `29 Sep 2026`, `Penerimaan`, `18 Jan 2024`, IP `140.213.2.67`; lalu **`Ubah` 2× pada `01 Okt 2026`**, IP `140.213.0.221`: Tgl Trx **loncat ke `09 Jan 2026` lalu balik ke `12 Feb 2024`**)
+     - **`00347`** (`Buat` `30 Sep 2026`, `Penerimaan Penjualan`, `03 Jan 2024`, IP `140.213.2.67`)
+     - **`00348`** (`Buat` `01 Okt 2026`, `Penerimaan`, `16 Jan 2024`, IP `140.213.0.221`)
+     - **`00349`** (`Buat` `01 Okt 2026`, `Penerimaan`, `02 Jan 2024`, IP `140.213.0.221`)
+     - **`00350`** (`Buat` `01 Okt 2026`, `Penerimaan Penjualan`, `18 Jan 2024`, IP `140.213.0.221`)
+     - **`00351`** (`Buat` `10 Okt 2026`, `Penerimaan Penjualan`, `16 Jan 2024`, IP `110.138.188.161`)
+  2. **Perubahan tambahan pada kasus spesifik Memo:** `102001.2025.02.00217` semula dibuat `13 Mar 2025` dengan Tgl Trx `01 Feb 2025` lalu mundur ke `02 Des 2023` (diubah `28 Jul` & `26 Sep 2026`); `102001.2025.11.00004` (`Nusantara Grosir ATK`) ikut diubah **`09 Okt 2026`** (jeda 339 hari).
+  3. **Perubahan modul non-`Penerimaan Penjualan` pada `29 Sep – 21 Okt 2026` (Tgl Trx 2020–2025):** `Jurnal Umum` (**283 baris / 210 ref**), `Pembayaran` (**117 baris / 111 ref**), `Penerimaan` (**50 baris / 28 ref**), `Pembayaran Pembelian` (15), `Aset Tetap` (14), `Penyesuaian Persediaan` (8), `Retur Pembelian` (8), dan `Faktur Penjualan` (5).
+  4. **Lonjakan input pasca *cut-off* Memo (`11 Nov – 22 Des 2026`):** Akun `Accounting` (`makasar@aprindo.co.id`) menginput **`496` `Penerimaan Penjualan` baru** (bandingkan `79` pada periode `1 Jan – 10 Nov 2026`).
+- **Pertanyaan:**
+  1. Atas dasar dokumen dan instruksi siapa bukti berurutan `102001.2024.01.00346` s.d. `00351` dibuat *backdate* ke Jan 2024 pada 29 Sep – 10 Okt 2026, serta mengapa tanggal `00346` diubah loncat dari `18 Jan 2024` ke `09 Jan 2026` lalu ke `12 Feb 2024` pada `01 Okt 2026`?
+  2. Apa alasan pemunduran tanggal `102001.2025.02.00217` (dari `01 Feb 2025` ke `02 Des 2023`) dan pengubahan `102001.2025.11.00004` pada `09 Okt 2026`?
+  3. Perubahan apa yang dilakukan pada `210` `Jurnal Umum` dan `111` `Pembayaran` selama 29 Sep – 21 Okt 2026, serta proyek apa yang mendorong input `496` `Penerimaan Penjualan` baru oleh akun `Accounting` setelah 10 Nov 2026? `[INDIKASI/HIPOTESIS]` `[PERLU KONFIRMASI]`
+- **Dokumen Pembanding:** Tab *Riwayat / Audit Trail* Accurate Web untuk seluruh nomor bukti di atas, rekening koran BCA `069-5555755`, dan memo koreksi pembukuan internal.
+
+#### `ACC-22` [Prioritas Utama] — Konfirmasi Silang `INV/05/2021/00238` vs `INV/06/2021/00491` (`Rp 124.146.000`)
+- **Fakta & Sitasi:** *Memo Temuan Awal* (Bag. 9.1.a) menyebut faktur **`INV/06/2021/00491`** atas nama **PT Mediagram Mitra Solusi** senilai **Rp 124.146.000** tidak muncul pada laporan penjualan bulanan pemasaran. Di sisi lain, `KKP 04` (Tahun 2021) & `KKP 05` (baris 542) menemukan nominal **identik `Rp 124.146.000,00`** (`Lunas`, `Pembayaran = Rp 0,00`) pada **`INV/05/2021/00238`** atas nama **`Median Toko`** (`28 Mei 2021`). Di raw Log Accurate 2021, **keduanya tercatat dibuat oleh `Desyana Ayu Wulandari` (`lastri@aprindo.co.id`)**: `INV/05/2021/00238` (`Buat` `14 Jun 2021`) dan `INV/06/2021/00491` (`Buat` `07 Jul 2021`) `[TERVERIFIKASI]` *(metadata)* *(Sumber: `11_Validasi_Memo_Temuan_Internal.md`, Bagian 5.1)*.
+- **Pertanyaan:** Mohon dibuka langsung kedua nomor faktur tersebut (`INV/05/2021/00238` dan `INV/06/2021/00491`) di Accurate Web: siapa nama pelanggan, berapa nominal total, bagaimana status pelunasannya, dan apakah salah satunya merupakan penggantian atau duplikasi dari faktur yang lain? `[PERLU KONFIRMASI]`
+- **Dokumen Pembanding:** Cetakan Accurate Web & dokumen fisik (PO, Surat Jalan, faktur pajak/e-Faktur) kedua faktur tersebut.
+- ***Cross-Ref* Keuangan:** `KEU-25`.

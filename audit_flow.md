@@ -13,8 +13,8 @@ flowchart TB
     C["3. Pengujian, Rekonsiliasi & KKP<br/>Cocokkan pembukuan, rekening bank, dokumen transaksi & fisik barang"]
     D["4. Rekapitulasi Selisih & Kerugian<br/>Hitung selisih transaksi & nilai kerugian perusahaan yang didukung bukti"]
     E["Gate Kontrol: Cek Kelengkapan & Kunci Bukti<br/>Pastikan seluruh dokumen lengkap & terkunci (jika belum, lengkapi dulu di Tahap 2)"]
-    F["5. Wawancara Klarifikasi & Berita Acara<br/>Konfirmasi ke pihak terkait secara bertahap & buat BAW/BAAI"]
-    G["6. Laporan Hasil Audit Investigasi (LHAI)<br/>Sajikan temuan, nilai selisih/kerugian & rekomendasi perbaikan sistem"]
+    F["5. Tahap Validasi: Wawancara Klarifikasi<br/>Validasi & konfirmasi (dapat berulang) & buat BAW/BAAI"]
+    G["6. Tahap Akhir: Laporan Audit PT. Anugerah Prima<br/>(folder Hasil/) Temuan, selisih/kerugian & rekomendasi"]
 
     A --> B --> C --> D --> E --> F --> G
 ```
@@ -93,8 +93,8 @@ flowchart TB
 
 ---
 
-### Tahap 5: Wawancara Klarifikasi & Penyusunan Berita Acara
-- **Tujuan**: Memperoleh penjelasan, konfirmasi, dan klarifikasi dari personel terkait pada tahap akhir setelah seluruh bukti dokumen terkumpul.
+### Tahap 5: Validasi melalui Wawancara Klarifikasi & Penyusunan Berita Acara
+- **Tujuan**: Melaksanakan **tahap validasi** menuju tahap akhir (**Laporan Audit PT. Anugerah Prima** di folder `Hasil/`) untuk memperoleh penjelasan, konfirmasi, dan klarifikasi dari personel terkait setelah bukti dokumen primer yang relevan terkumpul dan terkunci. Wawancara **bukan tahap akhir** dan **dapat dilakukan beberapa kali (berulang/lanjutan)** apabila masih diperlukan pendalaman atau verifikasi tambahan.
 - **Aktivitas Utama**:
   1. Menyusun daftar pertanyaan klarifikasi per bagian/jabatan (misalnya Gudang, Admin Penjualan/AR, Keuangan, Pengadaan) secara bertahap:
      - **Tahap Pembuka**: Konfirmasi tugas, wewenang, dan pemahaman SOP.
@@ -109,7 +109,7 @@ flowchart TB
 
 ---
 
-### Tahap 6: Penyusunan & Penyampaian Laporan Hasil Audit Investigasi (LHAI)
+### Tahap 6: Tahap Akhir — Penyusunan & Penyampaian Laporan Audit PT. Anugerah Prima (LHAI)
 - **Tujuan**: Menyampaikan hasil pemeriksaan investigatif secara objektif, jelas, dan rahasia kepada Manajemen / Pemberi Tugas sebagai dasar pengambilan keputusan internal.
 - **Struktur Laporan Standar**:
   1. **BAB I — Ringkasan Eksekutif**: Latar belakang & tujuan penugasan, ruang lingkup, ikhtisar temuan (5W+2H), rekapitulasi selisih/kerugian, dan ringkasan rekomendasi.
@@ -118,8 +118,8 @@ flowchart TB
   4. **BAB IV — Rekapitulasi Penghitungan Selisih / Kerugian**: Rincian perhitungan bruto, penyelesaian/offset, dan nilai neto.
   5. **BAB V — Simpulan & Rekomendasi Tindak Lanjut**: Rekomendasi perbaikan sistem pengendalian internal (*internal control*), pembenahan SOP, serta opsi tindak lanjut manajemen (penyelesaian administrasi/kepegawaian atau penagihan/ganti rugi).
 - **Acuan Dokumen Lokal**:
-  - Folder `Hasil/` (untuk penempatan LHAI final; draf sebelumnya diarsipkan di `Hasil/archive/` dan belum dijadikan acuan baku).
-- **Output**: **Laporan Hasil Audit Investigasi (LHAI)** final untuk Manajemen / Pemberi Tugas.
+  - Folder `Hasil/` (untuk penempatan dokumen akhir **`Laporan Audit PT. Anugerah Prima`**; draf sebelumnya diarsipkan di `Hasil/archive/` dan belum dijadikan acuan baku).
+- **Output**: Dokumen akhir **Laporan Audit PT. Anugerah Prima** (LHAI) untuk Manajemen / Pemberi Tugas.
 
 ---
 

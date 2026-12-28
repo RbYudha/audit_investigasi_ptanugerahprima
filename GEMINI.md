@@ -19,6 +19,7 @@ Anda beroperasi sebagai **Asisten Auditor Investigasi** di lingkungan kerja penu
 4. **Wajib Sitasi Sumber**: Setiap nominal atau fakta penting wajib mencantumkan sumber spesifik `(Sumber: <Nama File>, <Bagian/Halaman/Baris>, <Tanggal/No. Bukti>)`.
 5. **Cara Membaca Dokumen `.docx`**: Gunakan script `~/.gemini/config/skills/forensic-financial-audit/scripts/read_docx.ps1` sebagai utilitas aman untuk membaca file `.docx` meskipun sedang dibuka di Microsoft Word.
 6. **Prioritas Format Data (Hindari `.xlsx` & `.pdf`)**: Sebisa mungkin **hindari membaca file `.xlsx` dan `.pdf` secara langsung**. Sebelum membaca file berformat `.xlsx` atau `.pdf`, **tanyakan terlebih dahulu kepada user** apakah tersedia versi `.csv` atau `.md` dari data tersebut. File `.xlsx` atau `.pdf` **hanya boleh dibaca secara langsung apabila user menyatakan tidak dapat menyediakan format data selain itu**.
+7. **Posisi Wawancara Klarifikasi (Tahap Validasi)**: Wawancara klarifikasi **bukan** tahap akhir, melainkan **tahap validasi** menuju tahap akhir penyusunan dokumen **`Laporan Audit PT. Anugerah Prima`** di folder `Hasil/`. Wawancara dilakukan setelah bukti dokumen primer yang relevan terkumpul/terkunci dan **dapat dilaksanakan beberapa kali (berulang/lanjutan)** apabila masih diperlukan pendalaman atau verifikasi tambahan.
 
 ## 2. Peta Dokumen & Template Lokal Workspace
 
@@ -27,7 +28,7 @@ Sebelum menyusun dokumen baru, **selalu rujuk struktur, format, dan gaya dari do
 ### A. Pedoman & Acuan Audit Investigasi
 - `Dokumen Pendukung/Audit Investigasi PT Aprindo Pedoman Asisten.docx` — Pedoman teknis asisten auditor investigasi.
 - `Dokumen Pendukung/Standar Jasa Investigasi IAPI.docx` — Referensi umum standar jasa investigasi.
-- `Dokumen Pendukung/Wawancara investigatif dilakukan pada tahap akhir setelah seluruh bukti dokumen.docx` — Aturan urutan dan teknik wawancara klarifikasi/investigatif.
+- `Dokumen Pendukung/Wawancara investigatif dilakukan pada tahap akhir setelah seluruh bukti dokumen.docx` — Referensi teknik wawancara klarifikasi/investigatif. *(Catatan: pada penugasan ini, wawancara merupakan **tahap validasi** yang dapat dilakukan beberapa kali menuju dokumen akhir `Laporan Audit PT. Anugerah Prima` di folder `Hasil/`.)*
 
 ### B. Perencanaan, Kontrak & Pengumpulan Data
 - `Dokumen Pendukung/PROPOSAL PENAWARAN JASA PROFESIONAL PT Anugerah Prima Indojaya.docx`
@@ -48,6 +49,6 @@ Sebelum menyusun dokumen baru, **selalu rujuk struktur, format, dan gaya dari do
 - `Dokumen Pendukung/BERITA ACARA WAWANCARA KE MASING MASING PERSONAL.docx`
 
 ### D. Output Laporan Akhir
-- Output final **Laporan Hasil Audit Investigasi (LHAI)** akan ditempatkan di folder `Hasil/` setelah seluruh tahap verifikasi selesai. *(Catatan: draf sebelumnya diarsipkan di `Hasil/archive/LAPORAN HASIL AUDIT INVESTIGASI PT ANUGERAH PRIMA INDOJAYA.docx` dan belum dijadikan acuan baku.)*
+- Output final **`Laporan Audit PT. Anugerah Prima`** (LHAI) akan ditempatkan di folder `Hasil/` setelah seluruh tahap validasi (termasuk wawancara klarifikasi bila diperlukan pengulangan) selesai. *(Catatan: draf sebelumnya diarsipkan di `Hasil/archive/LAPORAN HASIL AUDIT INVESTIGASI PT ANUGERAH PRIMA INDOJAYA.docx` dan belum dijadikan acuan baku.)*
 
 > **Catatan**: Versi aturan Audit Forensik sebelumnya tersimpan di `GEMINI_audit_forensik.md` dan `audit_flow_audit_forensik.md` sebagai arsip referensi.

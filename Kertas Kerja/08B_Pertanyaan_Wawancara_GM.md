@@ -18,7 +18,7 @@
 
 ## Catatan Gate Kontrol & Panduan Pelaksanaan
 
-1. **Syarat Pelaksanaan:** Wawancara klarifikasi **hanya dilakukan pada tahap akhir** setelah seluruh bukti dokumen primer terkumpul dan terkunci.
+1. **Posisi & Syarat Pelaksanaan:** Wawancara klarifikasi bukan tahap akhir, melainkan **tahap validasi** menuju tahap akhir (**Laporan Audit PT. Anugerah Prima** di folder `Hasil/`). Wawancara dilakukan setelah bukti dokumen primer yang relevan terkumpul dan terkunci, serta **dapat dilakukan beberapa kali** apabila diperlukan pendalaman atau verifikasi tambahan.
 2. **Pemisahan Sesi & Dua Pewawancara:** Laksanakan secara terpisah dari narasumber lain pada hari yang sama tanpa jeda panjang; 1 auditor memimpin tanya-jawab dan 1 auditor mencatat pernyataan kunci serta menyiapkan bundel dokumen pembanding untuk Fase 3.
 3. **Berita Acara Wawancara (BAW):** Seluruh poin jawaban penting dituangkan ke dalam BAW dan diparaf/ditandatangani narasumber pada setiap lembar segera setelah sesi selesai.
 4. **Objektivitas & OPSEC:** Gunakan diksi objektif berbasis bukti (*indikasi penyimpangan*, *ketidaksesuaian prosedur/SOP*, *selisih yang belum dapat dijelaskan*, *kelemahan pemisahan tugas*). Jangan mengungkapkan catatan internal/dugaan awal (`KKP-CATATAN-01`) selama Fase 1 dan Fase 2; terapkan prinsip anti-bias yang sama terhadap seluruh pihak.
